@@ -125,3 +125,15 @@ The main chat's daily 12:15 PM UAE check-in relays the batch to him, collects "a
 
 ## Viral rules (29 Nov 2026) — see tools/VIRAL_PLAYBOOK.md
 - Batch scripts must follow VIRAL_PLAYBOOK "Rules we adopt now" 1-7. Next engine change: word-by-word highlighted captions.
+
+## ZERO-CREDIT RULE (29 Nov 2026, Mohamed: "never affect our workflow, free")
+- Posting pipeline costs 0 vidIQ credits and is NEVER blocked by credits: vidiq_video_upload, social_post_draft_create/update/get,
+  social_post_publish (YouTube/TikTok/Facebook), social_post_list/status, job_poll, balance. Only limit: 3 YouTube uploads/day via vidIQ.
+- Do NOT use paid vidIQ calls (get_videos_by_ids, user_videos, tiktok_profile_videos, outliers, keyword_research, youtube_search,
+  watch_shortform_content, video_transcript, channel_search, trending...). Credits are for emergencies only (balance >= 30 and Mohamed's yes).
+- Free replacements:
+  - Facebook stats: Windsor.ai connector (free plan), in the main-chat daily check-in.
+  - YouTube + TikTok stats: main-chat check-in reads YouTube Studio / youtube.com/@gta6uncovered-i7l/shorts and tiktok.com/@gta6uncoveredyt
+    in Mohamed's Chrome (Browser 2). Saves tools/data/stats-YYYY-MM-DD.md. If the PC is off, skip stats that day (posting continues).
+  - Research: WebSearch / WebFetch; video study = Chrome page text + YouTube "Show transcript" (free), Facebook reel captions.
+  - Nightly Chrome scan (FB + TikTok) is free.
