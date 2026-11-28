@@ -122,3 +122,6 @@ The main chat's daily 12:15 PM UAE check-in relays the batch to him, collects "a
 - [ ] At least half of the batch is own analysis (Real Cost / our math) by 10 Dec.
 - [ ] Facebook destination only on Real Cost / own-analysis videos.
 
+
+## Viral rules (29 Nov 2026) — see tools/VIRAL_PLAYBOOK.md
+- Batch scripts must follow VIRAL_PLAYBOOK "Rules we adopt now" 1-7. Next engine change: word-by-word highlighted captions.
