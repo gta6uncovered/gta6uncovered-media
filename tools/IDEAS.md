@@ -224,3 +224,8 @@ Alternative/complement: AI video connector (ImagineArt free 100 credits/day, Ope
 - -> Candidate E for the 30 Nov proposal (my lead): "crayon stickman" explainers of how famous things were BUILT and what they
   REALLY COST (Burj Khalifa, Palm Jumeirah, Panama Canal, Channel Tunnel, Hoover Dam...), long-form 8-12 min + Shorts cut-downs,
   English, YouTube first + Facebook. Combines Crayon Capital's proven format with Mohamed's QS edge (quantity x rate = cost).
+
+## 2026-11-29 TikTok from Mohamed: Kayan Pink "Part 3 Cry Fi Justice" (live performance of her own song)
+- 1 day old: 36.8K likes, 1,361 comments, 3,259 saves, 1,287 shares. Live clip + big word-by-word lyric captions (CapCut), "Part 3".
+- Lessons we can use: (1) numbered PARTS make people go back for Part 1/2 and wait for Part 4; (2) saves (9% of likes) come
+  from emotional, quotable lines; (3) captions word-by-word. Topic is political/music: not our lane, we stay non-political.
