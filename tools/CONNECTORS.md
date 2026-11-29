@@ -18,5 +18,5 @@ TikTok for Business / Adspirer / Supermetrics (ads tools, we don't run ads), Pos
 ## Imagine MCP — connected 29 Nov 2026 (free plan)
 - Test: 1 image (imagine-art-2.0, 9:16, 3D house cutaway) = 25 credits -> free plan = 4 images/day (100 credits/day).
   Video generation is not realistic on the free plan. Use: 3-4 hero stills/day (backgrounds, character sheets) animated by our engine.
-- Blocker: our workspace cannot download from asset.imagine.art (network allowlist). Fix = Mohamed adds asset.imagine.art in
+- RESOLVED 29 Nov: Mohamed added asset.imagine.art to allowed websites; downloads work (curl 200). Was:
   claude.ai Settings > Capabilities (allowed domains). Until then images are only viewable in chat.
