@@ -139,3 +139,12 @@ The main chat's daily 12:15 PM UAE check-in relays the batch to him, collects "a
   - Nightly Chrome scan (FB + TikTok) is free.
 
 ## DISCOVERY SYSTEM (29 Nov 2026) — read tools/DISCOVERY.md. Every scan/learning run follows A-E. Log misses in tools/MISSES.md.
+
+## Remotion (installed 29 Nov 2026) — word-by-word captions
+- Works in our workspace: npm i remotion @remotion/cli react react-dom; render with
+  `npx remotion render src/index.ts Captioned out.mp4 --browser-executable=/usr/bin/google-chrome --concurrency=2`
+  (remotion.media Chrome download and HuggingFace Whisper are blocked by the network allowlist; system Chrome works).
+- Word timings: from Kokoro per-line durations, split by word length (tools/remotion + engine). No Whisper needed.
+- Test 29 Nov: 014 rendered fine (530 frames, ~4 min). Issue: old videos already have burnt-in subtitles -> new captions must
+  REPLACE engine.py's caption layer, not overlay. Next batch: engine renders without its subtitle line, Remotion adds
+  3-word pages with the spoken word highlighted yellow + pop (tools/remotion/Captioned.tsx).
