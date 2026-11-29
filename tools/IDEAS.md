@@ -37,20 +37,6 @@
 - Pro: long-form earns watch hours toward the doubled YPP bar; personal-finance angle has far higher RPM than gaming.
 - Con: could just be our main channel's long-form slot instead of a new channel (one channel compounds faster). Leaning: B goes INTO the main channel.
 
-## 2026-11-26 ideas
-1. "Who they were before GTA 6" series (Jason soldier, Lucia, Cal, Boobie, Brian, Real Dimez...). Source: our 008 = 1,305 views in
-   17 h, 1.3% engagement, first comment. Why: single-person twist in 5 words. Automate: facts only from Rockstar's official
-   character pages; one script template, Part N in title. YouTube + TikTok only (not FB: narration = "unoriginal" on Meta). Impact: 2x median views/h.
-2. FB Page = Real Cost only. Source: https://about.fb.com/news/2026/03/rewarding-original-creators/ (narrating on-screen footage
-   is demoted; added analysis is rewarded; primarily-unoriginal Pages can be demonetised). Automate: batch script adds FB destination
-   only when topic tag == real-cost. Impact: protects the only platform likely to pay us in 2027.
-3. TikTok 18 s cap. Source: our data (4/4 TikToks at 21 s+ = 0 views; 5/5 at 16-18 s got 151-621). Automate: engine.py warns
-   when the TikTok render exceeds 18 s; trim the outro card for TikTok. Impact: stops wasting 1 in 3 TikTok posts, if confirmed by 012/017.
-4. Title hashtag diet. Source: Metricool, 799,718 videos (https://metricool.com/youtube-trends/): Shorts with hashtags ~10% fewer
-   views, ~9% more engagement. Automate: title without "#gta6 #shorts", 3 tags in description. Impact: small, cheap A/B.
-5. Strongest video at Slot B (01:00 UTC = 8 PM ET). Source: 010 and 008, our two best, both at Slot B. Automate: batch planner
-   sorts each day's 3 videos by predicted strength and puts #1 at 01:00 UTC. Impact: +20-50% on the lead video (hypothesis).
-
 ## From Mohamed's reels, 26 Nov 2026
 ### Second-channel candidate C: GTA 6 stream-clips page for paid clipping campaigns (strong)
 - Reel (Faceless Launchpad): OpusClip now plugs into Claude, so you can paste a GTA 6 launch-stream link, get ranked vertical clips with captions and titles, and queue them. It claims a clips channel got 1.6M views on one clip in its first day (unverified).
@@ -63,83 +49,13 @@
 - Dissect their top 10 recent videos: core topic, title template, emotional trigger. Then generate our titles on the same proven template (never copy content).
 - Apply in the daily hunt (vidiq_outliers on Sundays; vidiq_youtube_search + views/subs ratio on other days).
 
-## 2026-11-27 — Nightly read-only scan (FB Page + TikTok, Browser 2)
-Coverage: FB Reels feed ~12 reels; FB video search x5 (GTA 6, GTA 6 tips, AI faceless channel, AI video automation, Claude AI automation);
-TikTok For You ~14 videos. TikTok search was blocked by a slider CAPTCHA (stopped per rules; not solved).
-### What's winning
-- FB "how machines work" AI explainer: "How Do ATMs Know What to Do?" (Ideas on 5 mi..., AI-labelled) = 2.9M likes, 172K shares.
-  Why: curiosity question + see-inside visual, zero face. Test: "How GTA 6 knows where you are / how the police AI decides" text-card explainer (cite Rockstar/press, no gameplay reuse).
-- FB AI-generated story reels dominate the feed: Milo & Chikoo animal story 2.4M likes; AI baby 1.2M; AI Cinemas 49.5K. AI-labelled content is NOT being suppressed on FB if it is original.
-- FB "GTA 6 Daily" (1 h old): "6 RARE GTA 6 cars you can steal for FREE — which one are you grabbing first?" Listicle + free + question CTA. Copy the template (number + rare + free + choose-one question).
-- FB GTA 6 video search = mostly fresh GTA V clips mislabelled #GTA6 with 1-10 reactions. Low competition on real post-launch tips on FB.
-- TikTok FYP: GTAWorld "Time for GTA 6" skyline 15.3K likes; TAMRIX "GTA 6 vs GTA 5 — the graphics upgrade is unreal" 24.6K saves/likes. Side-by-side "vs" comparison remains a reliable GTA hook.
-- FB AI niche searches: old or low-engagement (2-14 reactions); "AI Faceless Channel Blueprint 2026" (Money Printer PRO). Nothing new on Claude.
-### Hooks to test next batch
-1. "6 rare GTA 6 cars you can get for FREE — which one first?" (listicle, comment question)
-2. "How does GTA 6's police AI actually find you?" (how-it-works explainer)
-3. "GTA 6 vs GTA 5: the one upgrade nobody noticed" (vs format)
-4. "Stop doing this in GTA 6 — it's costing you money" (money tip, warning hook)
-5. "Real Cost: what Lucia's Vice City apartment costs in real Miami" (FB-safe own analysis)
-
-## Radar 2026-11-27
-- Windsor.ai "Facebook Page Insights" connector (Claude directory, also "Windsor.ai for Social Media").
-  Source: https://windsor.ai/connect/facebook-page-insights-mcp/ , https://windsor.ai/pricing/ (updated 22 Nov).
-  Real: Forever Free plan = 1 data source, 1 account, 30-day lookback, MCP included; metrics include Reels plays and
-  15/30/60 s + 95% watch counts. Since 15 Jun 2026 Meta no longer splits organic/paid reach (totals only). Cost: $0
-  (Basic $19-23/mo only if we want TikTok/YT in it too: not needed, vidIQ covers those). Fit: HIGH, it is our only FB stats
-  route. Action: Mohamed enables the connector in claude.ai and signs in with the FB account that owns the Page (his yes).
-- GTA 6 clipping market snapshot (FindClout, 18 Nov): 12 live campaigns, $45,080 posted budgets, median $1.00/1k views
-  (range $0.35-2.00), 3 streamer-clip campaigns, 6 music (need in-app sound = not automatic), budgets median $2,104.
-  Caveats: per-post caps, view minimums, budget runs out; realised pay on one marketplace ~$0.66/1k.
-  Source: https://findclout.com/gta-6-clipping/pay-rates/ , https://findclout.com/gta-6-clipping/campaigns/ .
-  Fit: streamer campaigns only (no sound needed). Action: include in 30 Nov proposal (Candidate C); retry the Content
-  Rewards discover page tomorrow (blocked today).
-- Social posting connectors (Blotato, Metricool, Windsor Social): listed at https://www.blotato.com/blog/best-claude-connectors-social-media .
-  Real but redundant: vidIQ already posts to YT/TikTok/FB. Fit: LOW. No action.
-- OpusClip: no new feature found this week beyond the 4.0 release (https://www.opus.pro/blog/opusclip-4-0). Connector + Pro
-  $29/mo still the plan for Candidate C.
-- YouTube enforcement is channel-level: one pattern across the last ~30 uploads can cut monetisation for all; on-camera
-  faces and niche education fared better; AI labels themselves are not penalised (TNW, 15 Jun 2026,
-  https://thenextweb.com/news/youtube-ai-slop-crackdown-faceless-creators-collateral-damage). Fit: direct risk to us. Action:
-  raise own-analysis share (Real Cost) to >= 1 in 3 uploads; vary the template (see idea 3 below).
-
-## 2026-11-27 ideas
-1. Big-number hook rule. Source: our 005 "sold 32.5 MILLION" = 99 views/h, 1,730 in 17 h (best ever) after we had "banned"
-   records. Why: a huge concrete number is a 1-second hook. Automate: batch script rejects a title without a number >= 1M or a
-   $ figure, unless it is a character twist. Impact: lift median day-1 from ~600 to 1,000+.
-2. Real Cost "price tag" Shorts in the 005 shape: one giant $ number first ("$653 BILLION to build Vice City"). Source: 005 +
-   Real Cost demand. Why: combines our best hook type with the only content that is safe on FB and protective on YouTube.
-   Automate: existing Real Cost scripts, first card = the total. Impact: same views as 005 with policy safety.
-3. Template variety to avoid the "mass-produced" pattern: rotate 3 visual formats (trailer B-roll / QS cost-card board /
-   map + numbers) and 2 voices. Source: TNW channel-level enforcement. Automate: engine.py STYLE flag. Impact: risk reduction.
-4. Clips cash test (Candidate C) as a 2-week paid pilot: OpusClip Pro $29 + 2 new accounts, streamer campaigns only.
-   Break-even = ~44k paid views at $0.66/1k. Source: FindClout snapshot above. Needs Mohamed's yes + sign-ups on 30 Nov.
-5. Daily FB numbers via Windsor (free) feeding this report, so FB-only decisions stop being guesses. Needs his one-time connect.
-
-## 2026-11-28 — Nightly read-only scan (FB Page + TikTok, Browser 2)
-Coverage: FB Reels feed 15 reels; FB video search x5 (GTA 6, GTA 6 tips, AI faceless channel, AI video automation, Claude AI automation);
-TikTok For You 14 videos. TikTok search blocked AGAIN by slider CAPTCHA (stopped per rules; not solved). (FB counts read from page text: approx.)
-### What's winning
-- FB feed: Hawk Creates "I built a secret underground house hidden beneath a mangrove from scratch!" ~2.8M likes / 18K comments.
-  Why: "I built X from scratch" + secret/hidden = curiosity + process payoff. GTA angle: "What a secret Vice City hideout would cost to build for real" (Real Cost).
-- FB feed: AI-labelled content keeps getting big numbers (Vishal Kumar AI romance ~505K, KArt creator AI bunny ~135K, Komal AI ~60K). AI label still not suppressing reach on FB.
-- FB "Smartest Workers" (Anaya) ~67K, "4K Explores" Dubai ~505K: satisfying/visual footage + short caption.
-- FB GTA 6 tips search (all < 5 h old): 2RayD "Stop going broke in Leonida — Which tip helped you most?" (warning hook + comment question, same shape as our hook #4);
-  "GTA 6 Tips, Clips and More" page "WHO NEEDS A WEAPON WHEN YOU HAVE BEER?!" 86 reactions in 4 h (funny mechanic discovery).
-  Heidy "GTA 6 MOBILE IS HERE?! How to download & play on mobile" = SCAM BAIT (no mobile version). Do NOT copy; possible debunk Short: "GTA 6 on mobile? It's a scam — here's why".
-- FB GTA 6 search otherwise = tiny (0-14 reactions) fresh clips, incl. AI stickman "GTA 6" animation (madu stikman world). Competition on FB still weak.
-- FB AI niche: "Claude AI Se Video Editing? Without CapCut!" (Amin Sati, 2 days, AI-labelled) — Claude-for-video tutorials are starting to appear in Hindi/Urdu.
-  "Automate AI videos with Google Flow on mobile using Antigravity (free)" (Epictube Sensei, 1 day). Digital Services Program "Claude, Claude Cowork, Claude Code" 18.4K / 2K shares (Jul) = Claude Cowork tutorials pull shares.
-- TikTok FYP: FKLzz "GTA 6 + DLSS 5 + 120 FPS" ~5.4K likes, 905 saves, 2,122 shares (shares > likes/3 = outlier for a small account). GTA 6 has NO PC version yet (PC rumoured Q1 2027),
-  so this is a mod/fake/edit — but "GTA 6 PC / max graphics" curiosity is huge. Safe angle: "When is GTA 6 coming to PC? What we know" (cite sources).
-- TikTok FYP: zoukayzie "+$9708.5 hrs maybe that's what it cost..." 167.6K likes, 26.6K saves — money-number-first caption again wins (supports the big-number rule).
-- TikTok FYP: GOLDMAN e-waste gold recovery 581.9K likes / 68.1K shares — "hidden value in junk" format.
-### Hooks to test next batch
-1. "GTA 6's first patch just changed the graphics — here's what players noticed" (news + before/after cards; cite Notebookcheck/Reddit)
-2. "Stop going broke in Leonida: 3 money mistakes in GTA 6" (warning hook + "which tip helped?" question)
-3. "GTA 6 on mobile? Don't download it — it's a scam" (debunk; protective + high search)
-4. "GTA 6 on PC with DLSS 5? Here's the truth" (PC release status explainer)
-5. "What a secret Vice City hideout would cost in real Miami" (Real Cost, FB-safe, from the 2.8M 'secret house' format)
+## Archive 26-28 Nov (condensed 29 Nov; full text in git history)
+- Applied rules: FB = own-analysis only; TikTok <= 18 s; strongest video at Slot B; big-number/$ hook; 'OUR MATH' card on news.
+- Still open: 'Who they were before GTA 6' series; hashtag-free titles A/B; Spanish GTA Shorts test; free YT Data API stats script (needs key).
+- Scan winners seen (any niche): ATM how-it-works AI explainer 2.9M likes; AI animal story 2.4M; secret underground house 2.8M;
+  e-waste gold 582K likes/68K shares; Claude/Google-Flow video tutorials (Hindi/Urdu). All later confirmed by Mohamed's reels (see MISSES).
+- GTA hooks backlog: 6 rare free cars; police AI explainer; GTA 6 vs 5 upgrade; mobile-scam debunk; PC/DLSS truth; secret hideout Real Cost.
+- Candidate C clips math: FindClout 18 Nov 12 campaigns, median $1/1k (realised ~$0.66); OpusClip Pro $29; Windsor free = FB stats route.
 
 ## Radar 2026-11-28
 - Kapwing "7 Best Claude Skills for YouTubers" (18 Nov, free ZIPs): /outliers (uses vidIQ), /youtube-script-researcher,
@@ -289,3 +205,35 @@ Note: TikTok search/feed numbers below are VIEWS (search grid) or likes/comments
   hook idea: "Every Florida Man moment in the GTA 6 trailers, ranked".
 - Infinity Gaming Gamezone #gta6 reel 73K reactions (generic hype edit) -> hype edits still work on FB; we stay with numbers.
 - 3D-cutaway crossover: "How Rockstar would BUILD Vice City's Leonida Keys bridge" isometric explainer (uses Card 1 engine).
+
+## Outliers 2026-11-29 (daily learning run, free web only; OutlierKit numbers are its own estimates)
+### O1 - SCORE 8/10 - NEW - Geo Map Animations (@GeoMapAnimations) = faceless MAP explainers, long-form
+- Age ~0.3 yr (~Aug 2026), 26.6K subs, 12.2M views, 93 videos, avg 131K/video, ~7 uploads/week, ~10:42 long.
+  Titles: "Where in the World is [X] BANNED? (2026 Map)", "Who Really LOVES and HATES [country]", "What if [continent] had a Battle Royale".
+  Est. $2-3K/mo ads (OutlierKit). https://outlierkit.com/channel/geomapanimations
+- Make free? YES: Natural Earth via npm world-atlas + PIL (tested tonight: tools/samples/map_sample.py, 0 credits). Kokoro VO.
+- RPM est. $4-8 long-form (geography/education). Fit 8/10: "Where is building CHEAPER than Dubai?", "Which countries Malayalis
+  work in (map)", "Every mega-project in the Gulf, mapped", GTA crossover "Every real place in Vice City on a real map".
+- Risk: high cadence (7/wk) is the engine of that channel; YT inauthentic rule needs our own data/script, not template slop.
+### O2 - SCORE 7/10 - NEW - Animated History (@AnimatedHistoryy) = hand-drawn history, "[NO AI]" in titles
+- Age ~1.1 yr, 100K subs, 12.5M views, only 21 videos, avg 593K/video, 11-35 min, est. $4-5K/mo ads.
+  https://outlierkit.com/channel/animatedhistoryy . Sister format: Genius History (2 yr, 41K subs, avg 235K) "ENTIRE History of [Country] in N min";
+  Historically (1.4M subs, 394M views, "ENTIRE History of ROME" 8M).
+- Make free? PARTLY: our crayon engine + map engine can draw it; "[NO AI]" is their selling point -> ours = "drawn by code, voiced by us".
+- Fit 7/10: "The ENTIRE history of Dubai / Kerala / the UAE in 12 minutes" = Mohamed's home ground; merges with Candidate E (crayon) + O1 (maps).
+### O3 - SCORE 6/10 - Buildenza (AI construction timelapse Shorts) - NOT new (reinforces Discovery Card 1)
+- First upload 27 Mar 2026; claims 8.0M views from 5 Shorts, 17K subs by 17 Apr (own promo page, unverified, sells a guide).
+  https://itsbuildenza.pages.dev/about . 100% AI video -> needs credits; our Blender/PIL cutaway is the free version.
+### O4 - SCORE 4/10 - The Paint Explainer (MS-Paint dark history, 3.3 yr, 2.0M subs, avg 1.9M) - too old for "new outlier", proves
+  crude-drawing explainers scale (top: "What dying on every planet would be like" 12M). Morbid topics: low fit.
+### O5 - SCORE 3/10 - Stickman 616 (Marvel lore, 19K subs, avg 242K) - IP-dependent; skip. My Craft Animation (Minecraft, 3.6M) - kids; skip.
+### Radar 2026-11-29 (tools & money, free reads)
+- Imagine_MCP (ImagineArt) is NOW CONNECTED in our sessions: has /explain skill ("infographic, diagram, explainer video"), generate_video,
+  generate_speech, captions. Credits-based (prior note: free 100/day). Action: batch may test 1 explainer clip ONLY with Mohamed's OK; never this run.
+- HyperFrames by HeyGen (HTML -> video) is in the connector directory (compose, render_video) + open-source skill on GitHub
+  (https://github.com/heygen-com/hyperframes). Fit: MEDIUM, overlaps our Remotion pipeline (tested 29 Nov). No action.
+- Stewdio (motion graphics by description) new in directory. Fit LOW-MEDIUM. No action.
+- YouTube "inauthentic content" rule (renamed from repetitious, Jul 2026) unchanged this week (https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/).
+- Facebook: no new global monetization change found; Nigeria-specific rule changes (9 Nov). Creator Fast Track unchanged.
+- TikTok median views by visual origin (revid index, 15 Sep 2026): AI-generated 151.7K, animation 121.3K, real-shot 67.3K
+  (https://www.revid.ai/blog/best-faceless-youtube-channels) -> animation/AI visuals outperform real footage on TikTok.

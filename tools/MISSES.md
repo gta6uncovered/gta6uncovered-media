@@ -8,3 +8,5 @@
 | 29 Nov | Crayon/stickman explainers, Ricks Clips | no | no outlier-channel hunt | (C) |
 | 29 Nov | Kayan Pink "Part 3" | no (outside scope) | music/politics, low fit | none needed |
 | 29 Nov night | (scout) TikTok search CAPTCHA after 1 query; FB video search low-signal | - | - | run TikTok search first, max 2 terms |
+| 29 Nov (learning run) | - (found by us first) Geo Map Animations / Animated History map+history explainers | YES, before Mohamed | - | outlierkit channel pages in daily hunt |
+| 29 Nov (learning run) | re-check: crayon/stickman (Crayon Capital) + 3D construction (Buildenza) surfaced again in our own hunt | now covered | - | - |

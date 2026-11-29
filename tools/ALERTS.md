@@ -1,5 +1,17 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-11-29 (daily learning run) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 8/10): faceless MAP-animation explainers. A 4-month-old channel already has 12.2M views.**
+- Geo Map Animations: ~0.3 years old, 26.6K subs, 93 videos, avg 131K views each, ~11 min long-form ("Where in the World is X
+  BANNED? (2026 Map)"). Animated History (1.1 yr): 100K subs from only 21 videos, avg 593K (hand-drawn history).
+  Source: https://outlierkit.com/channel/geomapanimations , https://outlierkit.com/channel/animatedhistoryy (OutlierKit estimates).
+- Why us: 100% free with code (world map data + PIL, tested tonight, 0 credits); long-form = watch hours + higher RPM;
+  Dubai/QS twist: "Where is building CHEAPER than Dubai?", "The ENTIRE history of Dubai in 12 minutes".
+- Prototype: tools/samples/map_sample_2026-11-29.png (numbers are PLACEHOLDERS). Suggest: fold into the 30 Nov proposal
+  next to D (3D cutaways) and E (crayon) as one "explainer engine" (maps + crayon + cutaway share the same code). Needs your YES.
+
+FYI: ImagineArt (Imagine MCP) now shows as connected in our sessions; not used (credits). Found before you? This one yes.
+
 ## 2026-11-29 night (discovery scout) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 9/10): 3D isometric "how it's built / where does the water go" cutaways are exploding on TikTok.**
 - Proof tonight: Vessel 1.8M views, 50-ton steel pile 1.3M, "where does the water go when your street floods" 489K,
