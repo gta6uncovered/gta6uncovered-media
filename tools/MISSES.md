@@ -1,0 +1,9 @@
+# Did we find it before Mohamed? (target: 0 misses/week)
+| Date | Link he sent (format) | Seen by us first? | Why missed | Fix added |
+|---|---|---|---|---|
+| 29 Nov | 9 AI reels (Desi Batman, talking animals, Claude connectors) | partly (AI animal story 27 Nov) | filed as GTA hooks | niche-agnostic cards (A) |
+| 29 Nov | Hackers pedia (Malayalam AI tutorials) | no | no Malayalam/creator-tutorial search | Malayalam + "Claude tutorial" terms (B) |
+| 29 Nov | Roblox + OpenArt | no | no AI-connector radar on reels | connector radar in scan |
+| 29 Nov | 3D construction explainers (4 reels) | partly (ATM explainer 2.9M, underground house 2.8M) | filed as GTA hooks | (A) + "how it's built/3D animation" terms |
+| 29 Nov | Crayon/stickman explainers, Ricks Clips | no | no outlier-channel hunt | (C) |
+| 29 Nov | Kayan Pink "Part 3" | no (outside scope) | music/politics, low fit | none needed |

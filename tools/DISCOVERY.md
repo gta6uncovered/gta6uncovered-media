@@ -1,0 +1,25 @@
+# Discovery system (fixed 29 Nov 2026 after Mohamed: "all these ideas came from the videos I shared")
+
+## Root cause (found by reading our own logs)
+1. We SAW the winners but filed them as "GTA hooks". Nightly scan 27 Nov saw "How Do ATMs Know What to Do?" (AI explainer,
+   2.9M likes) and an AI animal story (2.4M); 28 Nov saw "secret underground house" (2.8M), Claude video-editing tutorials,
+   e-waste gold (582K). Every one was turned into "a GTA angle" instead of asking "is this a better business than GTA?"
+   = tunnel vision. The scan's own instructions asked only for hooks for the GTA batch.
+2. Our searches were GTA/Claude keywords only, so we only looked where we already were.
+3. The Page's feed is 4 days old; Mohamed's personal feed is trained by years of his taste, so it shows formats ours doesn't.
+4. Nobody owned "act on it": findings went into IDEAS.md and waited for the 30 Nov proposal. No proof, no alert.
+5. No scoreboard: we never measured whether he found things before us.
+
+## The fix (permanent)
+A. NICHE-AGNOSTIC SCAN. Nightly scan logs every reel/video with >= 100K reactions OR shares >= 5% of reactions, in ANY niche,
+   as a FORMAT card: niche, format, hook, numbers, age, "can we make it free with code/AI? (yes/partly/no)", est. RPM, fit with
+   Mohamed (QS/civil, Malayalam, Dubai). GTA hooks are a separate, second list.
+B. WIDER EYES. Search terms rotate across: explainer, how it works, how it's built, animation, stickman, cartoon story,
+   3D animation, satisfying, business story, money, AI story, Malayalam, Dubai, engineering. Plus the For You / Reels feeds.
+   The Page and TikTok accounts follow/watch broad educational-animation creators only via WATCHING (never follow/like).
+C. OUTLIER CHANNEL HUNT (learning run, free): WebFetch public OutlierKit / Social Blade pages and WebSearch for
+   "faceless channel" + "subscribers" growth stories; find channels < 18 months old with avg >= 100K views/video.
+D. SCORE + ESCALATE. Each format card gets a score (views proof x can-make-free x RPM x fit). Score >= 7/10 -> ALERTS.md top
+   + a free PROTOTYPE frame/clip made within 24 h (like tools/samples/crayon_sample.py) -> shown in the next 12:15 check-in.
+E. SCOREBOARD tools/MISSES.md: every link Mohamed sends is checked against our logs: "seen before him?" yes/no.
+   Target: 0 misses per week. Each miss -> one new search term or source added the same day.

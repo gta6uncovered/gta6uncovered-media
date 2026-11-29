@@ -137,3 +137,5 @@ The main chat's daily 12:15 PM UAE check-in relays the batch to him, collects "a
     in Mohamed's Chrome (Browser 2). Saves tools/data/stats-YYYY-MM-DD.md. If the PC is off, skip stats that day (posting continues).
   - Research: WebSearch / WebFetch; video study = Chrome page text + YouTube "Show transcript" (free), Facebook reel captions.
   - Nightly Chrome scan (FB + TikTok) is free.
+
+## DISCOVERY SYSTEM (29 Nov 2026) — read tools/DISCOVERY.md. Every scan/learning run follows A-E. Log misses in tools/MISSES.md.
