@@ -1,5 +1,19 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-11-29 night (discovery scout) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 9/10): 3D isometric "how it's built / where does the water go" cutaways are exploding on TikTok.**
+- Proof tonight: Vessel 1.8M views, 50-ton steel pile 1.3M, "where does the water go when your street floods" 489K,
+  "glass bridge in your backyard" 287K (18 days old), balcony 195K. Many channels are only weeks old.
+- Our version: Dubai infrastructure + "OUR MATH" cost card (your QS edge). Free prototype frame:
+  tools/samples/cutaway_sample_2026-11-29.png. Needs your YES: make it the lead of the 30 Nov proposal (candidate D)?
+  And please give a real AED/m rate for a 1.2 m storm drain (the frame shows a placeholder).
+
+**2. NEW FORMAT FOUND (score 7/10): "most expensive ___ in UAE" wealth hook = 317K likes, 37K saves, 17K shares.**
+- Faceless version: ranking bars + "what it costs to BUILD vs what it SELLS for". Prototype (placeholder values):
+  tools/samples/dubai_cost_ranking_sample_2026-11-29.png. No yes needed yet; folds into candidate D/E.
+
+FYI: TikTok search hit a CAPTCHA after 1 query (not solved, skipped). Facebook video search is low-signal (old posts).
+
 ## 2026-11-28 (daily learning run)
 **1. We are about to go blind on numbers. Needs your YES (5 minutes, free).**
 - What: vidIQ credits are at 25 (they renew 20 Dec). Our rule is no paid calls under 30, so from tomorrow we cannot read

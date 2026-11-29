@@ -229,3 +229,63 @@ Alternative/complement: AI video connector (ImagineArt free 100 credits/day, Ope
 - 1 day old: 36.8K likes, 1,361 comments, 3,259 saves, 1,287 shares. Live clip + big word-by-word lyric captions (CapCut), "Part 3".
 - Lessons we can use: (1) numbered PARTS make people go back for Part 1/2 and wait for Part 4; (2) saves (9% of likes) come
   from emotional, quotable lines; (3) captions word-by-word. Topic is political/music: not our lane, we stay non-political.
+
+## Discovery 2026-11-29 (nightly scout, read-only, Browser 2)
+Scanned: FB Reels feed 26 reels (Page account), TikTok For You ~12 videos (many LIVE items skipped).
+Searches: FB video "how it's built", "3D animation engineering", "crayon animation story", "business story animation";
+TikTok "how it's built animation" (OK). TikTok "stickman explained" + "AI story series" -> slider CAPTCHA, skipped (not solved).
+Process lesson: FB video search returns old, unsorted posts (2011-2021 mostly) = low signal. TikTok search is the best
+format radar (shows views + date) but CAPTCHAs after ~2 queries -> do TikTok search FIRST next run, max 2 terms.
+Note: TikTok search/feed numbers below are VIEWS (search grid) or likes/comments/saves/shares (feed); FB = reactions/comments/shares.
+
+### Card 1 - SCORE 9/10 - 3D isometric "How a patch of dirt becomes X" / "Where does the water go" cutaways
+- Niche: construction / infrastructure explainers. Format: clean low-poly isometric 3D, soil cross-section, step-by-step build,
+  one big word on screen per beat, calm VO, 30-60 s, "in YOUR backyard" framing.
+- Proof (TikTok search "how it's built animation"): voltrex44 "How Engineers Built The Vessel at Hudson Yards" 1.8M views;
+  Outdoor.998 "How do you drive a 50-ton steel pile into the ground?" 1.3M (16 Oct); Hidden By Design "Where does the water go
+  when your street floods?" 489K (26 Oct); The Building Box "glass bottom bridge over a canyon in your backyard" 287K (11 Nov),
+  "patch of dirt -> farm" 22K, "pond -> oasis" 54K; Danny Diaries "How to build a balcony" 195K (6 Nov); You Build Different
+  "strip of dirt -> airport" 53K. FB feed: BuildTangle "What if you built a water tower for your house?" 11K reactions / 650
+  shares (5.9%); Ashen Throne "How did ancient China build a canal through a mountain?" 15.5K.
+- KEY: many of these channels are weeks old (Oct-Nov 2026) and already at 100K-1.8M = format is exploding now, not saturated yet.
+- Make it free? YES (Blender bpy headless tested 29 Nov; PIL isometric frame tested tonight: tools/samples/cutaway_sample.py).
+- RPM: education/engineering, est. $4-8 long-form, Shorts low; FB in-stream better than gaming.
+- Fit: 10/10 (civil/QS; Dubai angle: storm drains after the 2024 floods, Palm, Metro, desalination; "OUR MATH" cost card).
+- Prototype: tools/samples/cutaway_sample_2026-11-29.png ("Where does the water GO when a Dubai street floods?").
+  The AED/m figure on it is a placeholder for Mohamed to set from real rates.
+
+### Card 2 - SCORE 7/10 - "Most expensive ___ in UAE" wealth / real-estate hook
+- TikTok FYP: amir.kadiev "The most expensive thing in the world" (#uae #AbuDhabi #realestate): 317K likes, 1.9K comments,
+  37.3K saves (12%), 16.9K shares (5.3%). Talking/real-footage creator; faceless version = ranking frames + our cost math.
+- Make it free? PARTLY (rankings/charts/isometric free; real photos are copyright -> use our own renders/maps).
+- RPM: real estate/finance high ($8-15 long-form). Fit: 9/10 (Dubai QS: "what it costs to BUILD vs what it SELLS for").
+- Prototype: tools/samples/dubai_cost_ranking_sample_2026-11-29.png (values are TBC placeholders).
+
+### Card 3 - SCORE 6/10 - AI "impossible build" clips (Build in Seconds)
+- TikTok FYP: "They built a tiny flying house... and took it over the water!" 58.5K likes, 4.5K saves, 6.8K shares (11.6%).
+- Format: 10-20 s AI-generated build fantasy, no VO, caption hook. Free? PARTLY (needs AI video credits). RPM low; fit 6.
+
+### Card 4 - SCORE 5/10 - AI DIY/farming hacks with affiliate link
+- FB: ร้านรอบบ้าน (labelled "AI content") "Raise shrimp in a canvas box" 131K reactions / 791 comments / 3.6K shares,
+  caption carries a Shopee affiliate link. Money is affiliate, not ads. Free? PARTLY (AI video). Fit low (no UAE affiliate set up).
+- Related: Ghibli ASMR Cravings (AI Ghibli-style cooking ASMR) 85.2K reactions / 327 shares. Free? partly. Fit 3.
+
+### Card 5 - SCORE 6/10 - Kids animation "printing money" (Kbaby Designs)
+- FB: "Who woulda thought these kids videos would be PRINTING" #youtubeautomation 2.3K reactions / 978 comments / 430 shares (19%).
+- Made-for-kids = low RPM + no comments; skip unless nothing else works.
+
+### Tool/meta radar (not formats, but free pipelines to test)
+- ReachMora: "free open-source app researched, wrote, animated and edited a full cartoon video by itself, $0" = OpenCode +
+  free MiMo V2.6 Flash model + ReachMora skill. Worth a test vs our PIL crayon engine.
+- vidIQ "5 most profitable faceless niches 2026" 4.9K reactions / 678 shares (13.8%) - niche-list content shares well.
+- Mr. Union "Claude can create animated Reels using code" 6.2K views; Emerge AI "15 lakh views/day infographics with 1 Claude
+  command"; Chukwuma Nwokeji "Claude Code + YouTube" 9.6K / 880 shares. Claude-video tutorials keep surfacing = Mohamed's
+  own "how I automate it" channel is a later option (Malayalam).
+- Other big but not-for-us: The Daily Show politics 173K-267K; Cat Lovers of Bangladesh 274K/13K shares; cooking ASMR
+  (Tomahawk 231K likes/18K shares; Cook In Nature 137K) = real footage.
+
+### GTA 6 hooks (separate list)
+- Hotline Nights "Nah for real, what did I even do" #gta6 #alligator -> the trailer alligator/Florida-Man memes still pull;
+  hook idea: "Every Florida Man moment in the GTA 6 trailers, ranked".
+- Infinity Gaming Gamezone #gta6 reel 73K reactions (generic hype edit) -> hype edits still work on FB; we stay with numbers.
+- 3D-cutaway crossover: "How Rockstar would BUILD Vice City's Leonida Keys bridge" isometric explainer (uses Card 1 engine).
