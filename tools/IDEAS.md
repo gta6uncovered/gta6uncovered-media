@@ -209,3 +209,18 @@ fully scripted, free. Quality gap: needs CC0 assets (Poly Haven / Kenney) + fast
 Alternative/complement: AI video connector (ImagineArt free 100 credits/day, OpenArt) for "3D construction animation" clips.
 -> New candidate D for the 30 Nov proposal: English "How it's built" 3D construction explainer page (Facebook + YouTube Shorts),
    plus "Real Cost" numbers on each build (our edge: quantity x rate = cost).
+
+## 2026-11-29 3 more reels from Mohamed: hand-drawn / cartoon EXPLAINER channels made with Claude
+- "Get Rich With Me": AI animation channel, Ricks Clips style, shows real Studio stats (50.8K views, 2:59 avg view duration,
+  851 shares, 1.5K likes), "Drop SKILL" CTA (107 comments). Second reel: Roblox "2000 vs 2026" comparison Shorts.
+- Ricks Clips (@RicksClips3000): true-story-with-a-twist 2D cartoon Shorts; 15 newest Shorts = 167M views; format took off Oct 2026
+  (https://www.revid.ai/true-story-cartoon-shorts).
+- Trywithmark "Create viral stickman videos using Claude": shows Crayon Capital, crayon/stickman BUSINESS stories (JP Morgan,
+  Steve Jobs, Anthropic, TSMC, Nvidia, Ozempic, Petrodollar...). Crayon Capital: created 31 Mar 2025, 233K subs, ~17M views,
+  only 27 videos (Social Blade); OutlierKit: 258K subs, 19.2M views, 30 videos, avg 640K views/video.
+- Why it matters: LONG-FORM + business/finance = high RPM (animation storytelling ~$3-7 RPM, finance higher) + watch hours for YPP.
+- WE CAN MAKE IT 100% FREE WITH CODE (tested 29 Nov): tools/samples/crayon_sample.py draws crayon stickmen, buildings and
+  $ numbers with PIL; our engine already does voice (Kokoro) + timing. No AI video credits needed.
+- -> Candidate E for the 30 Nov proposal (my lead): "crayon stickman" explainers of how famous things were BUILT and what they
+  REALLY COST (Burj Khalifa, Palm Jumeirah, Panama Canal, Channel Tunnel, Hoover Dam...), long-form 8-12 min + Shorts cut-downs,
+  English, YouTube first + Facebook. Combines Crayon Capital's proven format with Mohamed's QS edge (quantity x rate = cost).
