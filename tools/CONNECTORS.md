@@ -14,3 +14,9 @@ vidIQ (posting free; research credits low), Windsor.ai for Social Media (FB stat
 ## Considered, not now
 OpenArt (40 trial credits then paid), Creative Claw / AITOPIA / Abracadabrax (paid credits), Windsor full (YouTube/TikTok need paid plan),
 TikTok for Business / Adspirer / Supermetrics (ads tools, we don't run ads), Posty (vidIQ already posts).
+
+## Imagine MCP — connected 29 Nov 2026 (free plan)
+- Test: 1 image (imagine-art-2.0, 9:16, 3D house cutaway) = 25 credits -> free plan = 4 images/day (100 credits/day).
+  Video generation is not realistic on the free plan. Use: 3-4 hero stills/day (backgrounds, character sheets) animated by our engine.
+- Blocker: our workspace cannot download from asset.imagine.art (network allowlist). Fix = Mohamed adds asset.imagine.art in
+  claude.ai Settings > Capabilities (allowed domains). Until then images are only viewable in chat.
