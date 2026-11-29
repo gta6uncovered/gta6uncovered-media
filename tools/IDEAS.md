@@ -193,3 +193,19 @@ TikTok For You 14 videos. TikTok search blocked AGAIN by slider CAPTCHA (stopped
   - OpenArt MCP (https://mcp.openart.ai/mcp): free to connect, 40 trial credits, then paid; models Kling 3, Seedance 2.5, Gemini Omni Flash.
   - ImagineArt "Imagine MCP": free tier 100 credits/day, no card (per Artlist comparison, Nov 2026) -> test for the Malayalam character series.
   Action: include in 30 Nov proposal; Mohamed adds the custom connector + signs in (his account).
+
+## 2026-11-29 4 reels from Mohamed = ONE pattern: 3D "how it's built / how it works" construction explainers
+| Reel | Reactions / comments / shares |
+|---|---|
+| Hidden Home "What a hole in your yard can become: a biogas plant" (#Engineering #HowItWorks #Construction) | 207K / 571 / 14K |
+| Jian Zhang, pipe/water-pressure device explainer (one big word per beat: ELECTRICITY, BUT, SHAKES) | 46.5K / 195 / 3.2K |
+| Ashen Throne "How engineers stop landslides from destroying your home" (#3danimation) | 32.5K / 136 / 3K |
+| Off the Bill, slatted goat floor on four posts (DIY build) | 699 / 35 / 45 |
+Format: clean 3D cutaway (house + soil section), slow build-up step by step, one big word on screen at a time, calm voice,
+"YOUR home/yard" framing, satisfying reveal. Shares are huge (7% of reactions) = people send it to family.
+FIT: perfect for Mohamed (civil/QS). Original 3D = Facebook-originality-safe; engineering/education pays better than gaming.
+HOW WE MAKE IT (tested 29 Nov): Blender runs headless in our workspace (pip bpy 5.3, Eevee renders a 1080x1920 frame) ->
+fully scripted, free. Quality gap: needs CC0 assets (Poly Haven / Kenney) + fast engine (Workbench/low-sample Eevee) for speed.
+Alternative/complement: AI video connector (ImagineArt free 100 credits/day, OpenArt) for "3D construction animation" clips.
+-> New candidate D for the 30 Nov proposal: English "How it's built" 3D construction explainer page (Facebook + YouTube Shorts),
+   plus "Real Cost" numbers on each build (our edge: quantity x rate = cost).
