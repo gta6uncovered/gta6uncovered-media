@@ -183,3 +183,13 @@ TikTok For You 14 videos. TikTok search blocked AGAIN by slider CAPTCHA (stopped
 
 ## Calendar
 - 1B Followers Summit AI Film Award: SKIPPED 2026 (Mohamed, 29 Nov). Next edition likely opens ~late Sep 2027: start story in Oct 2027. Rules 2027 ed.: 5-7 min, 70% Dreamina Seedance, 16:9 1080p, EN subs, 5 themes.
+
+## 2026-11-29 reel from Mohamed: Vibedirector.AI "Claude + Roblox = $517/day"
+- Method shown: find a viral Roblox story-Shorts channel (R6Rants, ~1M+ views per Short), add OpenArt as a custom connector in Claude,
+  let Claude "vibe direct" Roblox-style story videos (up to 5 min). Shows someone's "Estimated revenue $3,308" screenshot.
+- Verdict: OpenArt promo; $517/day unverified. Roblox story audience = kids -> "made for kids" (low RPM, no comments);
+  cloning a channel = inauthentic-content risk. NOT for us as-is.
+- USEFUL PART: AI video generation can run INSIDE Claude via connectors -> automatable AI scenes for our own series.
+  - OpenArt MCP (https://mcp.openart.ai/mcp): free to connect, 40 trial credits, then paid; models Kling 3, Seedance 2.5, Gemini Omni Flash.
+  - ImagineArt "Imagine MCP": free tier 100 credits/day, no card (per Artlist comparison, Nov 2026) -> test for the Malayalam character series.
+  Action: include in 30 Nov proposal; Mohamed adds the custom connector + signs in (his account).
