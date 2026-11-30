@@ -1,150 +1,39 @@
-# GTA6 Uncovered: ideas backlog (appended by the daily learning task, keep under 200 lines)
+# GTA6 Uncovered: ideas backlog (rewritten by the daily learning task, keep under 250 lines; full history in git)
 
-## Second channel (proposal due Monday 30 Nov batch)
+## Second-channel candidates (all scored in tools/OPTIONS.md; decision pending with Mohamed)
+### A: Malayalam AI-character series "Pravasi Pappan" (Facebook first) - proposal in tools/PROPOSALS.md
+- Proof: @naan_babybro AI toddlers 452.9K likes in 1 day; "Dino Mukk" 2.1M IG views; Kerala Police AI-crow 2M community.
+- Stack: Claude script -> character stills -> image-to-video (Google Flow 50 credits/day free; paid APIs ~$55-80/mo) ->
+  Sarvam Bulbul Malayalam TTS (~Rs 0.80/episode, confirmed 28 Nov) -> ffmpeg captions. Kokoro has no Malayalam.
+- Money: FB Content Monetization (invite-only); Creator Fast Track $1,000/mo x3 at 100K followers elsewhere (milestone).
+- Risks: AI labels, character consistency, low India/Gulf RPM.
+### B: "GTA 6: The Real Cost" as its own channel -> leaning: keep it INSIDE the main channel (one channel compounds faster).
+### C: GTA stream-clips page for paid clipping campaigns (separate accounts only)
+- OpusClip connector + Pro $29/mo for Twitch; campaigns ~$0.66-1 per 1K views; 1M views/mo ~ $1,000. Never on GTA6 Uncovered.
+### Research method (Scott Smith reel): find channels < 100K subs with 1M+ view videos in the last 60 days; copy the
+  title TEMPLATE, never the content.
 
-### Candidate A: Malayalam AI-character story series (Facebook Reels first)
-- Examples: @naan_babybro "Greedy brother Part 1" (AI toddlers, Malayalam/Tamil): 452.9K likes, 12.5K comments in 1 day (Mohamed, 24 Nov).
-  "Dino Mukk" (Storytellers Union, dir. Gokul Pillai): AI Malayalam short, 2.1M organic Instagram views, 2,500+ AI images,
-  7-8 days production (https://animationxpress.com/?p=1625247). Kerala Police AI-crow reels built a 2M Instagram community (Onmanorama, Aug 2026).
-- Production (fully automatic): script in Malayalam (Claude) -> character stills (consistent character sheet) -> image-to-video
-  -> Malayalam TTS -> ffmpeg captions. Image-to-video prices (Aug-Sep 2026): Pruna P-Video $0.02/s 720p (draft), LTX-2.3 Fast
-  $0.06/s 1080p with audio, Wan 3.0 $0.083/s 720p, Kling 3.0 Std $0.084/s, Hailuo 2.3 $0.28 per 6 s
-  (https://invideo.io/blog/ai-video-model-pricing, https://aireiter.com/blog/cheapest-image-to-video-api).
-  A 30 s episode (6 x 5 s) = ~$1.80 on LTX-2.3 Fast, ~$0.60 draft tier; x1.5 for retries. 1 episode/day = ~$55-80/month.
-  No free API tier found; Kling web plan gives 66 free credits/day (manual, not automatic).
-- Money from UAE: Facebook Content Monetization (invite-only, performance-based; program grew from <3M to 12M participants,
-  https://nextbillion.net/news/creators-are-cashing-in-on-a-facebook-renaissance/). Meta paid ~$3B to creators in 2025, ~60% from Reels.
-- Risks: AI labels required; Meta reduces reach for unoriginal/reposted content; Malayalam TTS quality must be checked;
-  character consistency across episodes; vendor earnings claims (theprint BrandIt) are sponsored and unverified.
-- TODO before 30 Nov: find 3 more Malayalam AI series pages with view counts.
-- 28 Nov: Malayalam TTS CONFIRMED: Sarvam Bulbul v3 Malayalam page, voices incl. Shubh, Shreya, Manan, Ishita, Manglish
-  code-switching, Rs 20 per 10K chars, free trial, no card (https://www.sarvam.ai/apis/text-to-speech/malayalam).
-  A 30 s episode (~400 chars) = ~Rs 0.80. TTS cost is negligible; image-to-video (~$55-80/month) is the real cost.
-- 26 Nov: TTS cost: Sarvam Bulbul v4 Flash INR 2 per 1,000 chars (v3 INR 3), INR 100 free credits on signup
-  (https://docs.sarvam.ai/api-reference-docs/getting-started/pricing). A 30 s Malayalam script (~400 chars) = ~INR 0.80. Malayalam
-  support not stated on the pricing page: confirm on the Bulbul model page before proposing. Kokoro has no Malayalam.
-- 26 Nov: PRO for A: Meta's originality rule (Mar 2026) rewards fully original content; an AI story series we write ourselves is
-  100% original, unlike trailer-based GTA clips. Market signal: ManoramaMAX launched "Khushi", a 100-min Malayalam AI-animated
-  kids' film, 14 Nov 2026 (https://www.onmanorama.com/entertainment/entertainment-news/2026/11/18/manoramamax-launches-khushi-jungle-adventure.html).
-- 26 Nov: Creator Fast Track (Meta) pays $1,000/month guaranteed for 3 months to creators with 100k+ followers on TikTok/YT/IG
-  (https://about.fb.com/news/2026/03/creator-fast-track-grow-your-audience-earn-money-on-facebook/). Not reachable now; it is a
-  milestone to aim at: 100k TikTok followers unlocks FB money without waiting for an invite.
-
-### Candidate B: pure "GTA 6: The Real Cost" channel (English, long-form + Shorts)
-- Proof of demand: "Could you afford Vice City as a law-abiding citizen?" (https://www.gameshub.com/news/features/gta-6-vice-city-lifestyle-cost-2872949/),
-  "Buying everything Rockstar is selling for GTA 6 costs $1,700" (https://www.gtaboom.com/buying-everything-rockstar-is-selling-for-gta-6-will-cost-you-1700),
-  Mark Tilbury "GTA 6 saves you $5,000" went viral (beebom, Insider Gaming).
-- Pro: long-form earns watch hours toward the doubled YPP bar; personal-finance angle has far higher RPM than gaming.
-- Con: could just be our main channel's long-form slot instead of a new channel (one channel compounds faster). Leaning: B goes INTO the main channel.
-
-## From Mohamed's reels, 26 Nov 2026
-### Second-channel candidate C: GTA 6 stream-clips page for paid clipping campaigns (strong)
-- Reel (Faceless Launchpad): OpusClip now plugs into Claude, so you can paste a GTA 6 launch-stream link, get ranked vertical clips with captions and titles, and queue them. It claims a clips channel got 1.6M views on one clip in its first day (unverified).
-- Why it fits: this unblocks the BIG Content Rewards pools we skipped on 23 Nov because we couldn't download Twitch: Reach GTA 6 $20K pool, Kai Cenat $10K pool, Lacy $12.5K, Lauren Hamden $1.50/1K, AsianJeff. Those pay ~$1-2 per 1K views with no follower minimum and no in-app sound, so it is fully automatic, and it pays UAE creators (unlike TikTok).
-- Tool: the OpusClip connector exists in the Claude directory (not installed). Twitch import needs OpusClip Pro at $29/month (300 source minutes, about 5 h of stream); Starter at $15 covers YouTube links only.
-- Must run on SEPARATE new clip accounts (TikTok + YouTube Shorts; Facebook Page optional). Never put stream clips on GTA6 Uncovered, or the reused-content risk kills its monetization. Account sign-ups are Mohamed's.
-- Math: 1M clip views/month at about $1/1K = about $1,000. Campaign budgets cap and move fast, so check live budgets before each batch.
-### Research method upgrade (Scott Smith reel, 804 reactions)
-- Find ANOMALIES: channels under 100K subs with videos at 1M+ views in the last 60 days. That proves the topic and packaging, not channel size.
-- Dissect their top 10 recent videos: core topic, title template, emotional trigger. Then generate our titles on the same proven template (never copy content).
-- Apply in the daily hunt (vidiq_outliers on Sundays; vidiq_youtube_search + views/subs ratio on other days).
-
-## Archive 26-28 Nov (condensed 29 Nov; full text in git history)
+## Archive 26-28 Nov (condensed; full text in git history)
 - Applied rules: FB = own-analysis only; TikTok <= 18 s; strongest video at Slot B; big-number/$ hook; 'OUR MATH' card on news.
-- Still open: 'Who they were before GTA 6' series; hashtag-free titles A/B; Spanish GTA Shorts test; free YT Data API stats script (needs key).
-- Scan winners seen (any niche): ATM how-it-works AI explainer 2.9M likes; AI animal story 2.4M; secret underground house 2.8M;
-  e-waste gold 582K likes/68K shares; Claude/Google-Flow video tutorials (Hindi/Urdu). All later confirmed by Mohamed's reels (see MISSES).
-- GTA hooks backlog: 6 rare free cars; police AI explainer; GTA 6 vs 5 upgrade; mobile-scam debunk; PC/DLSS truth; secret hideout Real Cost.
-- Candidate C clips math: FindClout 18 Nov 12 campaigns, median $1/1k (realised ~$0.66); OpusClip Pro $29; Windsor free = FB stats route.
-
-## Radar 2026-11-28
-- Kapwing "7 Best Claude Skills for YouTubers" (18 Nov, free ZIPs): /outliers (uses vidIQ), /youtube-script-researcher,
-  /footage-check, /kai-rough-cut, /packaging (25-point title+thumbnail check), /upload-pack (SEO, chapters, SRT, pinned
-  comment), /community-post; bonus /make-it-global (translate + dub). Source:
-  https://www.kapwing.com/resources/best-claude-skills-for-youtubers/ . Real: yes, SKILL.md files; some need Kapwing or
-  vidIQ credits. Cost: $0 to read. Fit: HIGH for /packaging + /upload-pack logic (we can copy the checklists into our own
-  pipeline, no credits); /make-it-global = cheap route to Spanish/Portuguese GTA Shorts later. Action: next batch run
-  downloads the ZIP into scratch, reads it (third-party code: read only, never run), ports the packaging checklist.
-- "AI Producer by OpusClip" connector is in the Claude directory (separate from the OpusClip clips connector): AI editing
-  tools build_captions, find_broll, enhance_voice, frame_speaker. Fit: MEDIUM; our engine already does captions/B-roll.
-  Only matters for Candidate C. No action until C is approved.
-- YouTube Shorts originality (1 Oct 2026, TeamYouTube "Prioritizing original content on Shorts"): re-uploads with nothing
-  added get less reach and are excluded from the Shorts Creator Pool; template edits and voice-over describing on-screen
-  action are not "original" (https://ppc.land/re-uploaded-shorts-lose-reach-as-youtube-favours-original-clips/). Fit:
-  direct risk to our trailer-narration Shorts. Action: own-analysis share to >= 1 in 2 by 10 Dec (see ALERTS).
-- Free stats route: YouTube Data API v3 = 10,000 quota units/day free, videos.list costs 1 unit
-  (https://developers.google.com/youtube/v3/determine_quota_cost). One API key (Mohamed, Google Cloud console, 5 min)
-  replaces all paid vidIQ stats calls. Windsor.ai free plan still the FB route (directory: "Windsor.ai for Social Media").
-- Content Rewards discover page: blocked again (2nd day). OpusClip's own article (updated 22 Nov): payouts only after review
-  (~72 h) and a minimum view threshold, bot score on every submission, payout trouble in non-Stripe countries
-  (https://www.opus.pro/blog/content-rewards). UAE is a Stripe country, so payout should work; verify in Whop settings.
-- No new Facebook monetization changes found this week; YPP 2027 doubling (1 Feb) unchanged.
-
-## 2026-11-28 ideas
-1. Pre-draft checklist in RUNBOOK (length <= 18 s, strongest video at Slot B, title has number/$/twist, own-analysis
-   flag). Source: 012/013 shipped at 21 s and RC at Slot C despite written lessons. Automate: engine.py prints PASS/FAIL;
-   batch refuses to draft a FAIL. Impact: stops repeating known mistakes.
-2. "Add-value" Short format for news: every news Short gets one own-made comparison card (e.g. "30 FPS = 33 ms per frame vs
-   17 ms at 60", or a cost-per-hour sum) so the video is analysis, not narration. Source: YT 1 Oct originality
-   rule. Automate: CARDS template "OUR MATH". Impact: protects Shorts reach and the channel's YPP review.
-3. Price/wallet series in the 011 shape: "GTA 6 costs you $X per hour played", "Ultimate Edition: $20 for what?",
-   "Series S owners: the $X upgrade question". Source: 011 = 57/h, 012 = 30/h + best engagement. Impact: our best
-   repeatable hook family; FB-safe when it is our own math.
-4. Free stats pipeline: a 30-line script calling YouTube Data API videos.list for all our IDs, run by every learning task
-   at 0 credits. Needs the API key. Impact: saves ~150 credits/month for discovery calls.
-5. Spanish GTA Shorts (second-language test) with the same engine: Kokoro has Spanish voices; GTA audience in LatAm/Spain
-   is large and competition lower. Source: Kapwing /make-it-global idea. Automate: translate LINES, ef_dora/em_alex voice.
-   Impact: a second, cheap reach channel; propose after the 30 Nov decision.
-
+- Still open: 'Who they were before GTA 6' series; free YT Data API stats script (needs Mohamed's key, 10K units/day free);
+  Spanish GTA Shorts test (Kokoro ef_dora/em_alex); pre-draft PASS/FAIL checklist in engine.py; price/wallet series
+  ("GTA 6 costs you $X per hour played").
+- Tools noted: Kapwing Claude skills for YouTubers (/packaging, /upload-pack - port checklists, read only); AI Producer by
+  OpusClip (only for C); YT Shorts originality rule 1 Oct 2026 (re-uploads/narration of on-screen action = not original).
+- Scan winners seen before Mohamed sent them (filed wrongly as GTA hooks): ATM explainer 2.9M, AI animal story 2.4M,
+  underground house 2.8M, e-waste gold 582K. See MISSES.md.
 
 ## Calendar
-- 1B Followers Summit AI Film Award: SKIPPED 2026 (Mohamed, 29 Nov). Next edition likely opens ~late Sep 2027: start story in Oct 2027. Rules 2027 ed.: 5-7 min, 70% Dreamina Seedance, 16:9 1080p, EN subs, 5 themes.
+- 1B Followers Summit AI Film Award: SKIPPED 2026. Next edition ~late Sep 2027: start story Oct 2027.
 
-## 2026-11-29 reel from Mohamed: Vibedirector.AI "Claude + Roblox = $517/day"
-- Method shown: find a viral Roblox story-Shorts channel (R6Rants, ~1M+ views per Short), add OpenArt as a custom connector in Claude,
-  let Claude "vibe direct" Roblox-style story videos (up to 5 min). Shows someone's "Estimated revenue $3,308" screenshot.
-- Verdict: OpenArt promo; $517/day unverified. Roblox story audience = kids -> "made for kids" (low RPM, no comments);
-  cloning a channel = inauthentic-content risk. NOT for us as-is.
-- USEFUL PART: AI video generation can run INSIDE Claude via connectors -> automatable AI scenes for our own series.
-  - OpenArt MCP (https://mcp.openart.ai/mcp): free to connect, 40 trial credits, then paid; models Kling 3, Seedance 2.5, Gemini Omni Flash.
-  - ImagineArt "Imagine MCP": free tier 100 credits/day, no card (per Artlist comparison, Nov 2026) -> test for the Malayalam character series.
-  Action: include in 30 Nov proposal; Mohamed adds the custom connector + signs in (his account).
-
-## 2026-11-29 4 reels from Mohamed = ONE pattern: 3D "how it's built / how it works" construction explainers
-| Reel | Reactions / comments / shares |
-|---|---|
-| Hidden Home "What a hole in your yard can become: a biogas plant" (#Engineering #HowItWorks #Construction) | 207K / 571 / 14K |
-| Jian Zhang, pipe/water-pressure device explainer (one big word per beat: ELECTRICITY, BUT, SHAKES) | 46.5K / 195 / 3.2K |
-| Ashen Throne "How engineers stop landslides from destroying your home" (#3danimation) | 32.5K / 136 / 3K |
-| Off the Bill, slatted goat floor on four posts (DIY build) | 699 / 35 / 45 |
-Format: clean 3D cutaway (house + soil section), slow build-up step by step, one big word on screen at a time, calm voice,
-"YOUR home/yard" framing, satisfying reveal. Shares are huge (7% of reactions) = people send it to family.
-FIT: perfect for Mohamed (civil/QS). Original 3D = Facebook-originality-safe; engineering/education pays better than gaming.
-HOW WE MAKE IT (tested 29 Nov): Blender runs headless in our workspace (pip bpy 5.3, Eevee renders a 1080x1920 frame) ->
-fully scripted, free. Quality gap: needs CC0 assets (Poly Haven / Kenney) + fast engine (Workbench/low-sample Eevee) for speed.
-Alternative/complement: AI video connector (ImagineArt free 100 credits/day, OpenArt) for "3D construction animation" clips.
--> New candidate D for the 30 Nov proposal: English "How it's built" 3D construction explainer page (Facebook + YouTube Shorts),
-   plus "Real Cost" numbers on each build (our edge: quantity x rate = cost).
-
-## 2026-11-29 3 more reels from Mohamed: hand-drawn / cartoon EXPLAINER channels made with Claude
-- "Get Rich With Me": AI animation channel, Ricks Clips style, shows real Studio stats (50.8K views, 2:59 avg view duration,
-  851 shares, 1.5K likes), "Drop SKILL" CTA (107 comments). Second reel: Roblox "2000 vs 2026" comparison Shorts.
-- Ricks Clips (@RicksClips3000): true-story-with-a-twist 2D cartoon Shorts; 15 newest Shorts = 167M views; format took off Oct 2026
-  (https://www.revid.ai/true-story-cartoon-shorts).
-- Trywithmark "Create viral stickman videos using Claude": shows Crayon Capital, crayon/stickman BUSINESS stories (JP Morgan,
-  Steve Jobs, Anthropic, TSMC, Nvidia, Ozempic, Petrodollar...). Crayon Capital: created 31 Mar 2025, 233K subs, ~17M views,
-  only 27 videos (Social Blade); OutlierKit: 258K subs, 19.2M views, 30 videos, avg 640K views/video.
-- Why it matters: LONG-FORM + business/finance = high RPM (animation storytelling ~$3-7 RPM, finance higher) + watch hours for YPP.
-- WE CAN MAKE IT 100% FREE WITH CODE (tested 29 Nov): tools/samples/crayon_sample.py draws crayon stickmen, buildings and
-  $ numbers with PIL; our engine already does voice (Kokoro) + timing. No AI video credits needed.
-- -> Candidate E for the 30 Nov proposal (my lead): "crayon stickman" explainers of how famous things were BUILT and what they
-  REALLY COST (Burj Khalifa, Palm Jumeirah, Panama Canal, Channel Tunnel, Hoover Dam...), long-form 8-12 min + Shorts cut-downs,
-  English, YouTube first + Facebook. Combines Crayon Capital's proven format with Mohamed's QS edge (quantity x rate = cost).
-
-## 2026-11-29 TikTok from Mohamed: Kayan Pink "Part 3 Cry Fi Justice" (live performance of her own song)
-- 1 day old: 36.8K likes, 1,361 comments, 3,259 saves, 1,287 shares. Live clip + big word-by-word lyric captions (CapCut), "Part 3".
-- Lessons we can use: (1) numbered PARTS make people go back for Part 1/2 and wait for Part 4; (2) saves (9% of likes) come
-  from emotional, quotable lines; (3) captions word-by-word. Topic is political/music: not our lane, we stay non-political.
+## Mohamed's reels 29 Nov (condensed; formats now in OPTIONS.md)
+- Vibedirector "Claude + Roblox = $517/day": OpenArt promo, kids audience, NOT for us. Useful: AI video via connectors
+  (OpenArt MCP 40 trial credits; ImagineArt Imagine MCP now connected, credits-based).
+- 3D "how it's built" construction explainers (Hidden Home biogas 207K / 14K shares; landslide 32.5K) -> option D.
+  Blender headless works (pip bpy, Eevee 1080x1920 frame tested 29 Nov).
+- Crayon/stickman business explainers (Crayon Capital: created 31 Mar 2025, 233-266K subs, 27-30 videos, avg 640-704K)
+  and Ricks Clips true-story cartoons (15 Shorts = 167M) -> options E and I. crayon_sample.py draws it free.
+- Kayan Pink "Part 3": numbered Parts pull viewers back; word-by-word captions. Music/politics: not our lane.
 
 ## Discovery 2026-11-29 (nightly scout, read-only, Browser 2)
 Scanned: FB Reels feed 26 reels (Page account), TikTok For You ~12 videos (many LIVE items skipped).
@@ -300,3 +189,32 @@ Feeds tonight were thin (ads, movie clips); no reel >= 100K except movie/talk-sh
 - Borrow tonight's winning hook pattern: "Why Vice City's canals never flood" (Lazy.Motion "never run dry") and
   "What it would cost to build [GTA 6 landmark] in real Dubai" (Burj explainer 109.8K + our QS cost card).
 - "GTA 6 - Robberies, Cop Chases & Shootouts #6" compilation (673) = gameplay-compilation bait; skip.
+
+## Outliers 2026-11-30 (daily learning run, free web only; OutlierKit/Branzly numbers are their own estimates)
+### O6 - SCORE 8/10 - NEW - Casual Finance (@CasuallyFinance) = narrated MONEY/housing "video essays", long-form
+- Age ~1.3 yr (Jul 2025, Branzly), 433K subs, 32.9M views, 218 videos, avg ~151K/video, ~12:46 long, 87% long-form.
+  Top: "The New American Housing Crisis Has Landed" 2.4M; "Brace For Impact." 2.0M; "The SpaceX IPO... It's Worse Than You
+  Think" 1.7M. Stock footage + motion-graphic charts + VO. Est. $4-6K/mo ads, $6-19K incl. sponsors.
+  https://outlierkit.com/channel/casuallyfinance (updated 7 Nov 2026); https://www.branzly.com/youtube-insights/fastest-growing-faceless-youtube-channels
+- Make free? YES: charts/cards in PIL (prototype tools/samples/money_essay_sample_2026-11-30.png), Kokoro VO, no stock footage needed.
+- RPM: finance/real-estate long-form $8-15 (highest of all our options). Fit 9/10: "Dubai's property boom: what it COSTS to build
+  vs what you PAY" = Mohamed's QS edge no finance channel has. Risk: generic "stock footage + VO" = inauthentic-content target;
+  ours must carry real QS rates and own charts. Overlaps option K (UAE rankings) -> could be K's long-form version.
+### O7 - SCORE 6/10 - Explainer Chris (@explainerchris) = tech explainers, created Mar 2026, 69.5K subs, ~154K per recent
+  upload (Branzly). Format not verified (Social Blade fetch failed). Re-check next run.
+### O8 - SCORE 5/10 - Eero Alvar (tech, Mar 2026, 21.3K, ~104K/upload); Sora's Treehouse Study (education, Oct 2025, 28.5K,
+  ~105K/upload); Ryoga (fitness, Aug 2026, 47.9K, ~949K/upload). Young and fast, formats unverified; low fit except education.
+### O9 - SCORE 3/10 - RCO Animations stickman Shorts (13M subs, est. $3.4K/mo - Shorts pay little); unnamed AI-stickman
+  channel "90K subs in 3 months" (affiliate promo, unverified). Proves stickman reach, not money. Covered by option E.
+### Radar 2026-11-30 (tools & money, free reads)
+- RISK (new): AI-channel demonetization wave. i10x (28 Nov) analysed 25 TeamYouTube replies: channels suspended for
+  "inauthentic content" (template AI). Appeal 7 days if scheduled / 21 days if suspended; reapply after 90 days; YPP bar
+  doubles 1 Feb 2027 (1K subs + 8K watch hours or 20M Shorts views/90 days).
+  https://i10x.ai/news/youtube-demonetized-ai-channels-appeal-deadlines-2027-rules . Action: every second-channel video must
+  carry own data + own visuals; no template slop; keep an appeal note ready.
+- OpenMontage (free, open source, Python+Node): full research->script->scene plan->render pipeline for Claude; $0 test path.
+  Fit MEDIUM-HIGH (could replace parts of our engine). Action: batch run reads repo (read only) when Mohamed picks a channel.
+  Source: https://hyperautomationlabs.co/blog/free-claude-skills-video-3d-tested-hyperframes-remotion-blender-mcp (10 Nov).
+  Same page: Blender MCP + "Anatomy" exploded-view diagrams skill (free) = fits option D cutaways.
+- Connectors: HyperFrames (HeyGen), Stewdio, Motion still in directory, not installed; no new free analytics connector.
+- Facebook: no new monetization change (Creator Fast Track unchanged). vidIQ balance 5 (renews 20 Dec), 0 spent today.

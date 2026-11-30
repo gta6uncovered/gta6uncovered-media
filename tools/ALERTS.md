@@ -1,5 +1,18 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-11-30 (daily learning run) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 8/10): money "video essays" about housing/property. A 1.3-year-old faceless channel has 433K subs.**
+- Casual Finance: ~1.3 yr old, 433K subs, 32.9M views, 218 videos, avg ~151K each, ~13 min long. Top: "The New American Housing
+  Crisis Has Landed" 2.4M. Charts + voice-over, no face. Finance pays the most per view of all our options ($8-15 per 1K, estimate).
+  Source: https://outlierkit.com/channel/casuallyfinance (OutlierKit estimates, updated 7 Nov).
+- Our version: "Dubai's property boom: what it COSTS to build vs what you PAY", told by a QS. Same free code (charts in PIL, no credits).
+  Prototype: tools/samples/money_essay_sample_2026-11-30.png (numbers are PLACEHOLDERS).
+- Needs your YES: add it to the 3 options you are choosing from (it fits next to K "most expensive in UAE")? If yes: one rough
+  AED/sqft build rate for a typical Dubai apartment tower.
+**2. RISK: YouTube is suspending AI "template" channels this month** (28 Nov report on 25 TeamYouTube replies). Whatever second channel
+  we start must show our own numbers and our own drawings in every video. YPP bar doubles 1 Feb 2027.
+Found before you? This one yes.
+
 ## 2026-11-30 night (discovery scout) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 8/10): "Ancient engineering that still works" explainers get 14-19% share rates. The UAE has its own stories.**
 - Proof tonight: Forgotten Roots "2,500-year-old aquaculture system" 13.9K reactions + 2.7K shares (19%); Lazy.Motion "Why these

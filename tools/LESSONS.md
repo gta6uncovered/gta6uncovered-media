@@ -1,57 +1,53 @@
 # GTA6 Uncovered: lessons (rewritten daily by the learning task)
 
-Today (2026-11-29): YT ~12,083 public views (+~1,360 vs 28 Nov) | TikTok not read (CAPTCHA, 0-credit rule) |
-FB: RC Part 1 342 plays (7.3 s avg), Delays 254, narrated news 4 | 0 failed posts, 8 scheduled | vidIQ 5 credits left
-(renews 20 Dec) | 5 outlier channels carded, 1 NEW FORMAT alert (maps, 8/10), found before Mohamed: YES (1).
+Today (2026-11-30): YT ~12,400 public views (+~300 in 24 h, was +2,472) = STALLING | L01 long video 1 view in 18 h |
+FB: RC Part 1 296 plays, Delays 209, $653B Reel 1 play | TikTok not read (CAPTCHA, 0-credit rule) | 0 failed posts,
+16 scheduled to 4 Dec | vidIQ 5 credits, 0 spent | 4 outlier cards, 1 NEW FORMAT alert (money video essays, 8/10),
+found before Mohamed: YES (1) | 1 risk alert (YouTube AI-channel suspensions).
 
 ## Doing more of
-- Real Cost = our best on two platforms. RC Part 2 "dirt costs more than the tower": ~1,200 YT views in ~7 h (best
-  day-1 pace yet). RC Part 1 = best FB Reel (342 plays) while narrated news 005 got 4 plays on FB. Own math wins.
-- Money/number hooks at Slot B: 005 (1,700), 008 Jason (1,500), NO DISC (1,400), Black Friday (1,100).
-- Explainer engines that cost 0 credits: crayon (PIL), cutaway (PIL/Blender), and tonight a map engine (npm world-atlas + PIL).
-  One "explainer engine" can serve GTA Real Cost AND the second channel.
+- Real Cost / own-math posts: still our only format with traction (RC P2 1.2K YT, RC P1 best FB Reel). Batch 023-031 is 5/9 Real Cost.
+- Money hooks: $4.7B week-one -> "182 miles of highway" posted today; keep giant $ first card.
+- Free explainer engines (PIL crayon, maps, cutaway, now money charts): 0 credits, all reusable for the second channel.
+- Niche-agnostic hunt: Branzly's dated "fastest growing faceless" list gave creation dates OutlierKit lacks.
 
 ## Stop doing
-- Narrated trailer news on Facebook (005 = 4 plays). FB stays Real Cost only.
-- Judging Real Cost by the Slot C post: Part 1 at Slot C = 56 YT views; Part 2 at a strong slot = 1,200.
-- Filing any-niche winners as "GTA hooks" (the 29 Nov failure). Every scan now writes niche-agnostic cards first.
-- Spending vidIQ credits: balance is 5. Zero-credit rule is now forced, not optional.
+- Narrated news on Facebook (005 = 4 plays; $653B Reel = 1 play in 17 h). FB = Real Cost only.
+- Expecting a long video on a 5-sub channel to get browse traffic (L01 = 1 view). Long-form needs search demand or a Short
+  that points to it; test that before making L02.
+- Adding more candidate formats without a decision: we now have 18 options. Today's card is folded into K, not a new lane.
+- Spending vidIQ credits (5 left until 20 Dec).
 
 ## Test next
-- Real Cost Shorts at Slot B only, <= 18 s, giant $ first card. Metric: views at 24 h vs RC Part 2 (~1,200 in 7 h).
-- Map-explainer long-form pilot (if Mohamed says yes): "Where is building CHEAPER than Dubai?" 8-10 min, real
-  rates from Mohamed. Metric: avg view duration and views at 7 days vs our L01 long-form.
-- TikTok 18 s cap and "Comment COST" CTA: still unread (no free TikTok stats route).
-- Run TikTok search first in the nightly scan, max 2 terms (CAPTCHA after ~2 queries).
+- Real Cost Shorts only at Slot B, <= 18 s. Metric: 24 h views vs RC P2 (~1,200).
+- Pinned "full breakdown" comment + link from the $653B Short to L01. Metric: L01 views from Shorts in 7 days.
+- Second channel (after Mohamed picks): ONE format, 14 days, every video with own data + own visuals (inauthentic-content rule).
+- Next hunt: verify Explainer Chris format; check 2 more Branzly-listed channels; FB Reels feed for Malayalam/Dubai formats.
 
 ## Biggest risk / opportunity
-- RISK: blind on YouTube/TikTok numbers. 5 credits left; chrome public-page reads work for YT, TikTok shows CAPTCHA.
-  Free YouTube Data API key (Mohamed, 5 min) is still the fix (ALERTS 28 Nov).
-- RISK: YT inauthentic-content rule (Jul 2026) + Shorts originality (1 Oct): trailer narration is the weak spot;
-  high-cadence template channels (like Geo Map Animations' 7/week) are what the rule targets -> our version must carry
-  our own data (QS rates) in every video.
-- OPPORTUNITY: map/history explainers are a proven, young format (Geo Map Animations 12.2M views in ~4 months;
-  Animated History avg 593K from 21 videos) that we can make free. Dubai/Kerala/Gulf angle is unclaimed.
-- OPPORTUNITY: revid index: on TikTok, animation (121K median) and AI visuals (152K) beat real footage (67K) ->
-  animated explainers suit TikTok better than trailer clips.
+- RISK: the GTA channel lost its push on 29 Nov (+300 views/day). GTA news has a short life after the 19 Nov launch.
+- RISK: YouTube is suspending AI "template" channels now (i10x, 28 Nov: 25 TeamYouTube replies; appeal 7/21 days, reapply
+  after 90). Combined with the 1 Feb 2027 YPP doubling, a slow or sloppy second channel may not monetize before mid-2027.
+- RISK: still blind on YouTube/TikTok numbers; free YouTube Data API key from Mohamed (5 min) is still the fix.
+- OPPORTUNITY: finance/real-estate long-form pays the most per view ($8-15 est.) and Mohamed's QS cost-vs-price math is
+  unique there (Casual Finance proves the format: 433K subs in ~1.3 years, avg ~151K).
 
-## Owner's critique (29 Nov)
-- Did we find anything before Mohamed today? YES, one: map/history explainers (Geo Map Animations, Animated History).
-  First "found it first" since MISSES started. But it came from web outlier pages, not the feeds he scrolls; the
-  nightly scan still has not shown a format he later sent us. Keep both eyes.
-- The hunt is only as good as OutlierKit's public pages: numbers are estimates, created dates are "age" only.
-  Cross-check the top card on Social Blade next run before the proposal uses it.
-- Second-channel proposal (due 30 Nov) now has 3 explainer candidates (D cutaway, E crayon, maps). Risk of choosing
-  none. Recommendation for the proposal: ONE explainer engine, pick ONE first format, measure 14 days.
-- Growth is flat (~1.4k YT views/day). At this pace $1,000/month is far off; long-form explainers with own data
-  are the realistic lever (higher RPM, watch hours for YPP).
-- Instagram stays off (disabled). No posts failed this week.
+## Owner's critique (30 Nov)
+- Did we find anything before Mohamed today? YES: money/housing video essays (Casual Finance). 3rd "found first" in 2 days
+  (maps 29 Nov, ancient engineering 30 Nov night, this). No new miss logged since 29 Nov. But none of these came from the
+  feeds he scrolls; the web hunt finds long-form, the feed shows short-form. Keep both.
+- We keep finding formats; we have not shipped one. The bottleneck is the decision + 4 sign-ups, not discovery. Tomorrow's
+  hunt should spend less time on new cards and more on verifying the top 3 (D, E/K+O6, F) with real numbers.
+- At ~300 views/day the GTA channel earns $0 and won't reach YPP; $1,000/month depends on the second channel.
+- Numbers today are third-party estimates (OutlierKit, Branzly); Social Blade fetch failed. Treat as direction, not proof.
+- Instagram stays off (disabled). No posts failed.
 
 ## Daily log
 - 2026-11-23: seed. 001-003 old style live. YT 2,754. TikTok 0. IG insights expired.
 - 2026-11-24: YT 3,266. TikTok 004 = 179. IG suspended. 0 comments. 80 -> 65 credits.
 - 2026-11-25: YT 4,537 (010 no-disc best). TikTok 925. FB first Reel. YPP thresholds double 1 Feb 2027.
 - 2026-11-26: YT 6,740 (008 Jason 1,305 in 17 h). TikTok 1,745. First comment. 4 TikToks >=21 s stuck at 0. Meta originality rule.
-- 2026-11-27: YT 9,212 (005 sales 1,730 in 17 h, new best). TikTok 2,069. 005 went to FB before rule applied. Windsor FB stats found.
+- 2026-11-27: YT 9,212 (005 sales 1,730 in 17 h, new best). TikTok 2,069. Windsor FB stats found.
 - 2026-11-28: YT 10,723 (011 Black Friday 57/h, 2nd best). RC Part 1 slow at Slot C. Credits 25. YT Oct-1 originality rule found.
 - 2026-11-29: YT ~12,083 (RC Part 2 ~1,200 in 7 h). FB RC P1 342 plays. Credits 5. Map-explainer outlier found first (alert, 8/10).
+- 2026-11-30: YT ~12,400 (+300, stalling). L01 1 view. 0 failed, 16 scheduled. Money video-essay outlier found first (alert, 8/10); YT AI-suspension wave noted.

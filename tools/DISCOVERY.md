@@ -19,6 +19,8 @@ B. WIDER EYES. Search terms rotate across: explainer, how it works, how it's bui
    The Page and TikTok accounts follow/watch broad educational-animation creators only via WATCHING (never follow/like).
 C. OUTLIER CHANNEL HUNT (learning run, free): WebFetch public OutlierKit / Social Blade pages and WebSearch for
    "faceless channel" + "subscribers" growth stories; find channels < 18 months old with avg >= 100K views/video.
+   Best sources so far: branzly.com/youtube-insights/fastest-growing-faceless-youtube-channels (dated, created dates),
+   outlierkit.com/channel/<handle> (age, avg views, earnings est.). Social Blade fetches often fail.
 D. SCORE + ESCALATE. Each format card gets a score (views proof x can-make-free x RPM x fit). Score >= 7/10 -> ALERTS.md top
    + a free PROTOTYPE frame/clip made within 24 h (like tools/samples/crayon_sample.py) -> shown in the next 12:15 check-in.
 E. SCOREBOARD tools/MISSES.md: every link Mohamed sends is checked against our logs: "seen before him?" yes/no.
