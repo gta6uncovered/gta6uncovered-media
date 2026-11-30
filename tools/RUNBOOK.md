@@ -148,3 +148,9 @@ The main chat's daily 12:15 PM UAE check-in relays the batch to him, collects "a
 - Test 29 Nov: 014 rendered fine (530 frames, ~4 min). Issue: old videos already have burnt-in subtitles -> new captions must
   REPLACE engine.py's caption layer, not overlay. Next batch: engine renders without its subtitle line, Remotion adds
   3-word pages with the spoken word highlighted yellow + pop (tools/remotion/Captioned.tsx).
+
+## Footage notes (30 Nov 2026)
+- vidIQ import jobs of 26 Nov still give fresh signed URLs via vidiq_job_poll (free): job_d93b4c4b... = t1 (90.1 s), job_df133571... = t2 (166.8 s),
+  job_ca79654b... = t3 launch trailer (90.0 s). Identify by duration + contact sheet.
+- AVOID: t1 13.0-15 s ("Rockstar Games presents" fades in), t2 144 s (near-black), t3 21-25 s (GTA logo). Brighter swaps: t1 31.0, t1 37.0, t2 140.0, t2 126.0.
+- Captions: engine.py already draws 3-word pages with the spoken word highlighted yellow + pop (VIRAL rule 2 is live in every Short).

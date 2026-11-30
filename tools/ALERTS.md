@@ -1,5 +1,14 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-11-30 (Monday batch) - DECISION NEEDED
+**1. Second channel: YES or NO to "Pravasi Pappan", a Malayalam AI-character comedy series (Facebook + YouTube Shorts).**
+- Full proposal: tools/PROPOSALS.md. Free stack (Google Flow 50 credits/day + Claude + our engine), $0/month ($4.99 optional).
+- If YES you do 4 sign-ups: check flow.google works in the UAE, new FB Page, new YouTube channel, connect both in vidIQ.
+- Day-14 rule: keep if >= 1,000 FB plays per episode on average (or one >= 10K), else switch to the explainer engine.
+- Honest: it will not pay in December. Only the stream-clips option (C) could, and only small.
+**2. Batch ready: 9 Shorts 023-031 for Wed 2 - Fri 4 Dec (5 Real Cost, 3 to Facebook).** Details in tools/BATCH_NOTE.md. Needs "approve".
+**3. Still open: free YouTube Data API key (5 min) - we have had no TikTok/YouTube numbers since 27-29 Nov.**
+
 ## 2026-11-29 (daily learning run) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 8/10): faceless MAP-animation explainers. A 4-month-old channel already has 12.2M views.**
 - Geo Map Animations: ~0.3 years old, 26.6K subs, 93 videos, avg 131K views each, ~11 min long-form ("Where in the World is X
