@@ -1,0 +1,22 @@
+# HIDDEN BUILD — runbook (second channel, chosen by Mohamed 30 Nov 2026)
+One channel, 3 series: HOW IT'S BUILT (D: modern 3D cutaways + "what it costs"), ANCIENT ENGINEERING (H: falaj, wind towers,
+aqueducts... + cost to build today when a real rate exists), HISTORY OF PLACES (G: "Dubai/Kerala/a city in 60 s", later long-form).
+Language: English. Platforms: YouTube (Shorts first, long-form later), Facebook Page, TikTok — NEW accounts Mohamed creates.
+## Pipeline (all free)
+1. Topic + facts: WebSearch, >=2 sources, numbers only with a source; costs = quantity x rate, labelled "estimate".
+2. Visuals: Imagine MCP (free plan 100 credits/day = 4 images at 25 credits; model imagine-art-2.0, 9:16). Prompt style:
+   "Clean 3D cutaway illustration for an engineering explainer ... stylized Blender render, no text, vertical".
+   Download from https://asset.imagine.art/processed/<uuid> (allowed domain) into hiddenbuild/assets/.
+3. Script: hiddenbuild/scripts/<id>.py (SERIES, IMAGES, SOURCE, BEATS with text/cap/frm/to/head/card). 30-45 s, 6-8 beats.
+   Hook beat 1 with big head text; last beat = question + "Comment <WORD>".
+4. Render: python3 hiddenbuild/engine/hb.py hiddenbuild/scripts/<id>.py (Kokoro bm_george voice, camera moves, word captions,
+   cost/fact cards, source line). Check out/<id>_sheet.png before posting.
+5. Post: push mp4 to videos/hb/, vidiq_video_upload (free), one draft per video with HB accounts (once connected). Never publish
+   without Mohamed's "approve" (batches like GTA).
+## Rules
+- Label "AI visuals" on screen and in descriptions; never imply an AI image is a real photo.
+- No copyrighted characters/logos; no real-person likeness.
+- Never claim Mohamed personally verified numbers; costs are "estimate" with sources.
+- Zero-credit rule for vidIQ (posting is free). Imagine: max 4 images/day; reuse each image for several beats.
+## Episode IDs
+d### How It's Built · h### Ancient Engineering · g### History of Places. Pilots: d001 roof tank, h001 falaj, g001 Dubai.
