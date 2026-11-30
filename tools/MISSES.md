@@ -10,3 +10,4 @@
 | 29 Nov night | (scout) TikTok search CAPTCHA after 1 query; FB video search low-signal | - | - | run TikTok search first, max 2 terms |
 | 29 Nov (learning run) | - (found by us first) Geo Map Animations / Animated History map+history explainers | YES, before Mohamed | - | outlierkit channel pages in daily hunt |
 | 29 Nov (learning run) | re-check: crayon/stickman (Crayon Capital) + 3D construction (Buildenza) surfaced again in our own hunt | now covered | - | - |
+| 30 Nov night (scout) | - (found by us) ancient-engineering explainers + Burj Khalifa construction explainer (109.8K) | YES | - | TikTok search CAPTCHA on 1st query 2 nights running -> scout skips TikTok search; use FB Reels feed + outlier hunt instead |

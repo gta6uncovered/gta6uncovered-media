@@ -1,5 +1,16 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-11-30 night (discovery scout) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 8/10): "Ancient engineering that still works" explainers get 14-19% share rates. The UAE has its own stories.**
+- Proof tonight: Forgotten Roots "2,500-year-old aquaculture system" 13.9K reactions + 2.7K shares (19%); Lazy.Motion "Why these
+  1,300 year old rice terraces never run dry" 13.7K (isometric, the same look as our 29 Nov cutaway). Plus Gyaanprocess "Burj
+  Khalifa Construction Explained" 109.8K reactions (Aug 2026), so Dubai construction explainers are proven too.
+- Our version: Al Ain falaj, wind towers, coral-stone houses + "OUR MATH: what it would cost to build today" (your QS edge).
+  Same free code as candidate D, so no new spend. Prototype: tools/samples/falaj_sample_2026-11-30.png (cost is a PLACEHOLDER).
+- Needs your YES: add "ancient UAE engineering" + "Dubai mega-builds explained" as episode types inside the explainer engine (D)?
+  And a rough AED rate for hand-dug tunnel / m (or say "skip the cost card").
+FYI: TikTok search hit a CAPTCHA on the very first query (2nd night). Not solved; the feeds were used instead.
+
 ## 2026-11-30 (Monday batch) - DECISION NEEDED
 **1. Second channel: YES or NO to "Pravasi Pappan", a Malayalam AI-character comedy series (Facebook + YouTube Shorts).**
 - Full proposal: tools/PROPOSALS.md. Free stack (Google Flow 50 credits/day + Claude + our engine), $0/month ($4.99 optional).

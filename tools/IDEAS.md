@@ -237,3 +237,66 @@ Note: TikTok search/feed numbers below are VIEWS (search grid) or likes/comments
 - Facebook: no new global monetization change found; Nigeria-specific rule changes (9 Nov). Creator Fast Track unchanged.
 - TikTok median views by visual origin (revid index, 15 Sep 2026): AI-generated 151.7K, animation 121.3K, real-shot 67.3K
   (https://www.revid.ai/blog/best-faceless-youtube-channels) -> animation/AI visuals outperform real footage on TikTok.
+
+## Discovery 2026-11-30 (nightly scout, read-only, Browser 2)
+Scanned: TikTok For You 19 videos (likes/comments/saves/shares), FB Reels feed 25 reels (reactions/comments/shares).
+Searches (8): TikTok "how it's built 3d animation" -> slider CAPTCHA on the FIRST query (2nd night running; not solved, skipped).
+FB video: "stickman explained", "ancient engineering animation", "business story animation", "money explained",
+"Malayalam AI video", "Dubai construction explained", "how it's built" (Reels tab too), "GTA 6 trailer 3".
+Process lesson: FB "Reels results" tab gives the same old unsorted list -> FB search stays low-signal; the Reels FEED gave the best finds.
+Feeds tonight were thin (ads, movie clips); no reel >= 100K except movie/talk-show clips. Cards below qualify mostly on SHARE RATIO.
+
+### Card 1 - SCORE 8/10 - NEW ANGLE - "Ancient engineering that still works" isometric/diorama explainers (+ our QS cost card)
+- Niche: ancient tech / engineering history. Format: AI diorama or clean isometric 3D, slow camera, calm VO, 45-90 s,
+  hook = "X-year-old system that still beats modern Y". Captions: one line on screen.
+- Proof: Forgotten Roots.Official "2,500-year-old aquaculture system ... more protein per sq ft than cattle ranching, under $600"
+  13.9K reactions / 259 comments / 2.7K shares (19% share ratio) https://www.facebook.com/reel/998042819689821 ;
+  Lazy.Motion "Why these 1,300 year old rice terraces never run dry" (isometric, 1 word on screen) 13.7K / 25 / 307
+  https://www.facebook.com/reel/1698887348555978 ; Mystiq Box "Ancient Genius Water Lift" (3D, Apr). Ages not visible in the feed.
+- Free? YES for the isometric version (PIL/Blender, same code as the 29 Nov cutaway). Diorama realism = AI credits (partly).
+- RPM: mid-high (education/engineering/history). Long-form possible (compilations "10 ancient systems").
+- Fit: VERY HIGH. UAE has its own: Al Ain aflaj (UNESCO), wind towers (barjeel), coral-stone houses, Hili tombs. QS twist:
+  "what it would cost to build today". Merges with D (cutaways) + maps into ONE "explainer engine".
+- Prototype: tools/samples/falaj_sample_2026-11-30.png (cost numbers are PLACEHOLDERS).
+
+### Card 2 - SCORE 8/10 - REINFORCES Card 1 of 29 Nov - Dubai mega-project "construction explained"
+- Gyaanprocess "Building The World's Tallest Tower: Burj Khalifa Construction Explained" 109.8K reactions / 150 / 1.4K shares,
+  posted 18 Aug 2026 (3.5 months), landscape, AI desert-to-tower visuals. Found via FB search "Dubai construction explained".
+- Same lane: SohilAil Sayyad "Dubai Skyline Mega Tower Explained | AI construction timelapse" (May, low numbers).
+- Free? partly (isometric yes; photoreal timelapse = AI credits). RPM mid-high. Fit: MAX (Mohamed builds in Dubai).
+- Series idea: Burj Khalifa piles, Palm Jumeirah sand, Museum of the Future steel skin, Dubai Metro viaduct, Etihad Rail.
+
+### Card 3 - SCORE 6/10 - Hand-drawn PENCIL stickman self-improvement explainers (landscape) - "Simple, actually"
+- "The PERFECT Daily Routine for Self-Improvement (You're Doing It Wrong!)" 11.2K / 37 / 1.6K shares (14%)
+  https://www.facebook.com/reel/1806077490658864 . Cream paper, pencil stickmen, arrows, handwritten labels.
+- Known style (crayon card E) in a NEW niche (habits/self-improvement, high share). Free: YES (PIL, like crayon_sample.py).
+- RPM mid. Fit: medium (not his expertise). Also seen: "Mindset Unlocked - science of habits" (433).
+
+### Card 4 - SCORE 6/10 - Excel shortcut / Excel-app screen tips (save magnets)
+- TikTok "MS Tips" (Windows screen-record shortcut) 5.3K likes / 68 / 3,077 SAVES (58%) / 313 shares (5.9%);
+  FB "Excel For Freelancers - POS system built in Excel" 695 / 22 / 113.
+- Free: YES (screen capture / PIL). RPM HIGH (software/finance/business). Fit HIGH: "Excel tricks for Quantity Surveyors"
+  (BOQ, rate analysis, measurement sheets) = his real skill, evergreen, faceless. Low virality proof tonight -> watch.
+
+### Card 5 - SCORE 5/10 - "X vs Y" stickman rapid-fire (Stickman Explains: "ABS vs CBS, tube vs tubeless" 5K / 4 / 36, Jun)
+- Free YES. Fit: "Villa vs apartment", "precast vs cast-in-situ", "QS vs civil engineer". Low proof.
+
+### Card 6 - SCORE 4/10 - TikTok lolbrit6 "UK celebrities / royals" 5.8K likes / 4,938 SHARES (86%!) - format not checked
+  (feed only). Share-bait anomaly worth one look next run. Low fit.
+
+### Skipped (>= 5% shares but not makeable / not ours): SoulRed_Audi car ambient-light affiliate (TikTok 195K likes, 14.3K shares,
+  discount code = product affiliate, needs a car); X-BEE movie clips (FB 66K / 8.4K shares, copyright); Jian Zhang farming
+  footage (FB 63.3K / 6K shares, real footage); Netflix / Daily Show clips; LEON ASMR outdoor cooking (TikTok 8.9K / 812).
+
+### Tool/meta radar (comment-gated "Claude makes faceless videos" posts keep appearing in OUR feed = the niche is crowding)
+- ReachMora "Make Viral AI Shorts for FREE with Claude Code (Free Shorts Kit)"; Trywithmark "Viral stickman videos using
+  Claude + Clippie AI" (418 / 121 comments); Digital Maker AI "34 simple stickman videos. 295,000 subscribers. No face";
+  Viral Mentors "Top 5 AI plugins for Claude Code". Signal: stickman + Claude pipelines are being sold as a course -> move fast
+  or differentiate (our QS/Dubai angle is the moat).
+
+### GTA 6 hooks (separate list)
+- Search "GTA 6 trailer 3": only leak-bait (ANON LIVE "Trailer 3 is close" 681 / 46 shares; WesNemo "HUGE LEAK"). Hook: honest
+  "Trailer 3: what we actually know (no leaks)" with date-stamped facts.
+- Borrow tonight's winning hook pattern: "Why Vice City's canals never flood" (Lazy.Motion "never run dry") and
+  "What it would cost to build [GTA 6 landmark] in real Dubai" (Burj explainer 109.8K + our QS cost card).
+- "GTA 6 - Robberies, Cop Chases & Shootouts #6" compilation (673) = gameplay-compilation bait; skip.
