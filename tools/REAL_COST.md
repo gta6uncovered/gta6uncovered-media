@@ -54,6 +54,12 @@ Not found: a Turner & Townsend Miami rate, a luxury-condo build rate, a bridge o
 | 016 short | Sun 29 Nov | Vice City = $653B (trailer for L01) | $653B | Summary of L01. |
 | 019 short | Mon 30 Nov | One mile of Vice City highway | $25.79M/mile | FDOT U09; / 6 lanes = $4.3M per lane-mile; = 322,415 copies at $79.99. |
 | 022 short | Tue 1 Dec | One Ocean Drive hotel room | up to $620K/room | 200 rooms x 1,000 sf (assumption) x $460–620 = $92–124M. |
+| 023 short | Wed 2 Dec | GTA 6 week one builds Vice City | $4.7B = 182 mi | Alinea est. $4.7B / FDOT $25.79M per mile = 182 miles; / $114M tower = 41; / $2.1B stadium = 2. |
+| 026 short | Thu 3 Dec | Real Cost Part 1: Vice Beach mansion | $2.12M build | 4,000 sf (assumption) x $530 (RLB single family top). |
+| 028 short | Thu 3 Dec | Vice City hospital bed | $1.24-1.75M/bed | 2,500 sf/bed (assumption) x $495-700 (RLB hospital). |
+| 029 short | Fri 4 Dec | Real Cost Part 2: mansion sale | sells $6.77M | 4,000 x $1,693 (Elliman Miami Beach SF); build $2.12M + 20% fees (assumption) = $2.54M; gap ~$4.2M = land + profit. |
+| 031 short | Fri 4 Dec | One Vice City parking space | up to $99,750 | 350 sf/space (assumption) x $170-285 basement / $125-195 above ground (RLB parking). |
+| GTA week one (data) | | Alinea Analytics est. (R. Elliott, X, 27 Nov 2026) | 53M copies, ~$4.7B, PS5 40M / Xbox 13M, US 33.5% of PS5, 7M players 50h+, 250K 100h+ | via Make Tech Easier 28 Nov 2026. Estimates, not Take-Two. |
 
 ## Next episodes (backlog)
 - Price the rest of Leonida (Keys bridges, Everglades roads, Port Gellhorn). Promised at the end of L01.
