@@ -25,3 +25,11 @@ D. SCORE + ESCALATE. Each format card gets a score (views proof x can-make-free 
    + a free PROTOTYPE frame/clip made within 24 h (like tools/samples/crayon_sample.py) -> shown in the next 12:15 check-in.
 E. SCOREBOARD tools/MISSES.md: every link Mohamed sends is checked against our logs: "seen before him?" yes/no.
    Target: 0 misses per week. Each miss -> one new search term or source added the same day.
+
+## F. Long-form + money-mechanics hunt (added 2 Dec 2026 after 6 misses)
+Every nightly scan and daily learning run MUST also log, as format cards:
+1. Long-form faceless outliers: 8-20 min videos with simple/code-drawable visuals (stick figures, maps, cutaways) and views >> subscribers (e.g. Ink Explainer: ~1M views/video, 44.7K subs, 12 videos). Search terms to rotate: "ancient humans explained", "how did people survive", "history explained animation", "engineering explained animation", "documentary made with Claude/AI".
+2. Money mechanics, not just formats: comment-keyword -> DM funnels ("Comment TEAM"), free-guide lead magnets, services sold from content, sponsorships, paid clipping. Note how each one makes money.
+3. AI-workflow creators (Claude Code / Remotion / GSAP / Three.js) showing NEW capabilities we can copy the same day.
+4. Malayalam / Arabic creators using AI (low-competition languages).
+Score each with the usual 0-10; anything >= 7 goes to ALERTS.md with a free prototype.
