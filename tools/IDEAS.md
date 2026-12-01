@@ -218,3 +218,66 @@ Feeds tonight were thin (ads, movie clips); no reel >= 100K except movie/talk-sh
   Same page: Blender MCP + "Anatomy" exploded-view diagrams skill (free) = fits option D cutaways.
 - Connectors: HyperFrames (HeyGen), Stewdio, Motion still in directory, not installed; no new free analytics connector.
 - Facebook: no new monetization change (Creator Fast Track unchanged). vidIQ balance 5 (renews 20 Dec), 0 spent today.
+
+## Discovery 2026-12-01 (nightly scout, read-only, Browser 2)
+Scanned: FB Reels feed 25 reels (feed is now on Mohamed's PERSONAL profile, Malayalam UI, not the Page), TikTok For You 22 videos.
+Searches (8, FB video): "3d animation engineering", "crayon animation story", "cartoon true story", "AI story series",
+"Google Flow AI video", "history explained animation", "faceless channel results", "how it works engineering".
+TikTok search skipped (CAPTCHA 2 nights running, per MISSES.md). FB search again low-signal (old/unsorted); feeds gave the finds.
+Process: JS reader on FB Reels (caption + counts) and TikTok (data-e2e like/comment/share-count) now works = 25 reels in ~3 min.
+
+### Card 1 - SCORE 7/10 - NEW NICHE - "Learn Arabic" word/phrase cards for UAE expats -> "Dubai Site Arabic" (Malayalam + English)
+- Proof: TikTok 3arabian "Would you enjoy learning Arabic through songs?" 14.7K likes / 205 comments / 2,971 shares (20% share
+  ratio) in a Dubai-located For You feed. Language-learning cards are classic SAVE + SHARE bait (people send them to friends).
+- Format: 15-30 s vertical. One word or phrase per card: big Arabic script, transliteration, meaning; voice says it twice; one
+  example sentence. Series counter ("word 7 of 30") = binge + follow reason.
+- Our version: "Dubai SITE Arabic" for Malayali/Indian site staff and engineers: hadeed (steel), ismint (cement), khurasana
+  (concrete), sabbak (plumber), "yalla" ... + "Gulf Arabic for Malayalis" (Arabic -> Malayalam). UAE National Day (2 Dec) timing.
+- Free? YES: PIL + raqm + Noto Arabic/Malayalam fonts (now in tools/fonts) + free TTS (Arabic voice needs checking).
+- RPM: low-mid on Shorts, but HUGE underserved audience (~3.5M Indians in UAE, ~1M+ Malayalis) and a natural path to a paid PDF
+  "300 site Arabic words" (digital product) = money that does not need YPP. Fit: VERY HIGH (Dubai + Malayali + site QS).
+- Risk: translations must be right (Mohamed or an Arabic-speaking colleague checks each batch of 10). Not proof of 100K yet.
+- Prototype: tools/samples/site_arabic_sample_2026-12-01.png (script: site_arabic_sample.py). DRAFT words.
+
+### Card 2 - SCORE 6/10 - REINFORCES explainer engine (D) - "How It Works" 3D machine explainers (Build It US)
+- Build It US "That tiny propeller on a helicopter's tail doesn't push it forward #HowItWorks #engineering" 14.5K / 172 / 791
+  shares (5.5%) https://www.facebook.com/reel/1472615854970124 . Clean 3D, one fact-twist hook ("doesn't do what you think").
+- Also: CiviL Engineers "Great building 3D animation video" 1.5K / 19 / 356 shares (23%, Dec 2025); LifeAda "Servo Motor Basics
+  With 3D Animation" 2.6K / 66; reality collapsed (AI) "Why Don't Air Defense Bullets Fall on People Below?" 4.3K / 79.
+- Free: YES (Blender/PIL). RPM mid-high. Fit HIGH. Hook pattern to steal: "That X on a Y doesn't do what you think".
+
+### Card 3 - SCORE 6/10 - AI first-person "survival vlog" comedy series (zombie wall)
+- TikTok "Oliver": "Found a wall high enough that the zombies can't reach us, so naturally we've started throwing eggs at their
+  heads..." 245.8K likes / 652 comments / 35.3K shares (14%). AI-generated POV vlog, absurd-calm narrator, episodic.
+- Free? partly (Google Flow free credits ~ a few clips/day). RPM low-mid (entertainment). Fit: medium -> could be a Pravasi
+  Pappan episode type ("labour camp vs zombies"). Not checked: age, how many parts.
+
+### Card 4 - SCORE 5/10 - Doodle "Part N" money/history story series (Doodlebug)
+- "Part 2 | Everyone Called Him an Idiot He Got Richer Every Time" 8.9K / 164 / 146 (Aug); "Part 1 | History's Most Disturbing
+  Experiments" 5.6K / 85 / 148 (Jul). Same lane as crayon card E. Crayon Capital is now posting on FB too ("The Orphan Who Built a
+  Car Giant", BYD founder, 26 Nov, counts hidden) -> the crayon-business-story lane is getting crowded on FB.
+- Free YES. Fit medium. "Part N" cliffhanger titles are the trick to copy.
+
+### Card 5 - SCORE 5/10 - AI anime "discipline/control" quote edits (TGBL - The Growth Beyond Limits, FB, labelled AI content)
+- 3 reels in one feed: 48.4K / 314 / 3.5K shares (7.2%); 6.2K / 52 / 608 (9.8%); 4.7K / 56 / 422 (9%). Consistent share ratio.
+- Free partly (AI anime stills + PIL text + music). RPM low (motivation). Fit low. Watch only.
+
+### Card 6 - SCORE 4/10 - Faceless hands-only recipes (biggest numbers tonight, not makeable with code)
+- TikTok By Vita "Crispy Chicken Lettuce Wrap" 1.2M likes / 222.5K shares (18%); TagesRezept steak 3.5M / 328.5K shares (9%).
+- Needs real filming in a kitchen -> "no" for code. Only if Mohamed wants "Kerala bachelor-room recipes in Dubai" filmed on phone.
+
+### Skipped: Amparo Santos momlife 439.3K / 185.9K shares (42%, share-bait, no fit); Quran recitation 888.6K / 25.6K (not our lane);
+  Afrobysara afro-house songs 222.8K / 8.1K (music); Hindi Ka Mabitin drama 29.1K / 1.9K (clip channel); movie clips (copyright);
+  Richest Info "100 Famous People Ranked By IQ" (ranking-list format, counts hidden) -> try a "ranked" list once in the engine.
+
+### Tool/meta radar
+- Kallaway Marketing "turn Claude into an expert-level storyteller (paste in a set of videos...)"; Professor Glitch "AI employee";
+  Isaac "#youtubeautomation still sleeping on this in 2026"; MarketerHub Google Flow prompts incl. "futuristic Dubai billboards,
+  miniature worker scenes" 862 / 115 shares; Maneesh Tech "Forget Google Flow - 30-min AI video from text" (Hindi) 1,025 / 46.
+- TikTok "1 Billion Followers Summit: submit your AI film by 5 December" (sponsored) = AI film contest, 4 days left. FYI only.
+
+### GTA 6 hooks (separate list)
+- Steal Build It US hook: "That tiny tail rotor on GTA helicopters doesn't push them forward - here's what it does".
+- UAE National Day (2 Dec, Dubai TikTok 8.5K / 526): "GTA 6 map vs the UAE - how big is Leonida really?" (date-stamped facts).
+- Ranked-list format: "Every GTA protagonist ranked by how long they'd last on a Dubai building site".
+- Zombie-wall POV: "Vice City NPCs in GTA 6 when you throw eggs at them" (only with real trailer facts, no fake leaks).

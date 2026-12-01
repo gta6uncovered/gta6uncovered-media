@@ -13,3 +13,4 @@
 | 30 Nov night (scout) | - (found by us) ancient-engineering explainers + Burj Khalifa construction explainer (109.8K) | YES | - | TikTok search CAPTCHA on 1st query 2 nights running -> scout skips TikTok search; use FB Reels feed + outlier hunt instead |
 | 30 Nov (learning run) | - (found by us first) Casual Finance money/housing video essays (433K subs, 1.3 yr) | YES | - | Branzly 'fastest growing faceless' page added as a hunt source |
 | 30 Nov (learning run) | re-check: crayon/stickman (Crayon Capital 266K, ~704K/upload) + stickman Shorts (RCO) surfaced again | now covered | - | - |
+| 1 Dec night (scout) | - (found by us) "learn Arabic" word cards (3arabian 20% shares) -> Dubai Site Arabic, score 7 | YES | - | new term for rotation: "learn Arabic", "Gulf Arabic Malayalam" |

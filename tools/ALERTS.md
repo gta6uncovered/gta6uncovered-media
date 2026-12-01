@@ -1,5 +1,15 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-01 night (discovery scout) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 7/10): "Dubai Site Arabic" - one Arabic word per Short, with Malayalam + English, for site staff.**
+- Proof tonight: TikTok 3arabian "learning Arabic through songs" 14.7K likes + 2,971 shares (20% share rate). Word cards get saved and sent.
+- Our version: "word 1 of 30": Arabic, how to say it, Malayalam, English, one site sentence. ~1M+ Malayalis in the UAE, almost nobody
+  makes this for construction. Free with our code (PIL + new Arabic/Malayalam fonts). Can later become a paid "300 site words" PDF.
+- Prototype: tools/samples/site_arabic_sample_2026-12-01.png (words are DRAFT).
+- Needs your YES: worth a 5-Short test on the GTA6 Uncovered side accounts or the second channel? If yes: check/correct 10 site words
+  (or name a colleague who can). National Day is 2 Dec, a good launch hook.
+**2. FYI:** the FB scout now sees your PERSONAL feed (Malayalam UI), which is good for discovery. Still read-only, nothing clicked.
+
 ## 2026-11-30 (daily learning run) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 8/10): money "video essays" about housing/property. A 1.3-year-old faceless channel has 433K subs.**
 - Casual Finance: ~1.3 yr old, 433K subs, 32.9M views, 218 videos, avg ~151K each, ~13 min long. Top: "The New American Housing
