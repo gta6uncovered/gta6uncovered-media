@@ -20,3 +20,9 @@ Language: English. Platforms: YouTube (Shorts first, long-form later), Facebook 
 - Zero-credit rule for vidIQ (posting is free). Imagine: max 4 images/day; reuse each image for several beats.
 ## Episode IDs
 d### How It's Built · h### Ancient Engineering · g### History of Places. Pilots: d001 roof tank, h001 falaj, g001 Dubai.
+
+## Accounts (created 2 Dec 2026)
+- YouTube: Hidden Build @HiddenBuildHQ, channel UCM-zODnF2MMNoiQxYPX6UuQ (Brand Account under the GTA Google login gta6uncovered.yt; switch via youtube.com/channel_switcher, always switch back to GTA6 Uncovered after).
+- Facebook Page: Hidden Build, id 61597201526845 (category Education, under Mohamed's personal profile).
+- TikTok: to be created by Mohamed in the phone app (Add account) - TikTok web can't hold 2 accounts without logging GTA out.
+- Banner rebuilt so all text sits in YouTube's 1546x423 mobile safe area.
