@@ -14,3 +14,4 @@
 | 30 Nov (learning run) | - (found by us first) Casual Finance money/housing video essays (433K subs, 1.3 yr) | YES | - | Branzly 'fastest growing faceless' page added as a hunt source |
 | 30 Nov (learning run) | re-check: crayon/stickman (Crayon Capital 266K, ~704K/upload) + stickman Shorts (RCO) surfaced again | now covered | - | - |
 | 1 Dec night (scout) | - (found by us) "learn Arabic" word cards (3arabian 20% shares) -> Dubai Site Arabic, score 7 | YES | - | new term for rotation: "learn Arabic", "Gulf Arabic Malayalam" |
+| 1 Dec (learning run) | - (found by us first) Malayalam "how it's made" demand gap (factory digest, 661K, stalled) -> Malayalam how-it's-built, score 7 | YES | - | vidIQ youtube-stats pages added as a hunt source (free, dated); no new Mohamed link to check today |

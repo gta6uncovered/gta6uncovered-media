@@ -1,46 +1,41 @@
 # GTA6 Uncovered: lessons (rewritten daily by the learning task)
 
-Today (2026-11-30): YT ~12,400 public views (+~300 in 24 h, was +2,472) = STALLING | L01 long video 1 view in 18 h |
-FB: RC Part 1 296 plays, Delays 209, $653B Reel 1 play | TikTok not read (CAPTCHA, 0-credit rule) | 0 failed posts,
-16 scheduled to 4 Dec | vidIQ 5 credits, 0 spent | 4 outlier cards, 1 NEW FORMAT alert (money video essays, 8/10),
-found before Mohamed: YES (1) | 1 risk alert (YouTube AI-channel suspensions).
+Today (2026-12-01): YT ~12,550 public views (+~150/day, was +300) = FLAT | new Shorts 3-99 views | FB: highway $25.8M 10 plays,
+$653B 2, RC P1 297 | TikTok not read (0-credit rule) | 0 failed posts, 12 scheduled to 4 Dec | vidIQ 5 credits, 0 spent |
+3 outlier cards (1 at 7/10 escalated: Malayalam how-it's-built) | found before Mohamed: YES (1) | IDEAS pruned to 248 lines.
 
 ## Doing more of
-- Real Cost / own-math posts: still our only format with traction (RC P2 1.2K YT, RC P1 best FB Reel). Batch 023-031 is 5/9 Real Cost.
-- Money hooks: $4.7B week-one -> "182 miles of highway" posted today; keep giant $ first card.
-- Free explainer engines (PIL crayon, maps, cutaway, now money charts): 0 credits, all reusable for the second channel.
-- Niche-agnostic hunt: Branzly's dated "fastest growing faceless" list gave creation dates OutlierKit lacks.
+- QS cost math ("Real Cost"): still the only GTA format that ever got traction (RC P2 1.2K YT, RC P1 297 FB). The queue to 4 Dec is
+  mostly Real Cost - fine, but it is the LAST test of the GTA channel, not a plan.
+- One engine, many skins: cutaway (D), maps, crayon, money charts, Arabic cards, now Malayalam cutaway. All free, all PIL.
+- Using dated third-party stats pages (OutlierKit, Branzly, vidIQ youtube-stats) for the hunt; vidIQ pages give monthly sub trends.
 
 ## Stop doing
-- Narrated news on Facebook (005 = 4 plays; $653B Reel = 1 play in 17 h). FB = Real Cost only.
-- Expecting a long video on a 5-sub channel to get browse traffic (L01 = 1 view). Long-form needs search demand or a Short
-  that points to it; test that before making L02.
-- Adding more candidate formats without a decision: we now have 18 options. Today's card is folded into K, not a new lane.
-- Spending vidIQ credits (5 left until 20 Dec).
+- Treating more GTA uploads as progress: since 29 Nov both YouTube and FB stopped distributing new GTA Shorts (3-99 views).
+  After the 4 Dec queue, pause new GTA production until Mohamed picks the second channel.
+- Adding new lanes: today's find is a LANGUAGE layer on option D, not a new option. Options list stays as is.
+- Narrated news on FB; long videos on a 6-sub channel; any paid vidIQ call.
 
 ## Test next
-- Real Cost Shorts only at Slot B, <= 18 s. Metric: 24 h views vs RC P2 (~1,200).
-- Pinned "full breakdown" comment + link from the $653B Short to L01. Metric: L01 views from Shorts in 7 days.
-- Second channel (after Mohamed picks): ONE format, 14 days, every video with own data + own visuals (inauthentic-content rule).
-- Next hunt: verify Explainer Chris format; check 2 more Branzly-listed channels; FB Reels feed for Malayalam/Dubai formats.
+- Option D bilingual: the same cutaway Short in English + Malayalam, posted to FB. Metric: 48 h plays vs RC P1 (297).
+- Title pattern from Ryoga (935K avg): "How [X] FORCES [Y]" for explainers. Metric: CTR when YT Data API key exists.
+- Next hunt: vidIQ youtube-stats pages for Malayalam/Tamil/Arabic explainer channels (find more stalled leaders = gaps);
+  check that "factory digest" is really inactive (not just a pause).
 
 ## Biggest risk / opportunity
-- RISK: the GTA channel lost its push on 29 Nov (+300 views/day). GTA news has a short life after the 19 Nov launch.
-- RISK: YouTube is suspending AI "template" channels now (i10x, 28 Nov: 25 TeamYouTube replies; appeal 7/21 days, reapply
-  after 90). Combined with the 1 Feb 2027 YPP doubling, a slow or sloppy second channel may not monetize before mid-2027.
-- RISK: still blind on YouTube/TikTok numbers; free YouTube Data API key from Mohamed (5 min) is still the fix.
-- OPPORTUNITY: finance/real-estate long-form pays the most per view ($8-15 est.) and Mohamed's QS cost-vs-price math is
-  unique there (Casual Finance proves the format: 433K subs in ~1.3 years, avg ~151K).
+- RISK: GTA channel is now flat (~150 views/day); it will not reach YPP. Every day without a second-channel decision costs a day.
+- RISK: YouTube's AI-slop purge (130K channels in 6 months) - our answer must be own math, own drawings, ideally Mohamed's own voice.
+- RISK: still blind on YouTube/TikTok numbers (free YT Data API key from Mohamed = 5 min).
+- OPPORTUNITY: a stalled Malayalam "how it's made" leader (661K subs, ~92K views/day on old videos, 0 new uploads) + a QS who
+  speaks Malayalam = demand with no supplier. Low RPM, but high reach on FB and a moat nobody else in the queue has.
 
-## Owner's critique (30 Nov)
-- Did we find anything before Mohamed today? YES: money/housing video essays (Casual Finance). 3rd "found first" in 2 days
-  (maps 29 Nov, ancient engineering 30 Nov night, this). No new miss logged since 29 Nov. But none of these came from the
-  feeds he scrolls; the web hunt finds long-form, the feed shows short-form. Keep both.
-- We keep finding formats; we have not shipped one. The bottleneck is the decision + 4 sign-ups, not discovery. Tomorrow's
-  hunt should spend less time on new cards and more on verifying the top 3 (D, E/K+O6, F) with real numbers.
-- At ~300 views/day the GTA channel earns $0 and won't reach YPP; $1,000/month depends on the second channel.
-- Numbers today are third-party estimates (OutlierKit, Branzly); Social Blade fetch failed. Treat as direction, not proof.
-- Instagram stays off (disabled). No posts failed.
+## Owner's critique (1 Dec)
+- Did we find anything before Mohamed today? YES: the Malayalam how-it's-built gap. 4th day running with a "found first";
+  no new miss since 29 Nov (he sent no new links in this run's view).
+- But the pattern repeats: we now have ~20 candidate formats and 0 shipped on a second channel. Discovery is not the bottleneck;
+  Mohamed's YES + 4 sign-ups are. Alerts should keep pointing at ONE decision (D, optionally bilingual), not add choices.
+- Today's hunt was thin on brand-new channels (only Ryoga qualified, fitness = no fit). Medium case study page did not load.
+- Numbers are third-party estimates (OutlierKit, Branzly, vidIQ). Direction, not proof. Instagram stays off. No posts failed.
 
 ## Daily log
 - 2026-11-23: seed. 001-003 old style live. YT 2,754. TikTok 0. IG insights expired.
@@ -51,3 +46,4 @@ found before Mohamed: YES (1) | 1 risk alert (YouTube AI-channel suspensions).
 - 2026-11-28: YT 10,723 (011 Black Friday 57/h, 2nd best). RC Part 1 slow at Slot C. Credits 25. YT Oct-1 originality rule found.
 - 2026-11-29: YT ~12,083 (RC Part 2 ~1,200 in 7 h). FB RC P1 342 plays. Credits 5. Map-explainer outlier found first (alert, 8/10).
 - 2026-11-30: YT ~12,400 (+300, stalling). L01 1 view. 0 failed, 16 scheduled. Money video-essay outlier found first (alert, 8/10); YT AI-suspension wave noted.
+- 2026-12-01: YT ~12,550 (+~150/day). New GTA Shorts 3-99 views; FB $25.8M highway 10 plays. 0 failed, 12 scheduled to 4 Dec. Malayalam how-it's-built gap found first (alert, 7/10).

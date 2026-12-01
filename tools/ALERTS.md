@@ -1,5 +1,17 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-01 (daily learning run) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 7/10): Malayalam "how it's built" explainers. The biggest Malayalam "how it's made" channel has gone quiet.**
+- factory digest Malayalam: 661K subs, 223M views, Shorts at 7-8M ("how Lays / sparklers / shawarma are made"). 0 uploads in the last
+  28 days, still ~92K views/day on old videos = Malayali viewers want this and nobody is feeding them. Source: vidIQ stats (19 Nov).
+- Our version: you (a QS) explain Dubai and Kerala builds in Malayalam: "Burj Khalifa's foundation: how deep?", Dubai Metro tunnels,
+  Vizhinjam port. Same free cutaway engine as option D, Malayalam font already installed. Your own voice = the safest "authentic" signal.
+- Prototype: tools/samples/malayalam_howbuilt_sample_2026-12-01.png (Malayalam wording DRAFT, cost = placeholder).
+- Needs your YES: make option D bilingual (English channel + Malayalam Shorts/FB), or a Malayalam-only test of 5 Shorts?
+  If yes: check the 2 Malayalam lines on the sample and say if you will voice it yourself or we use Sarvam TTS (~Rs 0.80/ep).
+- Caveat: Malayalam pays less per view (est. $0.3-1) than English; it wins on FB reach + your fit, not RPM.
+Found before you? Yes (not in anything you sent).
+
 ## 2026-12-01 night (discovery scout) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 7/10): "Dubai Site Arabic" - one Arabic word per Short, with Malayalam + English, for site staff.**
 - Proof tonight: TikTok 3arabian "learning Arabic through songs" 14.7K likes + 2,971 shares (20% share rate). Word cards get saved and sent.
