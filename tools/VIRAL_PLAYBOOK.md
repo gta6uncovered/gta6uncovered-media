@@ -44,3 +44,6 @@ Sources studied: 9 reels/videos Mohamed sent + Hackers pedia (YouTube, 113K subs
 The money-and-views gap is language + character, not more GTA uploads. A Malayalam AI-character comedy series
 (own original character, Gulf/Kerala life jokes, GTA-6-style topical gags) on Facebook (monetization open in UAE)
 + YouTube Shorts is the strongest second channel. Needs Mohamed: decision on 30 Nov + Google sign-in for Google Flow.
+
+8. Fake-fail hook (2 Dec 2026): open with something that looks wrong or amateur (they built it with NO cement? a pump-less canal?) plus a mocking caption; viewers stay to see it fail, then the reveal pays off. Drives comments.
+9. Long-form counts: Shorts views don't count toward YouTube's 4,000 watch hours. Make 8-12 min faceless explainers (Ink Explainer model: simple code-drawn characters, ancient-human/engineering questions).

@@ -15,3 +15,14 @@
 | 30 Nov (learning run) | re-check: crayon/stickman (Crayon Capital 266K, ~704K/upload) + stickman Shorts (RCO) surfaced again | now covered | - | - |
 | 1 Dec night (scout) | - (found by us) "learn Arabic" word cards (3arabian 20% shares) -> Dubai Site Arabic, score 7 | YES | - | new term for rotation: "learn Arabic", "Gulf Arabic Malayalam" |
 | 1 Dec (learning run) | - (found by us first) Malayalam "how it's made" demand gap (factory digest, 661K, stalled) -> Malayalam how-it's-built, score 7 | YES | - | vidIQ youtube-stats pages added as a hunt source (free, dated); no new Mohamed link to check today |
+
+## 2 Dec 2026 — 6 links from Mohamed
+| # | Link | What it is | Did we find it first? |
+|---|---|---|---|
+| 1 | FB Extreme Marketing reel (11.2K) | "Fake-fail" hook: videographer filming a wedding on a MacBook, captions "Who hired bro?" then a stunning reveal | NO - new hook type |
+| 2 | FB Freedom Witj (15K) | Brex founder: "with 90 days I'd copy the most successful consumer AI apps" | Partly (we copy proven formats) |
+| 3 | FB Trywithmark | Hour-long animated documentaries made with Claude | NO - long-form gap |
+| 4 | FB Faceless Launchpad | Product motion videos written in code (GSAP + Three.js, Remotion skills) | Partly (we use Remotion; not 3D product promos) |
+| 5 | IG hadibuilds.ai (19.7K comments) | Claude as a full social team, Malayalam scripts, "Comment TEAM" DM funnel | NO - comment-to-DM funnel + Malayalam |
+| 6 | FB Faceless Launchpad | Ink Explainer: stick-figure ancient-human explainers, 10+ min, 44.7K subs, monetized, ~1M views/video | NO - long-form simple-animation history |
+Lesson: discovery is still Shorts-only. Add long-form outlier hunt (10+ min faceless explainers) and funnel/monetization mechanics to the nightly scan.
