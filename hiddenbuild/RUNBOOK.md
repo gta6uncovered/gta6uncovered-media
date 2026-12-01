@@ -27,3 +27,4 @@ d### How It's Built · h### Ancient Engineering · g### History of Places. Pilot
 - TikTok: to be created by Mohamed in the phone app (Add account) - TikTok web can't hold 2 accounts without logging GTA out.
 - Banner rebuilt so all text sits in YouTube's 1546x423 mobile safe area.
 - Posting route (2 Dec): vidIQ YouTube link failed twice (free plan = 1 channel), so Hidden Build is uploaded via YouTube Studio + Meta Business Suite in Chrome 2b9644b4 after "approve". Daily maker task trig_01B8TTKuDq59VCnafGyAuJap (14:37 UAE) only renders + queues.
+- Upload size: Chrome upload cap 3.8 MB -> `ffmpeg -i in.mp4 -c:v libx264 -preset slow -b:v <kbps> -pass 1/2 -passlogfile ...` with kbps = 3.5*8*1024*1024/duration/1000 - 64; audio aac 64k.
