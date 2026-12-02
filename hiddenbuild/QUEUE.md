@@ -4,6 +4,7 @@
 | d001 roof tank | youtube.com/shorts/9QI4l1L9gvc | posted | LIVE 2 Dec 2026 |
 | h001 falaj | youtube.com/shorts/e2KBqtz23gU | scheduled | public 3 Dec 17:00 UAE |
 | g001 dubai | youtube.com/shorts/I2uA72-8Sxk | scheduled | public 4 Dec 17:00 UAE |
+| d002 burj piles | - | - | ready - awaiting approve (videos/hb/d002.mp4, details hiddenbuild/out/d002.md) |
 
 Posting how-to: compress to <3.8 MB (2-pass x264, see RUNBOOK), YouTube Studio upload as Hidden Build (AI used = Yes, not for kids), Facebook /reels/create as Hidden Build Page (AI label on, Boost OFF). Switch YouTube back to GTA6 Uncovered after.
 | lf001 falaj LONG-FORM (6:59) | youtu.be/W0wcpa-sj8E | - | scheduled public 2 Dec 19:00 UAE (not for kids, AI-use No: code-drawn, narration labelled in description) |
