@@ -1,6 +1,6 @@
 TITLE = "How Did Ancient People Get Water in the Desert? (No Pumps, No Power)"
 SERIES = "ANCIENT ENGINEERING"
-VOICE = "bm_george"; SPEED = 0.96
+VOICE = "am_michael"; SPEED = 1.18
 SOURCES = [
  "UNESCO World Heritage: Aflaj Irrigation Systems of Oman (whc.unesco.org/en/list/1207)",
  "Google Arts & Culture / UNESCO: Aflaj of Oman (athar time units, sundial 'lamad')",

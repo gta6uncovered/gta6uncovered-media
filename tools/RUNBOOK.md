@@ -154,3 +154,6 @@ The main chat's daily 12:15 PM UAE check-in relays the batch to him, collects "a
   job_ca79654b... = t3 launch trailer (90.0 s). Identify by duration + contact sheet.
 - AVOID: t1 13.0-15 s ("Rockstar Games presents" fades in), t2 144 s (near-black), t3 21-25 s (GTA logo). Brighter swaps: t1 31.0, t1 37.0, t2 140.0, t2 126.0.
 - Captions: engine.py already draws 3-word pages with the spoken word highlighted yellow + pop (VIRAL rule 2 is live in every Short).
+
+## AUDIENCE PSYCHOLOGY (2 Dec 2026) — read tools/PSYCHOLOGY.md "CURRENT RULES" before writing ANY script (GTA or Hidden Build).
+Updated daily 23:17 UAE by the Audience Psychology agent (trig_01E8FtcqHibH4wL5wBz4MFoi). Voice default from 2 Dec: faster, ~180 wpm (Kokoro speed ~1.18).

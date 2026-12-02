@@ -23,11 +23,11 @@ WATER = (64, 150, 224); WATER2 = (40, 110, 190); GREEN = (96, 160, 80); GOLD = (
 from kokoro_onnx import Kokoro
 KK = os.environ.get('KK', '/tmp/kk'); k = Kokoro(KK + '/kokoro-v1.0.onnx', KK + '/voices-v1.0.bin')
 VOICE = getattr(ep, 'VOICE', 'bm_george'); SPEED = getattr(ep, 'SPEED', 1.0)
-PAD = 0.35; t = 0.6; segs = []; audio = []; sr = 24000
+PAD = getattr(ep, 'PAD', 0.18); t = 0.4; segs = []; audio = []; sr = 24000
 audio.append(np.zeros(int(0.6 * sr), dtype=np.float32))
 for i, b in enumerate(ep.BEATS):
-    a, sr = k.create(b['text'], voice=VOICE, speed=SPEED, lang='en-us'); d = len(a) / sr
-    extra = 0.6 if b.get('ch') else 0.0
+    a, sr = k.create(b['text'], voice=VOICE, speed=SPEED, lang=('en-gb' if VOICE.startswith('b') else 'en-us')); d = len(a) / sr
+    extra = 0.5 if b.get('ch') else 0.0
     segs.append(dict(b=b, t0=t, t1=t + d + PAD + extra, d=d))
     audio.append(a.astype(np.float32)); audio.append(np.zeros(int((PAD + extra) * sr), dtype=np.float32)); t += d + PAD + extra
 TOTAL = t + 1.5; audio.append(np.zeros(int(1.5 * sr), dtype=np.float32))
