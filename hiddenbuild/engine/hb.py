@@ -17,7 +17,7 @@ OUT = os.path.join(ROOT, 'out', NAME); os.makedirs(OUT, exist_ok=True)
 from kokoro_onnx import Kokoro
 KK = os.environ.get('KK', '/tmp/kk')
 k = Kokoro(KK + '/kokoro-v1.0.onnx', KK + '/voices-v1.0.bin')
-VOICE = getattr(ep, 'VOICE', 'bm_george'); SPEED = getattr(ep, 'SPEED', 1.05)
+VOICE = getattr(ep, 'VOICE', 'bm_george'); SPEED = getattr(ep, 'SPEED', 1.18)
 PAD = 0.18; t = 0.0; segs = []; audio = []
 for b in ep.BEATS:
     a, sr = k.create(b['text'], voice=VOICE, speed=SPEED, lang='en-us')
