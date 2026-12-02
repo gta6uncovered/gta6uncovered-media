@@ -1,5 +1,18 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-02 (daily learning run) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 7/10): "ball-head 3D cartoon" Shorts (the Zack D Films look), made about construction for Hidden Build.**
+- Proof: Zeck Felms (started Feb 2025) 1.22M subs, ~3.3M views per video; NYKentertain (Apr 2025) 871K subs, ~3.8M per video.
+  Same family as the Ricks Clips cartoons you sent on 29 Nov. Source: taletok.io list (counts 11 Oct 2026, their estimates).
+- Their formula: impossible claim -> it gets worse -> a joke -> "You see..." -> last line flips the first. One big word on screen.
+- Our version: a hard-hat ball-head character explaining one site fact per Short: "Why do Dubai builders pour concrete at 2 a.m.?",
+  "Why cranes don't fall in a shamal". Free (our own code; Blender later). Hooks people into Hidden Build long videos.
+- Prototype: tools/samples/ballhead_3d_sample_2026-12-02.png (facts DRAFT).
+- Needs your YES: test 3 of these as Hidden Build Shorts next week? If yes: give 5 site facts that surprise non-engineers.
+- Honest: YouTube Shorts pay very little (~$0.13 per 1K views for this style). It is a reach tool, not the money.
+**2. FYI (unverified): YouTube reportedly wants 10M Shorts views per 90 days to KEEP Shorts pay.** If true, our money is long-form + FB.
+Found before you? Yes for the new 3D look; the cartoon story style itself you sent first (29 Nov, now covered).
+
 ## 2026-12-01 (daily learning run) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 7/10): Malayalam "how it's built" explainers. The biggest Malayalam "how it's made" channel has gone quiet.**
 - factory digest Malayalam: 661K subs, 223M views, Shorts at 7-8M ("how Lays / sparklers / shawarma are made"). 0 uploads in the last

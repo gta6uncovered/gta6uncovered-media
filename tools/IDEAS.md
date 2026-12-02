@@ -63,68 +63,13 @@
 ### Radar 2026-11-29 (condensed): Imagine_MCP connected (credits; never without OK); HyperFrames + Stewdio in directory (no action);
   YT inauthentic rule unchanged; revid index: TikTok median AI 151.7K / animation 121.3K / real-shot 67.3K views.
 
-## Discovery 2026-11-30 (nightly scout, read-only, Browser 2)
-Scanned: TikTok For You 19 videos (likes/comments/saves/shares), FB Reels feed 25 reels (reactions/comments/shares).
-Searches (8): TikTok "how it's built 3d animation" -> slider CAPTCHA on the FIRST query (2nd night running; not solved, skipped).
-FB video: "stickman explained", "ancient engineering animation", "business story animation", "money explained",
-"Malayalam AI video", "Dubai construction explained", "how it's built" (Reels tab too), "GTA 6 trailer 3".
-Process lesson: FB "Reels results" tab gives the same old unsorted list -> FB search stays low-signal; the Reels FEED gave the best finds.
-Feeds tonight were thin (ads, movie clips); no reel >= 100K except movie/talk-show clips. Cards below qualify mostly on SHARE RATIO.
-
-### Card 1 - SCORE 8/10 - NEW ANGLE - "Ancient engineering that still works" isometric/diorama explainers (+ our QS cost card)
-- Niche: ancient tech / engineering history. Format: AI diorama or clean isometric 3D, slow camera, calm VO, 45-90 s,
-  hook = "X-year-old system that still beats modern Y". Captions: one line on screen.
-- Proof: Forgotten Roots.Official "2,500-year-old aquaculture system ... more protein per sq ft than cattle ranching, under $600"
-  13.9K reactions / 259 comments / 2.7K shares (19% share ratio) https://www.facebook.com/reel/998042819689821 ;
-  Lazy.Motion "Why these 1,300 year old rice terraces never run dry" (isometric, 1 word on screen) 13.7K / 25 / 307
-  https://www.facebook.com/reel/1698887348555978 ; Mystiq Box "Ancient Genius Water Lift" (3D, Apr). Ages not visible in the feed.
-- Free? YES for the isometric version (PIL/Blender, same code as the 29 Nov cutaway). Diorama realism = AI credits (partly).
-- RPM: mid-high (education/engineering/history). Long-form possible (compilations "10 ancient systems").
-- Fit: VERY HIGH. UAE has its own: Al Ain aflaj (UNESCO), wind towers (barjeel), coral-stone houses, Hili tombs. QS twist:
-  "what it would cost to build today". Merges with D (cutaways) + maps into ONE "explainer engine".
-- Prototype: tools/samples/falaj_sample_2026-11-30.png (cost numbers are PLACEHOLDERS).
-
-### Card 2 - SCORE 8/10 - REINFORCES Card 1 of 29 Nov - Dubai mega-project "construction explained"
-- Gyaanprocess "Building The World's Tallest Tower: Burj Khalifa Construction Explained" 109.8K reactions / 150 / 1.4K shares,
-  posted 18 Aug 2026 (3.5 months), landscape, AI desert-to-tower visuals. Found via FB search "Dubai construction explained".
-- Same lane: SohilAil Sayyad "Dubai Skyline Mega Tower Explained | AI construction timelapse" (May, low numbers).
-- Free? partly (isometric yes; photoreal timelapse = AI credits). RPM mid-high. Fit: MAX (Mohamed builds in Dubai).
-- Series idea: Burj Khalifa piles, Palm Jumeirah sand, Museum of the Future steel skin, Dubai Metro viaduct, Etihad Rail.
-
-### Card 3 - SCORE 6/10 - Hand-drawn PENCIL stickman self-improvement explainers (landscape) - "Simple, actually"
-- "The PERFECT Daily Routine for Self-Improvement (You're Doing It Wrong!)" 11.2K / 37 / 1.6K shares (14%)
-  https://www.facebook.com/reel/1806077490658864 . Cream paper, pencil stickmen, arrows, handwritten labels.
-- Known style (crayon card E) in a NEW niche (habits/self-improvement, high share). Free: YES (PIL, like crayon_sample.py).
-- RPM mid. Fit: medium (not his expertise). Also seen: "Mindset Unlocked - science of habits" (433).
-
-### Card 4 - SCORE 6/10 - Excel shortcut / Excel-app screen tips (save magnets)
-- TikTok "MS Tips" (Windows screen-record shortcut) 5.3K likes / 68 / 3,077 SAVES (58%) / 313 shares (5.9%);
-  FB "Excel For Freelancers - POS system built in Excel" 695 / 22 / 113.
-- Free: YES (screen capture / PIL). RPM HIGH (software/finance/business). Fit HIGH: "Excel tricks for Quantity Surveyors"
-  (BOQ, rate analysis, measurement sheets) = his real skill, evergreen, faceless. Low virality proof tonight -> watch.
-
-### Card 5 - SCORE 5/10 - "X vs Y" stickman rapid-fire (Stickman Explains: "ABS vs CBS, tube vs tubeless" 5K / 4 / 36, Jun)
-- Free YES. Fit: "Villa vs apartment", "precast vs cast-in-situ", "QS vs civil engineer". Low proof.
-
-### Card 6 - SCORE 4/10 - TikTok lolbrit6 "UK celebrities / royals" 5.8K likes / 4,938 SHARES (86%!) - format not checked
-  (feed only). Share-bait anomaly worth one look next run. Low fit.
-
-### Skipped (>= 5% shares but not makeable / not ours): SoulRed_Audi car ambient-light affiliate (TikTok 195K likes, 14.3K shares,
-  discount code = product affiliate, needs a car); X-BEE movie clips (FB 66K / 8.4K shares, copyright); Jian Zhang farming
-  footage (FB 63.3K / 6K shares, real footage); Netflix / Daily Show clips; LEON ASMR outdoor cooking (TikTok 8.9K / 812).
-
-### Tool/meta radar (comment-gated "Claude makes faceless videos" posts keep appearing in OUR feed = the niche is crowding)
-- ReachMora "Make Viral AI Shorts for FREE with Claude Code (Free Shorts Kit)"; Trywithmark "Viral stickman videos using
-  Claude + Clippie AI" (418 / 121 comments); Digital Maker AI "34 simple stickman videos. 295,000 subscribers. No face";
-  Viral Mentors "Top 5 AI plugins for Claude Code". Signal: stickman + Claude pipelines are being sold as a course -> move fast
-  or differentiate (our QS/Dubai angle is the moat).
-
-### GTA 6 hooks (separate list)
-- Search "GTA 6 trailer 3": only leak-bait (ANON LIVE "Trailer 3 is close" 681 / 46 shares; WesNemo "HUGE LEAK"). Hook: honest
-  "Trailer 3: what we actually know (no leaks)" with date-stamped facts.
-- Borrow tonight's winning hook pattern: "Why Vice City's canals never flood" (Lazy.Motion "never run dry") and
-  "What it would cost to build [GTA 6 landmark] in real Dubai" (Burj explainer 109.8K + our QS cost card).
-- "GTA 6 - Robberies, Cop Chases & Shootouts #6" compilation (673) = gameplay-compilation bait; skip.
+## Discovery 2026-11-30 (condensed 2 Dec; full text in git history)
+- Card 1 (8/10) ancient engineering that still works (Forgotten Roots 13.9K / 2.7K shares 19%; Lazy.Motion terraces 13.7K) -> option H,
+  prototype tools/samples/falaj_sample_2026-11-30.png. Card 2 (8/10) Dubai mega-project explainers (Gyaanprocess Burj 109.8K) -> D / Hidden Build.
+- Card 3 (6) pencil-stickman self-improvement (14% shares); Card 4 (6) Excel tips for QS (58% saves); Card 5 (5) "X vs Y" stickman;
+  Card 6 (4) lolbrit6 royals 86% shares (unchecked). Skipped: car affiliate, movie clips, farming footage.
+- Meta: comment-gated "Claude makes faceless stickman videos" courses are crowding the feed -> our QS/Dubai angle is the moat.
+- GTA hooks: honest "Trailer 3: what we know"; "Why Vice City's canals never flood"; "cost to build [landmark] in real Dubai".
 
 ## Outliers 2026-11-30 (daily learning run, free web only; OutlierKit/Branzly numbers are their own estimates)
 ### O6 - SCORE 8/10 - NEW - Casual Finance (@CasuallyFinance) = narrated MONEY/housing "video essays", long-form
@@ -246,3 +191,32 @@ Process: JS reader on FB Reels (caption + counts) and TikTok (data-e2e like/comm
 - Facebook: no new global change; Creator Fast Track (Mar 2026) + "rewarding original creators" (Mar 2026) still the rules.
 ### GTA 6 hooks (separate list)
 - "How Rockstar FORCED Vice City onto a swamp" (Ryoga title pattern + Florida geology, real facts only).
+
+
+## Outliers 2026-12-02 (daily learning run, free web only; OutlierKit / taletok / Branzly / vidIQ numbers are their own estimates)
+### O13 - SCORE 7/10 - NEW (ESCALATED) - "Ball-head 3D cartoon" explainer Shorts (Zack D Films family) -> Hidden Build "Why do builders...?"
+- Zeck Felms: created Feb 2025, 1.22M subs, 1.05B views, 315 videos = ~3.3M avg/video. NYKentertain: Apr 2025, 871K subs, 1.53B views,
+  401 videos = ~3.8M avg. (taletok.io list, counts taken 11 Oct 2026). Creator video "Viral cartoon Shorts using ONLY Claude": a 3D
+  cartoon channel did ~75M views in 7 days, 22 of 40 Shorts > 1M (but only ~$0.13 per 1K on Shorts).
+- Formula they all share: impossible claim -> escalation -> laugh beat -> "You see..." explanation -> last line flips the first.
+  Look: ball head with drawn face, bean body, stick limbs, ONE big word on screen, camera always moving.
+- Free? YES (PIL fake-3D shading today; Blender via pip bpy = upgrade, not installed yet). Same story engine as option I (Ricks Clips).
+- RPM: LOW on YT Shorts; better on FB Reels and as a hook into Hidden Build long-forms. Fit: HIGH if every episode is a site fact
+  ("Why Dubai pours concrete at 2 a.m.", "Why cranes never fall in a shamal", "Why Burj Khalifa sways").
+- Prototype: tools/samples/ballhead_3d_sample_2026-12-02.png (facts DRAFT). Option I upgraded 6 -> 7 because it now plugs into Hidden Build.
+### O14 - SCORE 6/10 - EverythingProfessor (Jan 2025, 677K subs, 53.7M views, 93 videos = ~577K avg) + Mack (May 2026, 89.5K, 103 videos,
+  ~115K avg) = stickman explainers (taletok, 11 Oct counts). Confirms option E again; nothing new to build.
+### O15 - SCORE 5/10 - Axen (@AxenCool) = "how did ancient humans..." stick-figure long-form (~8 min). OutlierKit (23 Jul): 0.2 yr, 11 videos,
+  avg 443K, top 2.9M. BUT creatordb (1 Dec): best video of the last 60 days only 20K, 66K subs = the "ancient humans" lane (Ink Explainer,
+  Mohamed 2 Dec) is saturating fast. Do not copy topic; copy the question-title pattern only ("What did X do all day before Y?").
+### O16 - SCORE 4/10 - Mallu Explainer (Malayalam story/explainers, 2020, 1.73M subs, +10-20K/month, Oct 10M views, latest 204K in 3.7 days;
+  vidIQ 2 Dec). Old channel, but proves Malayalam explainer demand is alive and growing (supports O10).
+### Checked, nothing new: miraflow Apr 2026 list (old giants), Medieval Times Discovered (AI history, 2025, ~15M views, old news),
+  Branzly list (same names as 30 Nov), Practical Engineering (old).
+### Radar 2026-12-02 (tools & money, free reads)
+- YouTube (eMarketer, undated 2026): besides the Feb 2027 entry bar (8K h or 20M Shorts/90 d), Shorts payouts reportedly need 10M qualified
+  Shorts views per rolling 90 days to KEEP earning. If true, Shorts-only income is out of reach for us -> long-form (Hidden Build) + FB.
+  Unverified effective date; check YouTube Help before acting.
+- Claude video skills: Jack Roberts "Claude Video 2.0" free motion-graphics skill (27 Oct, optional Higgsfield connector = paid);
+  HyperFrames (HeyGen) skills incl. "remotion-to-hyperframes"; Higgsfield skill for animated websites. No action: Remotion already covers it.
+- Registry: Stewdio, Picsart Media Studio, Motion (paid); nothing new free. Facebook: no new rule since Mar 2026 (Fast Track, originality).

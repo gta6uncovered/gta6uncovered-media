@@ -15,6 +15,8 @@
 | 30 Nov (learning run) | re-check: crayon/stickman (Crayon Capital 266K, ~704K/upload) + stickman Shorts (RCO) surfaced again | now covered | - | - |
 | 1 Dec night (scout) | - (found by us) "learn Arabic" word cards (3arabian 20% shares) -> Dubai Site Arabic, score 7 | YES | - | new term for rotation: "learn Arabic", "Gulf Arabic Malayalam" |
 | 1 Dec (learning run) | - (found by us first) Malayalam "how it's made" demand gap (factory digest, 661K, stalled) -> Malayalam how-it's-built, score 7 | YES | - | vidIQ youtube-stats pages added as a hunt source (free, dated); no new Mohamed link to check today |
+| 2 Dec (learning run) | - (found by us) ball-head 3D cartoon Shorts (Zeck Felms 1.22M subs since Feb 2025) for Hidden Build, score 7 | YES | - | taletok.io "best faceless channels" list added as a hunt source (has created dates + counts) |
+| 2 Dec (learning run) | re-check: Ricks Clips cartoon Shorts (29 Nov) + Ink Explainer ancient-humans stickman (2 Dec, via Axen, now saturating) surfaced in our own hunt | now covered | - | - |
 
 ## 2 Dec 2026 — 6 links from Mohamed
 | # | Link | What it is | Did we find it first? |
