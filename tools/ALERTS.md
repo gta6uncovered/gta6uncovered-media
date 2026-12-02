@@ -1,5 +1,16 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+
+## 2026-12-02 night (audience psychology) - FOR THE MAKERS
+**1. Facebook is a gate, not a curve: our reels get 200-300 plays or 0-10, nothing in between.** Passed: Real Cost of ONE object
+(tower 298, hotel room 213), GTA money turned into real things ($4.7B week -> 182 miles of highway, 230 in ~4 h), escalating story
+(delays -> 99, 52% watched). Failed: plain news (32.5M sales 5 plays), giant totals ($653B, 2), "per mile" (10).
+- MAKERS DO: one picturable object per GTA reel; never post a plain news fact to FB without our own math; 15-16 s, 3 escalating beats.
+**2. "Comment COST" = 0 comments on 3 reels (0 comments, 0 shares on all 8).** MAKERS DO: replace it for 1 week with an on-screen
+"Guess the price before I say it" in the first 2 s + reveal at the end. Details: tools/PSYCHOLOGY.md rules 7, 9-12.
+**3. Hidden Build's Facebook page is not connected to Windsor** - we cannot see its audience. Needs Mohamed: connect it in Windsor
+(facebook_organic) if he wants it learned from.
+
 ## 2026-12-02 (daily learning run) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 7/10): "ball-head 3D cartoon" Shorts (the Zack D Films look), made about construction for Hidden Build.**
 - Proof: Zeck Felms (started Feb 2025) 1.22M subs, ~3.3M views per video; NYKentertain (Apr 2025) 871K subs, ~3.8M per video.
