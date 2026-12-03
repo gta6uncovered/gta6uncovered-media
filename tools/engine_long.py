@@ -178,11 +178,13 @@ def draw_el(d, e, lt):
         if s2 > 0.05:
             st = st.resize((int(st.width * s2), int(st.height * s2))); d._image.paste(st, (cx - st.width // 2, y - st.height // 2), st)
     elif ty == 'range':
-        lo, hi, pick = e['lo'], e['hi'], e['pick']; x0, x1 = 360, 1560; g = ease(lt / 0.8)
+        lo, hi, pick = e['lo'], e['hi'], e.get('pick'); x0, x1 = 360, 1560; g = ease(lt / 0.8)
         d.text((cx, y - 140), e['lab'], font=F(AB, 52), fill=WH, anchor='mm', stroke_width=4, stroke_fill=BLK)
         d.rounded_rectangle([x0, y - 22, x0 + (x1 - x0) * g, y + 22], 22, fill=(60, 140, 220))
         tx(d, (x0, y + 90), f'${lo}', F(AB, 64), WH, 5); tx(d, (x1, y + 90), f'${hi}', F(AB, 64), WH, 5)
-        if lt > 1.0:
+        if pick is None and lt > 1.0:
+            tx(d, (cx, y + 170), e.get('msg', 'WE USE THE FULL RANGE'), F(AB, 64 * back((lt - 1.0) / 0.3)), YEL, 6)
+        elif lt > 1.0:
             g2 = ease((lt - 1.0) / 0.9); px = x0 + (x1 - x0) * (pick - lo) / (hi - lo) * g2 + 0
             px = x0 + (x1 - x0) * ((pick - lo) / (hi - lo))
             d.polygon([(px, y - 40), (px - 30, y - 90), (px + 30, y - 90)], fill=YEL)
