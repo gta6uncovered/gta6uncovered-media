@@ -30,3 +30,4 @@ d### How It's Built · h### Ancient Engineering · g### History of Places. Pilot
 - Upload size: Chrome upload cap 3.8 MB -> `ffmpeg -i in.mp4 -c:v libx264 -preset slow -b:v <kbps> -pass 1/2 -passlogfile ...` with kbps = 3.5*8*1024*1024/duration/1000 - 64; audio aac 64k.
 - PSYCHOLOGY (2 Dec): read tools/PSYCHOLOGY.md CURRENT RULES before every script. Narration ~180 wpm (SPEED 1.18). Long-form engine: hiddenbuild/engine/lf.py (16:9, code-drawn, unlimited).
 - Long-form upload: file >3.8 MB, so Mohamed drags the mp4 into YouTube Studio's upload box; Claude fills details + schedules.
+- YouTube descriptions reject '<' and '>' characters (d002 error, 3 Dec).
