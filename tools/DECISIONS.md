@@ -18,3 +18,4 @@
 - Pravasi feelings: still need his 5 in his own words, or his OK on 5 drafts.
 - Windsor: reconnected. Only Hidden Build Page (1546346745220652) visible; GTA6 Uncovered (1471377252729945) missing -> reconnect ticking BOTH Pages.
 - 3 Dec 2026 (late): Mohamed: "stop pravasi now" -> Pravasi reels STOPPED. Do not script, render or post any Pravasi content until he says to restart.
+- 3 Dec 2026 (late): Windsor facebook_organic now shows BOTH Pages: Hidden Build 1546346745220652, GTA6 Uncovered 1471377252729945.
