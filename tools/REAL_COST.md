@@ -41,6 +41,9 @@ Rules for every episode:
 | Miami-Dade housing units / population | 1,104,711 / 2,838,461 | | Census (2023 / 2024 estimates) | |
 | County-maintained roads | ~5,500 | miles | Miami-Dade Public Works | Excludes city roads and expressways. |
 | Miami towers 150 m+ / 200 m+ | 69 / 9 | buildings | Wikipedia list (Skyscraper Center definition), Oct 2025 | |
+| GTA 6 in-game garages | $4,000-50,000 (Atlantic Court, Ocean Beach, 1 car = $50,000; 8 paid garages total $170,000) | in-game $ | Beebom, 19 Nov 2026 (updated 25 Nov) | Game prices, for "game price vs real price". |
+| Seven Mile Bridge (Florida Keys) | $45M (1982), ~$127M in 2025 dollars; 440 spans, ~6.77-6.79 mi | | Wikipedia (checked 3 Dec 2026) | FDOT recommends full replacement; cost not yet known (WUSF, May 2024). |
+| GTA 6 copies (estimate) | ~57M | copies | Alinea Analytics via TweakTown, early Dec 2026 | Estimate, not Take-Two. |
 | GTA 6 price | 79.99 / 99.99 | $ Standard / Ultimate | Beebom, 25 Nov 2026 | |
 
 Not found: a Turner & Townsend Miami rate, a luxury-condo build rate, a bridge or causeway cost per mile, the Hard Rock Stadium renovation cost.
@@ -59,6 +62,16 @@ Not found: a Turner & Townsend Miami rate, a luxury-condo build rate, a bridge o
 | 028 short | Thu 3 Dec | Vice City hospital bed | $1.24-1.75M/bed | 2,500 sf/bed (assumption) x $495-700 (RLB hospital). |
 | 029 short | Fri 4 Dec | Real Cost Part 2: mansion sale | sells $6.77M | 4,000 x $1,693 (Elliman Miami Beach SF); build $2.12M + 20% fees (assumption) = $2.54M; gap ~$4.2M = land + profit. |
 | 031 short | Fri 4 Dec | One Vice City parking space | up to $99,750 | 350 sf/space (assumption) x $170-285 basement / $125-195 above ground (RLB parking). |
+| 032 short | Sat 5 Dec | Real Cost Part 1: GTA 6's $50K garage | build $38-59K | 300 sf (assumption) x $125-195 (RLB parking above ground) vs in-game $50,000 (Beebom). |
+| 034 short | Sat 5 Dec | The store you rob | $0.63-1.04M | 3,000 sf (assumption) x $210-345 (RLB retail) = 2-3 homes at $302K (Cotality). |
+| 035 short | Sun 6 Dec | Real Cost Part 2: the garage land | land ~$843K, total ~$900K | 300 sf x $2,809/sf (Brickell record, assumption: top end) + build. |
+| 037 short | Sun 6 Dec | One Leonida motel room | $112-147K | 350 sf (assumption) x $320-420 (RLB 3-star hotel). |
+| L02 (long) | Sun 6 Dec | GTA 6 Prices vs REAL Life | 8 objects | Garage, store, motel, apartment, mansion, warehouse vs hospital bed, Terminal G, Seven Mile Bridge, + 57M copies = $4.56B = 2,150 mansions / 40 towers / 177 mi. |
+| 038 short | Mon 7 Dec | 57M copies = 2,150 mansions | $4.56B | 57M (Alinea est.) x $79.99 / $2.12M (ep. 026). |
+| 039 short | Mon 7 Dec | One cruise terminal | $345M = 4.3M copies | Terminal G (Caribbean Journal) / $79.99; PortMiami program $3.75B. |
+| 040 short | Mon 7 Dec | Cheapest building: the warehouse | $4-7.5M | 50,000 sf (assumption) x $80-150 (RLB industrial) vs hospital $495-700. |
+| 041 short | Tue 8 Dec | The bridge to Key West | $45M (1982) = ~$127M today | Seven Mile Bridge (Wikipedia); Key West = fan rumour (Forbes 2 Dec). |
+| 043 short | Tue 8 Dec | Apartment build vs buy | build $185-285K, buy ~$1.03M | 1,000 sf (assumption) x $185-285 (RLB multifamily) vs $1,027/sf (Elliman). |
 | GTA week one (data) | | Alinea Analytics est. (R. Elliott, X, 27 Nov 2026) | 53M copies, ~$4.7B, PS5 40M / Xbox 13M, US 33.5% of PS5, 7M players 50h+, 250K 100h+ | via Make Tech Easier 28 Nov 2026. Estimates, not Take-Two. |
 
 ## Next episodes (backlog)

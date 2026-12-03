@@ -1,6 +1,14 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
 
+
+## 2026-12-03 (Thursday batch) - READY FOR "approve"
+**1. Batch ready: 12 Shorts 032-043 (Sat 5 - Tue 8 Dec) + LONG L02 "GTA 6 Prices vs REAL Life" (8:27, Sun 6 Dec 6 PM UAE).**
+- 9 of 12 are Real Cost objects; news Shorts now carry our own math. FB gets 4 Real Cost Reels (032, 035, 038, 041). Details: tools/BATCH_NOTE.md.
+**2. Rule conflict found: L01 (live) says "I'm a quantity surveyor in Dubai... my actual job" and its description opens "I'm a quantity surveyor".**
+REAL_COST.md says never claim that. Keep it (your call) or fix the description in Studio? New videos say "QS-style estimate" only.
+**3. New series idea: GAME PRICE vs REAL PRICE** (GTA 6's $50K garage = ~$900K real with land). Started in 032/035 and L02.
+
 ## 2026-12-02 night (audience psychology) - FOR THE MAKERS
 **1. Facebook is a gate, not a curve: our reels get 200-300 plays or 0-10, nothing in between.** Passed: Real Cost of ONE object
 (tower 298, hotel room 213), GTA money turned into real things ($4.7B week -> 182 miles of highway, 230 in ~4 h), escalating story

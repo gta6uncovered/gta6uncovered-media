@@ -1,63 +1,76 @@
-# Batch note: Monday run 30 Nov 2026 (slots Wed 2 Dec 5 AM to Fri 4 Dec 7 PM UAE)
+# Batch note: Thursday run 3 Dec 2026 (slots Sat 5 Dec 5 AM to Tue 8 Dec 7 PM UAE)
 
-9 Shorts (023-031), all drafted in vidIQ, NOT published. 5 of 9 are own analysis (Real Cost), the other 4 each carry an OUR MATH /
-comparison card. Facebook gets 3 Real Cost Reels (one per day, 7 PM UAE). 0 vidIQ credits spent (balance 5).
-Drafts: tools/scripts/drafts_2026-11-30.json. Second-channel proposal: tools/PROPOSALS.md (needs your YES/NO).
+12 Shorts (032-043) + weekly LONG L02 (8:27), all drafted in vidIQ, NOT published. 0 vidIQ credits spent (balance 5).
+Drafts: tools/scripts/drafts_2026-12-03.json. YouTube load: Sat 3, Sun 3 (035, 037, L02; 036 is TikTok-only), Mon 3, Tue 3.
 
-## Goal scorecard (from tools/data; no new stats file since 29 Nov)
-| Metric | Latest | Week trend | Toward |
+## Big change this batch: GTA = Real Cost / own math only
+The data says plain GTA news Shorts are dead for us: new news uploads got 0-19 YouTube views since 29 Nov, and news Reels got 0-10 FB plays,
+while Real Cost "one object" Reels get 200-300. So 9 of 12 Shorts are Real Cost objects; the other 3 are news WITH our own math card
+(PC date math, a police-data chart, a DLC revenue sum). Every Short has a mute-proof hook on frame 1 (big text, no pop-in), runs 13.8-16.3 s,
+uses 3-4 escalating beats, and none uses "Comment COST" (0 comments in 3 tries) - replaced by on-screen "GUESS THE PRICE" (034, 037)
+or a two-option question in the caption (PSYCHOLOGY rule 7 test).
+
+## Goal scorecard (latest tools/data: stats 2 Dec, FB 2 Dec)
+| Metric | Latest | Trend | Toward |
 |---|---|---|---|
-| YouTube public views (lifetime) | ~12,083 (29 Nov) | +9,329 in 6 days (23-29 Nov), ~1.4K/day, flat | $1,000/mo needs ~500K long-form views/mo at ~$2 RPM |
-| YouTube subscribers | 5 | - | YPP: 1,000 (0.5%) |
-| YouTube watch hours (long-form) | L01 went live 29 Nov; no hours read yet | - | YPP: 4,000 h / 365 d (doubles to 8,000 h on 1 Feb 2027) |
-| YouTube Shorts views, 90 d | ~12K | - | YPP alt: 10M / 90 d (0.1%) |
-| TikTok views | 2,069 (27 Nov, last read) | unread 3 days (CAPTCHA, 0-credit rule) | reach only (Creator Rewards closed to UAE) |
-| Facebook Reel plays | ~600 total; best Real Cost P1 342 (29 Nov) | Real Cost >> news (342 vs 4) | Content Monetization invite |
+| YouTube Shorts views (lifetime) | ~12,330 (2 Dec) | ~1.6K in the last 4 days vs ~9.3K in the 6 days before: STALLED | YPP alt 10M/90 d (0.1%) |
+| YouTube subscribers | 6 | +1 in 3 days | 1,000 (0.6%) |
+| YouTube long-form watch hours | ~0 (L01 had 1 view in its first 18 h) | - | 4,000 h now; 8,000 h from 1 Feb 2027 |
+| TikTok views | 2,069 (27 Nov, last read) | unread 6 days | reach only (UAE excluded from Creator Rewards) |
+| Facebook Reel plays (14 d) | ~967 (8 reels); Real Cost P1 298, $4.7B->highway 230, hotel 213 | binary: 200-300 or 0-10 | Content Monetization invite |
 | Income | $0 | - | $1,000/month |
 
 ## Self-critique (demanding owner)
-1. **Too safe, too slow on money.** 9 more GTA Shorts pay pennies ($0.02-0.08 per 1K). At ~1.4K views/day the channel earns ~$0 and
-   YPP is months away. The only lever with a real path is a second engine, and that decision has waited 6 days.
-   FIX (done): tools/PROPOSALS.md with a 4-step sign-up list, a free tool stack and a day-14 kill rule. Needs only your YES.
-2. **Flying blind.** No TikTok numbers since 27 Nov and no YouTube API key, so we can't tell if the 18 s cap or "Comment COST" work.
-   FIX: 5-minute free YouTube Data API key (ALERTS 28 Nov) is still the best fix. Asked again below.
-3. **One source carries three videos.** 023, 024 and 027 all rest on Alinea Analytics' week-one estimate (27 Nov). If Alinea revises,
-   three Shorts are wrong at once. FIX (done): each says "estimated" on screen and in captions, they are spread over 2 days, and the
-   next batch must use a different data source. Footage fix: Trailer 1 at 13 s shows "Rockstar Games presents" and Trailer 2 at 144 s
-   is near-black; both replaced in this batch and noted in RUNBOOK.
+1. **We kept feeding a dead format for 4 days.** The 2 Dec data showed news Shorts at 0-19 views, yet the 30 Nov queue still pushed 4 of
+   them. FIX (done): this batch is 75% Real Cost objects, 25% news-with-math. Next batch: if 033/036/042 also stay under 50 views, go 100% Real Cost.
+2. **Our own long video breaks our own rule.** L01 (live since 29 Nov) says "I'm a quantity surveyor in Dubai... my actual job" and its
+   description starts "I'm a quantity surveyor" - exactly what REAL_COST.md says never to claim unless Mohamed checks the numbers.
+   It is also the only long video and it earned ~0 watch hours. FIX: L02 says "we" and "QS-style estimate" only; question for Mohamed below
+   (edit L01's description via YouTube Studio, or confirm he is happy to be named as a QS on screen).
+3. **The money engine is still idle.** Long-form is the only YouTube money, and one 8-minute video a week with no search title won't reach
+   4,000 hours. FIX (done): L02 targets a searchable phrase ("GTA 6 prices vs real life") with 11 chapters, and its 8 chapters are each a
+   Short this week, so every Short is a trailer for the long video. Next: 2 long videos/week once L02's first 48 h are read.
 
 ## The most important thing we are missing right now
-- Biggest risk: YouTube's inauthentic-content review (channel-wide). This batch answers it: 5/9 own Real Cost analysis, every other
-  Short has our own math card, no near-duplicate titles, captions word-by-word.
-- Biggest untapped opportunity: **an audience and format we own** (P1 Pravasi Pappan). Nothing else on our list can reach Facebook
-  money in Malayalam with zero policy risk. It only needs your YES + 4 sign-ups.
+- **Biggest risk:** being blind. No TikTok numbers for 6 days, no YouTube retention data ever, and long-form hours unknown. We cannot tell
+  whether "guess the price" beats "number first" without them. The free YouTube Data API key (5 min) is still the single best fix.
+- **Biggest untapped opportunity:** GTA 6's own in-game prices. Rockstar publishes prices for garages ($4K-$50K), cars, boats and
+  properties; every one is a ready-made "game price vs real price" Real Cost hook that only we can do (own math = FB gate passes).
+  This batch starts it (032/035 garage Part 1/2); L02 makes it a long-form format.
 
-## Best new idea: "GTA money in concrete"
-Turn every big GTA 6 money headline into a Real Cost conversion (023: $4.7B week one = 182 miles of Miami highway / 41 towers /
-2 stadiums). News stays timely but becomes OUR analysis, so it is Facebook-safe and YouTube-original. Make it a recurring slot.
+## Best new idea: "GAME PRICE vs REAL PRICE" series
+One in-game price tag per Short ("GTA 6 charges $50K for this garage") -> real build cost -> the land twist (Part 2). It is news-proof
+(prices don't change), endless (every garage, car, boat, marina), searchable ("GTA 6 garage price") and passes Meta's originality gate.
 
-## Videos (all YouTube + TikTok; FB = Facebook Page Reel at 7 PM UAE)
-| # | Time (UAE) | Platforms | Title | Hook (first line) | Length |
+## Videos (YT = YouTube, TT = TikTok, FB = Facebook Page Reel at 7 PM UAE)
+| # | Time (UAE) | Platforms | Title | Hook (first line) | Len |
 |---|---|---|---|---|---|
-| 023 | Wed 2 Dec 5:00 AM | YT, TT (+FB Wed 7:00 PM) | GTA 6's $4.7 BILLION week = 182 miles of real Vice City road | "GTA 6 made an estimated $4.7 billion in one week." | 15.3 s |
-| 024 | Wed 2 Dec 1:00 PM | YT, TT | 7 MILLION players already have 50 hours in GTA 6 | "Seven million players already have fifty hours... in about eight days." | 15.5 s |
-| 025 | Wed 2 Dec 7:00 PM | YT, TT | GTA 6 has NO first-person mode... except this hidden one | "GTA 6 has no first person mode. But there's a hidden one." | 16.4 s |
-| 026 | Thu 3 Dec 5:00 AM | YT, TT (+FB Thu 7:00 PM) | Real Cost Part 1: a Vice Beach mansion costs $2.1M to build | "A Vice Beach mansion costs $2.1 million to build." | 17.7 s |
-| 027 | Thu 3 Dec 1:00 PM | YT, TT | PS5 40 MILLION vs Xbox 13 MILLION: GTA 6's first week | "PS5: forty million. Xbox: thirteen million." | 15.5 s |
-| 028 | Thu 3 Dec 7:00 PM | YT, TT | Real Cost: your GTA 6 hospital bed costs $1.75M to build | "Get wasted in Vice City, you wake up in a $1.7M bed." | 17.8 s |
-| 029 | Fri 4 Dec 5:00 AM | YT, TT (+FB Fri 7:00 PM) | Real Cost Part 2: that $2.1M mansion sells for $6.8M | "That two million dollar mansion? It sells for six point eight." | 16.7 s |
-| 030 | Fri 4 Dec 1:00 PM | YT, TT | STOP picking up guns in GTA 6 (you can lose them) | "Stop picking up guns in GTA 6. You can lose them for good." | 15.1 s |
-| 031 | Fri 4 Dec 7:00 PM | YT, TT | Real Cost: one Vice City parking space = $99,750 | "One underground parking space in Vice City: up to $100K to build." | 17.5 s |
+| 032 | Sat 5 Dec 5:00 AM | YT, TT (+FB Sat 7 PM) | GTA 6's $50,000 garage vs REAL Miami (Real Cost Part 1) | "GTA 6 sells a one car garage in Ocean Beach for fifty grand." | 15.0 s |
+| 033 | Sat 5 Dec 1:00 PM | YT, TT | Take-Two just HINTED at GTA 6 on PC (7,855 ports gone) | "Take-Two just wiped seven thousand eight hundred GTA 6 PC port pages." | 15.1 s |
+| 034 | Sat 5 Dec 7:00 PM | YT, TT | The store you rob in GTA 6 costs $1 MILLION to build | "Guess what the corner store you rob in GTA 6 costs to build." | 14.4 s |
+| 035 | Sun 6 Dec 5:00 AM | YT, TT (+FB Sun 7 PM) | The land under GTA 6's $50K garage: $843,000 (Part 2) | "The land under GTA 6's fifty grand garage? Eight hundred forty grand." | 14.9 s |
+| 036 | Sun 6 Dec 1:00 PM | TT only | (TikTok) Robbery calls fell 50% after GTA 6? | "One US city says robbery calls fell fifty percent after GTA 6." | 14.5 s |
+| L02 | Sun 6 Dec 6:00 PM | YT (long) | GTA 6 Prices vs REAL Life: Your $50K Garage Is Really $900K | "GTA 6 sells you a one car garage in Ocean Beach for fifty thousand dollars." | 8:27 |
+| 037 | Sun 6 Dec 7:00 PM | YT, TT | One GTA 6 motel room costs $147,000 to build in real life | "Guess what one room in a Leonida roadside motel costs to build." | 14.2 s |
+| 038 | Mon 7 Dec 5:00 AM | YT, TT (+FB Mon 7 PM) | GTA 6 sold 57 MILLION = 2,150 real Vice Beach mansions | "GTA 6 has sold an estimated fifty seven million copies." | 14.7 s |
+| 039 | Mon 7 Dec 1:00 PM | YT, TT | One Vice City cruise terminal = $345 MILLION in real life | "One cruise terminal in real Miami: three hundred forty five million dollars." | 13.8 s |
+| 040 | Mon 7 Dec 7:00 PM | YT, TT | The CHEAPEST building in Vice City (real cost per foot) | "The cheapest building per foot in Vice City? The warehouse." | 15.0 s |
+| 041 | Tue 8 Dec 5:00 AM | YT, TT (+FB Tue 7 PM) | GTA 6 Key West? The REAL bridge there cost $127M | "GTA 6 fans want Key West. The real one needs a seven mile bridge." | 16.3 s |
+| 042 | Tue 8 Dec 1:00 PM | YT, TT | No GTA 7 for years? Rockstar's reported GTA 6 'sideways' plan | "Rockstar reportedly won't start another eight year game. The plan? Go sideways." | 16.1 s |
+| 043 | Tue 8 Dec 7:00 PM | YT, TT | Vice City apartment: BUILD $285K vs BUY $1 MILLION | "A thousand foot Vice City apartment costs under three hundred grand to build." | 14.9 s |
 
-Sources (on screen + captions): Alinea Analytics estimate by Rhys Elliott (X, 27 Nov 2026) via Make Tech Easier 28 Nov; FDOT Cost Per
-Mile Models (U09); RLB Quarterly Cost Report Q4 2025 Miami (single family, hospital, parking, office); Elliman Report Q4 2025 (Miami
-Beach single-family $1,693/sf); VGC "GTA 6 first-person mode explained" 18 Nov 2026; Insider Gaming "How do weapons work in GTA 6".
-Assumptions shown on screen: 4,000 sf mansion; 20% fees; 2,500 sf per hospital bed; 350 sf per parking space; tower $114M (our 013).
+Sources (on screen + captions): Beebom GTA 6 garages (19 Nov 2026); RLB Quarterly Cost Report Q4 2025 Miami (parking, retail, 3-star hotel,
+industrial, hospital, multifamily, single family); Bisnow Brickell land record (Dec 2025); Cotality 2026; Elliman Q4 2025; GamesRadar
+(2 Dec 2026, Take-Two DMCA); Greensboro Police via MobiDevices (1-2 Dec 2026); Alinea Analytics via TweakTown (57M, Dec 2026);
+Caribbean Journal (Terminal G); Miami-Dade FY26-27 budget; Wikipedia Seven Mile Bridge; WUSF (May 2024); Forbes/Schreier (2 Dec 2026).
+Assumptions shown on screen: garage 300 sf; store 3,000 sf; motel room 350 sf; warehouse 50,000 sf; apartment 1,000 sf; Brickell land
+rate applied to Ocean Beach (top end); 20% fees; "$40 DLC" is Forbes' speculation, labelled IF.
 
-Pre-draft checklist: all 15-18 s (TikTok-safe) | strongest each day at 5 AM UAE (Real Cost) | every title has a number, $ or twist |
-OUR MATH card on every news Short | 5/9 own analysis | FB only Real Cost. PASS.
+Pre-draft checklist: lengths 13.8-16.3 s (PSYCHOLOGY rule 11 says 15-16; three are ~14 s) | strongest each day at 5 AM UAE (Real Cost
+Part 1/2, 57M, Key West) | every title has a number, $ or twist | OUR MATH card on every news Short | 9/12 own analysis | FB only Real Cost
+(032, 035, 038, 041). PASS. Footage re-imported via vidIQ (t1 job_e00475a0..., t2 job_64cb9111..., t3 job_dad1d186..., launch trailer = rz1B4B2yBZY).
 
 ## Questions for Mohamed
-1. **P1 second channel "Pravasi Pappan" (Malayalam AI comedy): YES or NO?** If yes: do the 4 sign-ups in tools/PROPOSALS.md
-   (first one: check flow.google works in the UAE). Say "C too" if you also want the stream-clips cash test.
-2. Still open: the free YouTube Data API key (5 minutes) so we stop flying blind on YouTube.
+1. **L01 says "I'm a quantity surveyor in Dubai" on screen and in the description.** OK to keep (you are a QS), or should the check-in
+   change the description and we re-cut that line? From now on we say "QS-style estimate" only.
+2. Still open: the free YouTube Data API key (5 minutes) so we can read retention and long-form hours.
