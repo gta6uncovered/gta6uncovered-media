@@ -19,6 +19,8 @@
 | 2 Dec (learning run) | re-check: Ricks Clips cartoon Shorts (29 Nov) + Ink Explainer ancient-humans stickman (2 Dec, via Axen, now saturating) surfaced in our own hunt | now covered | - | - |
 | 3 Dec night (scout) | - (found by us) sad ball-head "relatable feelings" cartoon reels (Oumy Sanctuary 550-772K, 11-12% shares) -> Pravasi feelings, score 7 | YES | - | FB search still low-signal; feed reader must be re-defined after every navigate |
 | 3 Dec evening (scout) | - (found by us) suited cartoon animal "X SCAM" insider explainers (Quiet Wolf 60.3K / 10% shares, Hollow's Bar 10K shares) -> Quiet Camel, score 7 | YES | - | new terms for rotation: "scam explained", "industry secrets", "psychology of pricing" |
+| 3 Dec (learning run) | - (found by us first) "What Went Wrong" construction-failure explainers (NexLev breakout niche, ~385K avg for a 2-week channel) -> score 8 | YES | - | Glock Media/NexLev monthly breakout posts added as a hunt source |
+| 3 Dec (learning run) | re-check: Ricks Clips (29 Nov) surfaced again as a FREE Claude 2.5D kit (caesarscales, 24 Nov) = the format is commoditising | now covered | - | - |
 
 ## 2 Dec 2026 — 6 links from Mohamed
 | # | Link | What it is | Did we find it first? |

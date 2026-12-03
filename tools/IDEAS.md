@@ -43,155 +43,21 @@
 - Tools: ReachMora free cartoon pipeline (OpenCode + MiMo) worth a test vs PIL crayon; Claude-video tutorials keep surfacing.
 - GTA hooks: Florida Man ranked; "How Rockstar would BUILD the Leonida Keys bridge" (cutaway engine).
 
-## Outliers 2026-11-29 (daily learning run, free web only; OutlierKit numbers are its own estimates)
-### O1 - SCORE 8/10 - NEW - Geo Map Animations (@GeoMapAnimations) = faceless MAP explainers, long-form
-- Age ~0.3 yr (~Aug 2026), 26.6K subs, 12.2M views, 93 videos, avg 131K/video, ~7 uploads/week, ~10:42 long.
-  Titles: "Where in the World is [X] BANNED? (2026 Map)", "Who Really LOVES and HATES [country]", "What if [continent] had a Battle Royale".
-  Est. $2-3K/mo ads (OutlierKit). https://outlierkit.com/channel/geomapanimations
-- Make free? YES: Natural Earth via npm world-atlas + PIL (tested tonight: tools/samples/map_sample.py, 0 credits). Kokoro VO.
-- RPM est. $4-8 long-form (geography/education). Fit 8/10: "Where is building CHEAPER than Dubai?", "Which countries Malayalis
-  work in (map)", "Every mega-project in the Gulf, mapped", GTA crossover "Every real place in Vice City on a real map".
-- Risk: high cadence (7/wk) is the engine of that channel; YT inauthentic rule needs our own data/script, not template slop.
-### O2 - SCORE 7/10 - NEW - Animated History (@AnimatedHistoryy) = hand-drawn history, "[NO AI]" in titles
-- Age ~1.1 yr, 100K subs, 12.5M views, only 21 videos, avg 593K/video, 11-35 min, est. $4-5K/mo ads.
-  https://outlierkit.com/channel/animatedhistoryy . Sister format: Genius History (2 yr, 41K subs, avg 235K) "ENTIRE History of [Country] in N min";
-  Historically (1.4M subs, 394M views, "ENTIRE History of ROME" 8M).
-- Make free? PARTLY: our crayon engine + map engine can draw it; "[NO AI]" is their selling point -> ours = "drawn by code, voiced by us".
-- Fit 7/10: "The ENTIRE history of Dubai / Kerala / the UAE in 12 minutes" = Mohamed's home ground; merges with Candidate E (crayon) + O1 (maps).
-### O3-O5 (3-6/10, condensed): Buildenza AI construction Shorts (needs credits; our cutaway = free version); The Paint
-  Explainer (old, proves crude drawings scale); Stickman 616 / My Craft (IP/kids, skip).
-### Radar 2026-11-29 (condensed): Imagine_MCP connected (credits; never without OK); HyperFrames + Stewdio in directory (no action);
-  YT inauthentic rule unchanged; revid index: TikTok median AI 151.7K / animation 121.3K / real-shot 67.3K views.
+## Outliers 2026-11-29 / 11-30 (condensed 3 Dec; full text in git history; OutlierKit/Branzly estimates)
+- O1 (8) Geo Map Animations: ~Aug 2026, 26.6K subs, avg 131K, 7/wk, ~10:42 map explainers -> map engine (tools/samples/map_sample.py).
+- O2 (7) Animated History "[NO AI]": 1.1 yr, 100K subs, 21 videos, avg 593K -> "ENTIRE history of Dubai/Kerala in 12 min".
+- O6 (8) Casual Finance money/housing video essays: Jul 2025, 433K subs, avg ~151K, RPM $8-15 -> money_essay_sample (Dubai build vs pay).
+- O7/O8 (5-6) Explainer Chris, Eero Alvar, Sora's Treehouse, Ryoga (young, unverified formats). O3-O5, O9 (3-6) parked.
+- Radar: YT inauthentic-content suspensions (i10x 28 Nov; appeal 7/21 days); OpenMontage free pipeline; Blender MCP + exploded-view skill.
 
-## Discovery 2026-11-30 (condensed 2 Dec; full text in git history)
-- Card 1 (8/10) ancient engineering that still works (Forgotten Roots 13.9K / 2.7K shares 19%; Lazy.Motion terraces 13.7K) -> option H,
-  prototype tools/samples/falaj_sample_2026-11-30.png. Card 2 (8/10) Dubai mega-project explainers (Gyaanprocess Burj 109.8K) -> D / Hidden Build.
-- Card 3 (6) pencil-stickman self-improvement (14% shares); Card 4 (6) Excel tips for QS (58% saves); Card 5 (5) "X vs Y" stickman;
-  Card 6 (4) lolbrit6 royals 86% shares (unchecked). Skipped: car affiliate, movie clips, farming footage.
-- Meta: comment-gated "Claude makes faceless stickman videos" courses are crowding the feed -> our QS/Dubai angle is the moat.
-- GTA hooks: honest "Trailer 3: what we know"; "Why Vice City's canals never flood"; "cost to build [landmark] in real Dubai".
-
-## Outliers 2026-11-30 (daily learning run, free web only; OutlierKit/Branzly numbers are their own estimates)
-### O6 - SCORE 8/10 - NEW - Casual Finance (@CasuallyFinance) = narrated MONEY/housing "video essays", long-form
-- Age ~1.3 yr (Jul 2025, Branzly), 433K subs, 32.9M views, 218 videos, avg ~151K/video, ~12:46 long, 87% long-form.
-  Top: "The New American Housing Crisis Has Landed" 2.4M; "Brace For Impact." 2.0M; "The SpaceX IPO... It's Worse Than You
-  Think" 1.7M. Stock footage + motion-graphic charts + VO. Est. $4-6K/mo ads, $6-19K incl. sponsors.
-  https://outlierkit.com/channel/casuallyfinance (updated 7 Nov 2026); https://www.branzly.com/youtube-insights/fastest-growing-faceless-youtube-channels
-- Make free? YES: charts/cards in PIL (prototype tools/samples/money_essay_sample_2026-11-30.png), Kokoro VO, no stock footage needed.
-- RPM: finance/real-estate long-form $8-15 (highest of all our options). Fit 9/10: "Dubai's property boom: what it COSTS to build
-  vs what you PAY" = Mohamed's QS edge no finance channel has. Risk: generic "stock footage + VO" = inauthentic-content target;
-  ours must carry real QS rates and own charts. Overlaps option K (UAE rankings) -> could be K's long-form version.
-### O7 - SCORE 6/10 - Explainer Chris (@explainerchris) = tech explainers, created Mar 2026, 69.5K subs, ~154K per recent
-  upload (Branzly). Format not verified (Social Blade fetch failed). Re-check next run.
-### O8 - SCORE 5/10 - Eero Alvar (tech, Mar 2026, 21.3K, ~104K/upload); Sora's Treehouse Study (education, Oct 2025, 28.5K,
-  ~105K/upload); Ryoga (fitness, Aug 2026, 47.9K, ~949K/upload). Young and fast, formats unverified; low fit except education.
-### O9 - SCORE 3/10 - RCO Animations stickman Shorts (13M subs, est. $3.4K/mo - Shorts pay little); unnamed AI-stickman
-  channel "90K subs in 3 months" (affiliate promo, unverified). Proves stickman reach, not money. Covered by option E.
-### Radar 2026-11-30 (tools & money, free reads)
-- RISK (new): AI-channel demonetization wave. i10x (28 Nov) analysed 25 TeamYouTube replies: channels suspended for
-  "inauthentic content" (template AI). Appeal 7 days if scheduled / 21 days if suspended; reapply after 90 days; YPP bar
-  doubles 1 Feb 2027 (1K subs + 8K watch hours or 20M Shorts views/90 days).
-  https://i10x.ai/news/youtube-demonetized-ai-channels-appeal-deadlines-2027-rules . Action: every second-channel video must
-  carry own data + own visuals; no template slop; keep an appeal note ready.
-- OpenMontage (free, open source, Python+Node): full research->script->scene plan->render pipeline for Claude; $0 test path.
-  Fit MEDIUM-HIGH (could replace parts of our engine). Action: batch run reads repo (read only) when Mohamed picks a channel.
-  Source: https://hyperautomationlabs.co/blog/free-claude-skills-video-3d-tested-hyperframes-remotion-blender-mcp (10 Nov).
-  Same page: Blender MCP + "Anatomy" exploded-view diagrams skill (free) = fits option D cutaways.
-- Connectors: HyperFrames (HeyGen), Stewdio, Motion still in directory, not installed; no new free analytics connector.
-- Facebook: no new monetization change (Creator Fast Track unchanged). vidIQ balance 5 (renews 20 Dec), 0 spent today.
-
-## Discovery 2026-12-01 (nightly scout, read-only, Browser 2)
-Scanned: FB Reels feed 25 reels (feed is now on Mohamed's PERSONAL profile, Malayalam UI, not the Page), TikTok For You 22 videos.
-Searches (8, FB video): "3d animation engineering", "crayon animation story", "cartoon true story", "AI story series",
-"Google Flow AI video", "history explained animation", "faceless channel results", "how it works engineering".
-TikTok search skipped (CAPTCHA 2 nights running, per MISSES.md). FB search again low-signal (old/unsorted); feeds gave the finds.
-Process: JS reader on FB Reels (caption + counts) and TikTok (data-e2e like/comment/share-count) now works = 25 reels in ~3 min.
-
-### Card 1 - SCORE 7/10 - NEW NICHE - "Learn Arabic" word/phrase cards for UAE expats -> "Dubai Site Arabic" (Malayalam + English)
-- Proof: TikTok 3arabian "Would you enjoy learning Arabic through songs?" 14.7K likes / 205 comments / 2,971 shares (20% share
-  ratio) in a Dubai-located For You feed. Language-learning cards are classic SAVE + SHARE bait (people send them to friends).
-- Format: 15-30 s vertical. One word or phrase per card: big Arabic script, transliteration, meaning; voice says it twice; one
-  example sentence. Series counter ("word 7 of 30") = binge + follow reason.
-- Our version: "Dubai SITE Arabic" for Malayali/Indian site staff and engineers: hadeed (steel), ismint (cement), khurasana
-  (concrete), sabbak (plumber), "yalla" ... + "Gulf Arabic for Malayalis" (Arabic -> Malayalam). UAE National Day (2 Dec) timing.
-- Free? YES: PIL + raqm + Noto Arabic/Malayalam fonts (now in tools/fonts) + free TTS (Arabic voice needs checking).
-- RPM: low-mid on Shorts, but HUGE underserved audience (~3.5M Indians in UAE, ~1M+ Malayalis) and a natural path to a paid PDF
-  "300 site Arabic words" (digital product) = money that does not need YPP. Fit: VERY HIGH (Dubai + Malayali + site QS).
-- Risk: translations must be right (Mohamed or an Arabic-speaking colleague checks each batch of 10). Not proof of 100K yet.
-- Prototype: tools/samples/site_arabic_sample_2026-12-01.png (script: site_arabic_sample.py). DRAFT words.
-
-### Card 2 - SCORE 6/10 - REINFORCES explainer engine (D) - "How It Works" 3D machine explainers (Build It US)
-- Build It US "That tiny propeller on a helicopter's tail doesn't push it forward #HowItWorks #engineering" 14.5K / 172 / 791
-  shares (5.5%) https://www.facebook.com/reel/1472615854970124 . Clean 3D, one fact-twist hook ("doesn't do what you think").
-- Also: CiviL Engineers "Great building 3D animation video" 1.5K / 19 / 356 shares (23%, Dec 2025); LifeAda "Servo Motor Basics
-  With 3D Animation" 2.6K / 66; reality collapsed (AI) "Why Don't Air Defense Bullets Fall on People Below?" 4.3K / 79.
-- Free: YES (Blender/PIL). RPM mid-high. Fit HIGH. Hook pattern to steal: "That X on a Y doesn't do what you think".
-
-### Card 3 - SCORE 6/10 - AI first-person "survival vlog" comedy series (zombie wall)
-- TikTok "Oliver": "Found a wall high enough that the zombies can't reach us, so naturally we've started throwing eggs at their
-  heads..." 245.8K likes / 652 comments / 35.3K shares (14%). AI-generated POV vlog, absurd-calm narrator, episodic.
-- Free? partly (Google Flow free credits ~ a few clips/day). RPM low-mid (entertainment). Fit: medium -> could be a Pravasi
-  Pappan episode type ("labour camp vs zombies"). Not checked: age, how many parts.
-
-### Card 4 - SCORE 5/10 - Doodle "Part N" money/history story series (Doodlebug)
-- "Part 2 | Everyone Called Him an Idiot He Got Richer Every Time" 8.9K / 164 / 146 (Aug); "Part 1 | History's Most Disturbing
-  Experiments" 5.6K / 85 / 148 (Jul). Same lane as crayon card E. Crayon Capital is now posting on FB too ("The Orphan Who Built a
-  Car Giant", BYD founder, 26 Nov, counts hidden) -> the crayon-business-story lane is getting crowded on FB.
-- Free YES. Fit medium. "Part N" cliffhanger titles are the trick to copy.
-
-### Card 5 - SCORE 5/10 - AI anime "discipline/control" quote edits (TGBL - The Growth Beyond Limits, FB, labelled AI content)
-- 3 reels in one feed: 48.4K / 314 / 3.5K shares (7.2%); 6.2K / 52 / 608 (9.8%); 4.7K / 56 / 422 (9%). Consistent share ratio.
-- Free partly (AI anime stills + PIL text + music). RPM low (motivation). Fit low. Watch only.
-
-### Card 6 - SCORE 4/10 - Faceless hands-only recipes (biggest numbers tonight, not makeable with code)
-- TikTok By Vita "Crispy Chicken Lettuce Wrap" 1.2M likes / 222.5K shares (18%); TagesRezept steak 3.5M / 328.5K shares (9%).
-- Needs real filming in a kitchen -> "no" for code. Only if Mohamed wants "Kerala bachelor-room recipes in Dubai" filmed on phone.
-
-### Skipped: Amparo Santos momlife 439.3K / 185.9K shares (42%, share-bait, no fit); Quran recitation 888.6K / 25.6K (not our lane);
-  Afrobysara afro-house songs 222.8K / 8.1K (music); Hindi Ka Mabitin drama 29.1K / 1.9K (clip channel); movie clips (copyright);
-  Richest Info "100 Famous People Ranked By IQ" (ranking-list format, counts hidden) -> try a "ranked" list once in the engine.
-
-### Tool/meta radar
-- Kallaway Marketing "turn Claude into an expert-level storyteller (paste in a set of videos...)"; Professor Glitch "AI employee";
-  Isaac "#youtubeautomation still sleeping on this in 2026"; MarketerHub Google Flow prompts incl. "futuristic Dubai billboards,
-  miniature worker scenes" 862 / 115 shares; Maneesh Tech "Forget Google Flow - 30-min AI video from text" (Hindi) 1,025 / 46.
-- TikTok "1 Billion Followers Summit: submit your AI film by 5 December" (sponsored) = AI film contest, 4 days left. FYI only.
-
-### GTA 6 hooks (separate list)
-- Steal Build It US hook: "That tiny tail rotor on GTA helicopters doesn't push them forward - here's what it does".
-- UAE National Day (2 Dec, Dubai TikTok 8.5K / 526): "GTA 6 map vs the UAE - how big is Leonida really?" (date-stamped facts).
-- Ranked-list format: "Every GTA protagonist ranked by how long they'd last on a Dubai building site".
-- Zombie-wall POV: "Vice City NPCs in GTA 6 when you throw eggs at them" (only with real trailer facts, no fake leaks).
-
-## Outliers 2026-12-01 (daily learning run, free web only; OutlierKit/Branzly/vidIQ numbers are their own estimates)
-### O10 - SCORE 7/10 - NEW (ESCALATED) - Malayalam "how it's made / how it's built" explainers -> our version: QS explains Dubai builds in Malayalam
-- Proof: factory digest Malayalam (@factorydigest): 661K subs, 223M views, 327 videos (~683K avg), Shorts 7-8M each ("how sparklers /
-  Lays / pencils / shawarma are made"). NOT new (2021), but STALLED: 0 uploads in last 28 days, growth +18K/mo (Feb) -> +4K (Oct),
-  still ~92K views/day on old videos = demand with no active supplier. vidIQ stats 19 Nov: https://vidiq.com/youtube-stats/channel/@factorydigest/index.md
-- Our version: "ബുർജ് ഖലീഫയുടെ അടിത്തറ" style Shorts: Dubai/Kerala builds (Burj piles, Metro tunnels, Kochi Metro, Vizhinjam port,
-  desalination) cut-away + Malayalam VO + one QS cost card. Same engine as D (cutaway) + Malayalam font already in tools/fonts.
-- Free? YES visuals (PIL/Blender). VO: Sarvam Bulbul Malayalam ~Rs 0.80/ep (or Mohamed's own voice = strongest "authentic" signal).
-- RPM: Malayalam low ($0.3-1 Shorts/long est.), BUT FB in-stream + Kerala/Gulf audience; Mohamed is the ideal narrator. Fit 10/10.
-- Prototype: tools/samples/malayalam_howbuilt_sample_2026-12-01.png (Malayalam wording DRAFT, cost placeholder).
-### O11 - SCORE 5/10 - NEW - Ryoga (@ryoga.training) = templated fitness tutorials, long-form (~5:39)
-- Age ~0.2 yr (Aug 2026), 60.9K subs, 9.3M views, 10 videos, avg ~935K (one 7.1M hit: "How To Force Your Skinny Arms To Grow").
-  Est. $3-4K/mo ads (OutlierKit, 30 Oct). Title formula "How To Force Your [X] To Grow" = steal the PATTERN for D:
-  "How Dubai Forces Water Out of the Sea", "How Engineers Force a Tower to Stand on Sand". Fitness itself: no fit, skip.
-  https://outlierkit.com/channel/ryoga-training ; Branzly list 6 Nov.
-### O12 - SCORE 3/10 - Bandar Apna Dost (Indian AI monkey Shorts, 2.07B views, est. $4.25M/yr, Kapwing via IBTimes 30 Dec 2025) - old
-  news, pure AI slop = exactly the type YouTube is purging now. Proof the Indian AI-character lane pays; also the risk (see A).
-### Checked, nothing new: Branzly list (Codist, POV PC BUILD older than 18 months), becomeviral case studies (old channels), gen.pro Nov
-  niches (no channel data), Rohit Milan Malayalam-film-as-anime (Midjourney + Seedance, Jul 2026, no numbers; Instagram only).
-### Radar 2026-12-01 (tools & money, free reads)
-- No new Claude video skill/connector this week beyond known HyperFrames, Stewdio, Remotion (plugin installed here), Picsart Media
-  Studio + Motion (seen in registry today; both paid apps; no action).
-- Google Flow: free tier still advertised (wavespeed pricing page 2026); unchanged for A.
-- YouTube: AI "slop" purge continues (Google spam system: 130K channels terminated in 6 months, fstoppers; 16 AI channels / 35M subs
-  removed, IBTimes UK). Nothing newer than our 30 Nov risk note. Rule = own data + own visuals + own voice.
-- Facebook: no new global change; Creator Fast Track (Mar 2026) + "rewarding original creators" (Mar 2026) still the rules.
-### GTA 6 hooks (separate list)
-- "How Rockstar FORCED Vice City onto a swamp" (Ryoga title pattern + Florida geology, real facts only).
-
+## Discovery + Outliers 2026-12-01 (condensed 3 Dec; full text in git history)
+- Card 1 (7, ESCALATED) "Dubai Site Arabic" word cards (3arabian 20% shares) -> site_arabic_sample_2026-12-01.png. Needs Arabic check.
+- Card 2 (6) "How It Works" 3D machine fact-twist (Build It US 5.5% shares). Hook to steal: "That X on a Y doesn't do what you think".
+- Cards 3-6 (4-6): AI POV survival vlog (14% shares), Doodle "Part N" money stories, AI anime quotes, hands-only recipes. Parked.
+- O10 (7, ESCALATED) Malayalam how-it's-built: factory digest 661K subs STALLED (0 uploads 28 days) = demand gap -> malayalam_howbuilt_sample.
+- O11 (5) Ryoga "How To Force Your X To Grow" title pattern; O12 (3) Bandar Apna Dost (AI slop, purge risk).
+- Radar: no new Claude video tool; Google Flow free tier; AI-slop purge continues; FB rules unchanged (Creator Fast Track).
+- GTA hooks: tail-rotor fact twist; GTA map vs UAE; ranked protagonists on a Dubai site; "How Rockstar FORCED Vice City onto a swamp".
 
 ## Outliers 2026-12-02 (daily learning run, free web only; OutlierKit / taletok / Branzly / vidIQ numbers are their own estimates)
 ### O13 - SCORE 7/10 - NEW (ESCALATED) - "Ball-head 3D cartoon" explainer Shorts (Zack D Films family) -> Hidden Build "Why do builders...?"
@@ -325,3 +191,49 @@ TikTok: the arrow button is aria-label "Go to next video" (JS .click() works); o
 - Hook: "GTA 6 WRAPPED: your first week in Vice City" (hours played, money, sales) - December Wrapped trend, PIL cards.
 - Hook (Quiet-Camel style, ties to Real Cost): "The Vice City SEA VIEW trick: the $2M 'ocean view' condo in GTA 6 would really cost..."
 - Our own "PS5 40M vs Xbox 13M" video appeared in the Page's TikTok For You (0 likes, own view; not a signal).
+
+## Outliers 2026-12-03 (daily learning run, free web only; NexLev/OutlierKit/falconvid/revid numbers are their own estimates)
+### O17 - SCORE 8/10 - NEW (ESCALATED) - "What Went Wrong": construction failures explained with the drawings (long-form + Shorts)
+- Proof: Glock Media / NexLev snapshot 7 Nov 2026 (40 faceless channels at >= 2x outlier): "disasters, accidents, what went wrong"
+  is a breakout niche - a 2-week-old disaster documentary channel: 5 videos, ~385K avg; history/documentary RPMs highest (~$7.6-8.1);
+  infrastructure/engineering failure stories listed. https://www.glockmedia.com/Glock-Media-Blog/faceless-youtube-niches-breaking-out-november-2026
+  Shorts side: Ricks Clips "true little-known story + twist" = 15 Shorts, 167M views (19 Oct-6 Nov, revid.ai/true-story-cartoon-shorts).
+  Counter-proof: stock-footage "how it's made" is dying (Engineering World 597K subs, latest uploads 7-8K views, vidIQ 2 Dec) ->
+  winners explain WHY with diagrams, not stock clips.
+- Format: 8-15 min long-form per failure (watch hours = the YPP path now that Shorts need 10M/90 days) + a 60 s Short cut in the
+  7-beat story (hook, setup, mocker, calm hero, escalation, "You see...", payoff). Same channel: Hidden Build.
+- Make free? YES: PIL diagrams / cutaway engine / Blender; sources = public official reports (NBS/NIST/NTSB, inquiry reports).
+- RPM est. $5-8 long-form (documentary/engineering). Fit 10/10: variation orders, "as designed vs as built", value engineering,
+  deferred maintenance cost = Mohamed's daily job; no failure channel has a QS's cost angle ("the $X change that cost $Y").
+- First 6 topics (non-UAE, official findings only): Hyatt Regency walkways 1981 (one detail change doubled the load), Tacoma
+  Narrows 1940, Citicorp Center 1978 (fixed in secret at night), Ronan Point 1968, Surfside 2021 (the repair bill nobody paid),
+  London Millennium Bridge 2000 (non-fatal wobble = light episode).
+- Risks: real tragedies -> respectful tone, no gore, no blame beyond official reports, ad-friendly words; never a UAE developer case.
+- Prototype: tools/samples/what_went_wrong_sample_2026-12-03.png (script what_went_wrong_sample.py). Facts to re-check vs NBS report.
+### O18 - SCORE 6/10 - Ricks Clips 2.5D look is now a FREE Claude kit (commoditising fast)
+- @caesarscales "viral 2.5D stickman Claude kit" (24 Nov, 368K views, 3.3K bookmarks): 55-rule rulebook, 11 steps (Claude script ->
+  ElevenLabs VO -> Whisper timing -> canvas cutout characters -> three.js camera -> Blender EEVEE sets -> ffmpeg). Studied channel
+  ~100M views in 30 days, 6/week (= Ricks Clips, top "The Ancient Jar That Warned an Empire" 33M). Remakes already on X.
+  https://youmind.com/landing/x-viral-articles/viral-25d-stickman-claude-kit
+- Meaning: the look will saturate; copy its Blender-set + cutout PIPELINE for O17/Hidden Build Shorts, not its topics. EEVEE wants
+  a GPU (our container is CPU). Covered by option I; Mohamed's 29 Nov Ricks Clips link -> now covered (MISSES).
+### O19 - SCORE 5/10 - "Exposed / avoid" listicles keep winning (reinforces Quiet Camel, 3 Dec evening)
+- Consumer Exposed (@consumerexposed-ghz): 0.2 yr, 136K subs, 70 videos, avg ~292K ("brands to avoid + safer alternative").
+  Dishclosure food investigations 209K / 325 videos; Big Think Clips expert clips 272K, avg 262K (falconvid.ai, 28 Aug 2026).
+  Our version is already Card 1 evening ("The Quiet Camel"); add the "safer alternative" ending (= trust + affiliate slot).
+### O20 - SCORE 4/10 - NexLev young outliers outside our lane: 14-day true-crime doc (avg ~476K), 28-day physics explainer
+  (15 videos, avg 131K+, est. >$15K/mo), 3-month sci-fi story channel (14.2K subs, avg 270K). Only physics overlaps O17 ("physics of buildings").
+### Checked, nothing new: Branzly (unchanged since 6 Nov), vidIQ "100K fast" (Dec 2023, old), Zack D Films ($1K/video hiring = a studio,
+  Jul), Medieval Times Discovered (old), Malayalam: ManoramaMax "Khushi" = first Malayalam AI kids' movie (18 Nov, AI animation going
+  mainstream in Kerala); "Appuppan and The Boys" 40-min horror 2M in 2 weeks (real film, not faceless).
+### Radar 2026-12-03 (tools & money, free reads)
+- VERIFIED (eMarketer): to KEEP Shorts ad revenue a channel needs 10M qualified Shorts views per rolling 90 days; new YPP entry from
+  Feb 2027 = 8K watch hours/yr or 20M Shorts views/90 days; new brand-campaign bonus pays 45%. -> Shorts = reach only; money = long-form + FB.
+  https://www.emarketer.com/content/youtube-s-creator-partner-rules-favor-scale-shorts-payouts-stricter
+- YT inauthentic/AI-slop policy: nothing newer than the July 2026 clarification (TechCrunch 20 Jul, Tubefilter 13 Jul). FB: no change
+  since Creator Fast Track (Mar 2026).
+- Claude video: HyperFrames by HeyGen connector (compose, render_video) still in registry, not installed; "remotion-to-hyperframes"
+  skill now in skill directories; free 2.5D kit (O18). Recapio closed 1 Dec (points to TranscriptAPI MCP for transcripts; cost unknown).
+- Registry search (video/animation/analytics/3D): no new free connector. vidIQ: 0 failed, 20 scheduled to 8 Dec, 0 credits spent.
+### GTA 6 hooks (separate list)
+- "What went wrong" mini-format for Real Cost: "The GTA 6 bridge that would fail a real Miami inspection" (only with real code facts).

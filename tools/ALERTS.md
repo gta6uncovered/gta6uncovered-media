@@ -1,5 +1,19 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-03 (daily learning run) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 8/10): "What Went Wrong" - real construction failures explained with the drawings (long videos + Shorts).**
+- Proof: a NexLev scan of 40 breakout faceless channels (7 Nov) lists "disasters / what went wrong" as a breakout niche: a 2-week-old
+  disaster channel averages ~385K views on 5 videos; documentary RPMs are the highest (~$7.6-8). Short version = the Ricks Clips
+  story beats you sent on 29 Nov (15 Shorts = 167M views).
+- Our version: one failure per video, "as designed vs as built", plus the QS angle nobody has: "the small change that cost $X".
+  First topics: Hyatt Regency walkways 1981, Tacoma Narrows, Citicorp Center (fixed in secret), Surfside 2021. Never a UAE case.
+- Why now: it is LONG-FORM (8-15 min) = watch hours, which is the only real YPP path for us (see 2). Free: our drawings, no stock clips.
+- Prototype: tools/samples/what_went_wrong_sample_2026-12-03.png (facts to be re-checked against the official report).
+- Needs your YES: make 1 long video + 2 Shorts on Hidden Build next batch? If yes: which failure do you know best from your work?
+**2. CONFIRMED (was "unverified" on 2 Dec): YouTube needs 10M Shorts views per 90 days to KEEP Shorts pay** (eMarketer).
+So Shorts = reach; money = Hidden Build long videos (8K watch hours from Feb 2027) + Facebook.
+Found before you? Yes for the failure format; the Ricks Clips style you sent first is now a free Claude kit (will get crowded).
+
 ## 2026-12-03 evening (discovery scout) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 7/10): "The Quiet Camel" - a calm cartoon QS in a suit + hard hat exposing Dubai property / construction tricks.**
 - Proof (your Reels feed tonight): Quiet Wolf "OIL CHANGE SCAM (3000 miles isn't true)" 60.3K reactions / 6.2K shares (10%), 2 more reels 12-21K;
