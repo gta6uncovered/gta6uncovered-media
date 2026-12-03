@@ -1,0 +1,36 @@
+SERIES = "ANCIENT ENGINEERING"
+VOICE = "am_michael"; SPEED = 1.18
+IMAGES = ["assets/h002_rooftops.jpg", "assets/h002_barjeel.jpg"]
+SOURCE = "Sources: Al Majalla 'How Dubai's old wind towers inspired foreign architects' (Ian Jones measurement); Matador Network; Fast Company ME; Dubai Culture; DEWA slab tariff. Cost = sourced estimate. AI visuals, not a real photo."
+BEATS = [
+ dict(cap="Air conditioning with no electricity, in 40 degree heat? Guess how cool it gets.",
+      text="Air conditioning with no electricity, in forty degree heat? Guess how cool it gets.",
+      head=["AC, NO POWER?", "GUESS THE TEMP"], img=0, frm=(0.42,0.3,1.25), to=(0.42,0.26,1.45)),
+ dict(cap="It's a barjeel, a wind tower. Dubai has had them since the pearl-trade days of the late 1800s.",
+      text="It's a barjeel. A wind tower. Dubai has had them since the pearl trade days of the late eighteen hundreds.",
+      img=0, frm=(0.5,0.5,1.0), to=(0.55,0.45,1.15),
+      card=dict(rows=[("Barjeel, Dubai", "late 1800s")], y=1150)),
+ dict(cap="Open slats on all four sides catch the wind, whichever way it blows.",
+      text="Open slats on all four sides catch the wind, whichever way it blows.",
+      img=1, frm=(0.62,0.17,1.9), to=(0.66,0.2,2.2)),
+ dict(cap="The breeze drops down the shaft into the room below.",
+      text="The breeze drops down the shaft, straight into the room below.",
+      img=1, frm=(0.65,0.3,1.5), to=(0.6,0.72,1.6)),
+ dict(cap="Hot air escapes out the other side. Pressure does the pumping.",
+      text="Hot air escapes out the other side. Pressure does the pumping.",
+      img=1, frm=(0.62,0.62,1.3), to=(0.62,0.25,1.4)),
+ dict(cap="Families hung wet cloth in the openings, so the air cooled as it fell.",
+      text="Families hung wet cloth in the openings, so the air cooled as it fell.",
+      img=1, frm=(0.75,0.76,2.0), to=(0.8,0.78,2.4)),
+ dict(cap="One measurement: 40 degrees outside, about 30 inside.",
+      text="One measurement: forty degrees outside. About thirty inside.",
+      img=1, frm=(0.4,0.82,1.4), to=(0.45,0.8,1.25),
+      card=dict(rows=[("Outside", "40°C"), ("Inside", "~30°C")], y=1100)),
+ dict(cap="One room AC today: about 540 kWh a month. At DEWA's lowest rate, around AED 124.",
+      text="One room of AC today: about five hundred and forty kilowatt hours a month. At Dewa's lowest rate, around a hundred and twenty four dirhams.",
+      img=0, frm=(0.3,0.75,1.5), to=(0.5,0.7,1.3),
+      card=dict(rows=[("540 kWh x 23 fils", ""), ("Estimate", "~AED 124/mo")], note="1.5 kWh x 12 h x 30 days; lowest slab, before surcharges", y=1080)),
+ dict(cap="The barjeel's bill? Zero. Would you swap your AC for one?",
+      text="The barjeel's bill? Zero. Would you swap your AC for one?",
+      head=["10°C COOLER.", "ZERO BILL."], img=1, frm=(0.6,0.3,1.0), to=(0.6,0.28,1.1)),
+]
