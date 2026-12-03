@@ -8,3 +8,12 @@
 - YouTube Data API key: NOT needed - cloud cannot reach googleapis, and an API key gives no retention data. Use YouTube Studio Analytics in Chrome (free) for retention + watch hours instead.
 - Narrator voice: keep current (am_michael @1.18 for Hidden Build).
 - Project 2 (AI BOQ): ON HOLD; will move to its own claude.ai project/chat.
+
+## 3 Dec 2026 (evening) — Mohamed: "free ai / in hidden build / done"
+- Malayalam voice = FREE AI only (no paid tools until earning starts).
+  - Tested: Imagine/ElevenLabs = paid subscription only (refused). edge-tts (bing), Google Translate TTS, HuggingFace (Piper/MMS) = blocked from cloud and PC VM.
+  - Only free engine that works: espeak-ng `-v ml` (robotic). Sample sent 3 Dec.
+  - DEFAULT until he picks otherwise: Malayalam reels are TEXT-ON-SCREEN + music, no narration (fits PSYCHOLOGY rule 12, mute-proof). espeak only if he approves the sample.
+- Pravasi reels -> post on the Hidden Build Facebook Page (not GTA, not Instagram).
+- Pravasi feelings: still need his 5 in his own words, or his OK on 5 drafts.
+- Windsor: reconnected. Only Hidden Build Page (1546346745220652) visible; GTA6 Uncovered (1471377252729945) missing -> reconnect ticking BOTH Pages.
