@@ -1,5 +1,18 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-03 night (discovery scout) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 7/10): "Pravasi feelings" - sad cartoon reels about Gulf expat life, English + Malayalam.**
+- Proof: Facebook creator Oumy Sanctuary (286K followers) posts one sad ball-head cartoon + one relatable line + a question:
+  550K reactions / 68K shares and 772K / 86K shares (11-12% of viewers who react also SHARE). Seen in your Reels feed tonight.
+- Our version: the expat life you know: smiling on the video call so Amma doesn't worry; salary day = all of it sent home;
+  missing Onam in a labour-camp bunk. One picture + one line per reel, ends "Be honest: how many of us do this?" Free (our code).
+- Prototype: tools/samples/pravasi_feelings_sample_2026-12-03.png (Malayalam line DRAFT).
+- Needs your YES: test 3 on Facebook (Hidden Build page or a new Malayalam page?). If yes: write 5 real pravasi feelings in your words.
+- Honest: emotional reels earn little per view; this is a reach + shares engine, not the money. Do not overdo sadness (keep it warm).
+**2. Also seen (6/10, not escalated):** AI drama stories "came home from Dubai poor... then the bank manager bowed" (278K likes, TikTok).
+Needs photoreal AI video = not free at quality. Stickman traffic-cop comedy 544K (our stickman engine already covers it).
+Found before you? Yes (none of tonight's finds were in anything you sent).
+
 
 
 ## 2026-12-03 (Thursday batch) - READY FOR "approve"

@@ -220,3 +220,59 @@ Process: JS reader on FB Reels (caption + counts) and TikTok (data-e2e like/comm
 - Claude video skills: Jack Roberts "Claude Video 2.0" free motion-graphics skill (27 Oct, optional Higgsfield connector = paid);
   HyperFrames (HeyGen) skills incl. "remotion-to-hyperframes"; Higgsfield skill for animated websites. No action: Remotion already covers it.
 - Registry: Stewdio, Picsart Media Studio, Motion (paid); nothing new free. Facebook: no new rule since Mar 2026 (Fast Track, originality).
+
+## Discovery 2026-12-03 (nightly scout, read-only, Browser 1, ~20 min)
+Scanned: FB Reels feed 28 reels (personal profile, Malayalam UI), TikTok For You 22 videos (Dubai/UAE feed, Eid Al Etihad ads).
+Searches (8 + 1, FB video): "how it's built", "construction explained", "stickman explained", "business story animation",
+"AI animation channel", "Claude video", "Malayalam AI video", "satisfying build", + "GTA 6" (0 results with counts).
+TikTok search skipped (CAPTCHA rule in MISSES.md). FB video search low-signal again (old/unsorted, mostly < 10K); feeds gave the finds.
+Process note: reader functions must be re-defined after each navigate; one JS call per reel (read + next) is reliable, a long in-page loop is not.
+
+### Card 1 - SCORE 7/10 - NEW (ESCALATED) - Sad ball-head "relatable feelings" cartoon reels -> "Pravasi feelings" (Gulf expat life)
+- Proof: FB creator Oumy Sanctuary (286K followers): "How many people are smiling right now just to avoid explaining why they are
+  crying?" 550K reactions / 7.2K comments / 68K shares; another (caption only an emoji) 772K / 9.8K / 86K shares. Share ratio 11-12%,
+  each reel 2-3x the page's followers = the feed is pushing it. Age not shown on the reel page.
+- Format: ONE still-ish 2D cartoon (ball head, big teary eyes, dark night room, phone glow), slow zoom, sad piano/lofi, 7-15 s.
+  Caption = a feeling + a question to the viewer ("Be honest: ..."). No voice. People share it to say "this is me".
+- Our version (original setting, not a copy): the pravasi (Gulf expat) life: labour-camp bunk, smiling on the video call so Amma
+  doesn't worry, salary day = sending it all home, missing Onam/Eid, the last night before flying back. English line + Malayalam line.
+  ~1M+ Malayalis in the UAE, ~3.5M Indians = a huge audience that shares this kind of thing on WhatsApp/FB.
+- Free? YES (PIL frame + slow zoom in our engine, free music library). 1 reel = 1 frame + 1 line, 10 minutes each.
+- RPM: low-mid (FB Reels / Shorts; emotional, not "advertiser premium"), but share-driven reach could feed Hidden Build / a Malayalam page.
+- Fit: HIGH (Malayali, lives the Dubai expat life, can write the lines himself = authentic, not AI slop).
+- Prototype: tools/samples/pravasi_feelings_sample_2026-12-03.png (Malayalam line DRAFT).
+### Card 2 - SCORE 6/10 - AI realistic drama "riches reveal" stories with a DUBAI hook
+- TikTok @tales.by.emmy5 "HER FAMILY REJECTED HER HUSBAND FOR COMING HOME POOR. THEN THE BANK MANAGER ARRIVED AND BOWED!" (he "returned
+  from Dubai with nothing but a torn bag") 278K likes / 3.8K comments / 6.3K shares / 35.7K saves; labelled AI-generated, made with CapCut.
+  Same family on FB: "Ai movie's" (AI label) "From underpaid head chef to owner of her ex-boss's venue" 44.6K / 2.5K shares;
+  Elio & Naya AI couple "First week of marriage" 146.9K.
+- Format: realistic AI video, 1-3 min, ALL-CAPS twist title, humiliation -> reveal -> justice. Free? PARTLY (Google Flow free tier,
+  limited clips/day; our PIL engine cannot do photoreal). RPM mid on FB. Fit: MEDIUM-HIGH if told as "Gulf returnee" Malayali stories.
+  Risk: the AI-slop purge; needs our own scripts + voice. Not escalated (cannot make free at quality).
+### Card 3 - SCORE 6/10 - Stickman comedy stories (coloured stickmen, real backgrounds) - confirms option E/I
+- FB Stickman Masti (144K followers): "THE TRAFFIC POLICE OFFICER SAVED HIS LIFE" 544K / 6.6K / 16K shares. 2D stickmen with clothes,
+  photo-like city background, 1 joke per reel. Free? YES. Nothing new to build: our stickman engine covers it.
+### Card 4 - SCORE 5/10 - Islamic anime stories, long (9 min)
+- TikTok Qabas Anime "The Prophet Lut & The City Turned Upside Down | Islamic Anime Story" 139K likes / 11.3K shares / 21.6K saves, 9:09 long,
+  hook subtitle "What would you do...". AI anime look. Huge UAE audience (Islamic reminders also 256K / 23.6K shares in the same feed).
+  Free? PARTLY. Fit: low-medium (religious accuracy needs a scholar; not Mohamed's lane). Logged, not pursued.
+### Card 5 - SCORE 5/10 - Civil-engineering AI explainers with very high share ratio (small but on-target)
+- FB Arccell Construction (AI label) "Retaining Wall Foundation Explained" 6K / 635 shares (10.6%), Sep 2026. Engineers SHARE these
+  to colleagues. Supports Hidden Build / option D; proof still small. FB "Stickman Explains" rapid-fire "X vs Y" (bike jargon) ~5K.
+### Card 6 - SCORE 5/10 - Expert-talk clips with timestamped chapters (money mechanic: share/save bait for AI audiences)
+- FB clips of Anthropic / AI-lab engineer talks re-posted with chapter timestamps (Viet Nguyen AI 4.5K / 1.4K shares = 31%;
+  Phan Dong Giang 7.3K / 2.3K shares = 31%; Marktalksai 4.1K / 1.4K comments = comment-keyword funnel). Copyright risk for
+  re-uploading other people's talks; our version = our own Claude workflow screen recordings + chapters. Not escalated.
+### Card 7 - SCORE 4/10 - "Office CCTV" pet meme (biggest share ratio seen: 44%)
+- TikTok qihuomx: phone filming an office CCTV screen of a dog lounging in an office chair next to an employee, 12 s: 7M likes /
+  15.1K comments / 3.1M shares / 278K saves. "Send to your coworker" humour. Free? NO (real or AI video). Lesson only: workplace
+  in-jokes get sent to colleagues -> site-office in-jokes for Hidden Build ("the QS on valuation day").
+### Seen, not makeable / low fit: Hell's Kitchen clips (1.5M, 123K), fishing (5.8M / 267K shares), garden eating (CookingwithSammy
+  1.8M / 314K shares), AI garden (Cheful 103K, AI label), scenery (Swiss 145K, sunset 451K, aurora 848K / 173K shares),
+  car edits (BMW 1.1M, Supra 919K), poetry (182K), hotel view (310K / 10K shares).
+  CAUTION: FB Hippodupac reel claims "Warren Buffett is dead" (10.6K / 907 shares) = UNVERIFIED; do not repeat it in any of our content.
+### GTA 6 hooks (separate list)
+- FB video search "GTA 6": nothing with counts tonight. TikTok feed: FiveM "realistic graphics" street clip (small).
+- Hook: "Is this GTA 6 or real Miami?" side-by-side guess, answer at the end (fits PSYCHOLOGY rule "guess before I say it").
+- Hook: "What a Vice City traffic ticket would really cost" (Stickman Masti traffic-cop story beat + our Real Cost math).
+- Our "GTA 6: The Real Cost, Part 1" showed up in the Page's own For You feed (0 likes, own account view; not a signal).
