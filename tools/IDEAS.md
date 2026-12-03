@@ -276,3 +276,52 @@ Process note: reader functions must be re-defined after each navigate; one JS ca
 - Hook: "Is this GTA 6 or real Miami?" side-by-side guess, answer at the end (fits PSYCHOLOGY rule "guess before I say it").
 - Hook: "What a Vice City traffic ticket would really cost" (Stickman Masti traffic-cop story beat + our Real Cost math).
 - Our "GTA 6: The Real Cost, Part 1" showed up in the Page's own For You feed (0 likes, own account view; not a signal).
+
+## Discovery 2026-12-03 evening (nightly scout, read-only, Browser 1, ~20 min, 21:45 UAE)
+Scanned: FB Reels feed 28 reels (Malayalam UI), TikTok For You 20 videos (the Page's feed: UAE National Day / ads heavy, low signal).
+FB video searches (8 + GTA): "money explained animation", "3D animation engineering", "crayon animation story", "cartoon true story",
+"AI story series" (read blocked by a tool privacy filter), "Google Flow AI video", "history explained animation", "Dubai construction", "GTA 6".
+TikTok search skipped (CAPTCHA rule). FB search low-signal again (best 15.8K "Harmonica Gun 3D explained", Hidden Vault); the feed gave the finds.
+Process note: FB "next reel" = click the down arrow at (1497,424); counts = aria-labels "ലൈക്ക്, N പ്രതികരണങ്ങൾ / Share, N shares".
+TikTok: the arrow button is aria-label "Go to next video" (JS .click() works); only the active video renders counts.
+
+### Card 1 - SCORE 7/10 - NEW (ESCALATED) - "Insider trick exposed" by a calm suited cartoon animal -> "The Quiet Camel" (Dubai property/construction tricks by a QS)
+- Proof: FB Quiet Wolf (AI label, made with Higgsfield): "OIL CHANGE SCAM (3000 miles isn't true)" 60.3K reactions / 1.7K comments / 6.2K shares (10%);
+  "evolve quietly until you're the wolf" 12.4K / 1.3K shares (10%); "Two years building the perfect product. Nobody bought it" 21.4K / 875.
+  Same family: Hollow's Bar "They charge you more on purpose" (pricing-psychology podcast clip + cartoon-wolf reaction) 50.8K / 1.1K / 10K shares (20%).
+  Three creators/reels in one 28-reel scroll = the feed is pushing this lane right now. Ages not shown.
+- Format: black 9:16 frame, huge white title "<THING> SCAM", bracket subtitle "( 3000 miles isn't true )", a 16:9 cartoon panel of a calm,
+  half-lidded animal in a pinstripe suit, white subtitle pills ("watch this"), deep calm voice, 30-60 s. Tone = "I'm telling you what they won't".
+- Money mechanics: caption links a FREE GUIDE (lead magnet: "The 7 levers they use on all of us") + an AFFILIATE link (Higgsfield ?fpr=).
+- Our version (original character, not the wolf): "The Quiet Camel", a QS in a suit + white hard hat exposing Dubai property / construction tricks:
+  "sea view" = a sliver from one window; "service charge" creep; "free" DLD fee offers baked into price; snagging list before handover;
+  variation orders = where contractors make profit; "luxury finishes" spec vs what is installed; plot-to-built-up ratio. Ends: "Comment CHECK and I'll send the checklist".
+- Free? PARTLY-YES: static PIL character + slow zoom + blink + caption pills + free TTS in our engine (Higgsfield-quality motion is not free).
+- RPM: MID-HIGH (real estate / money audience; Dubai property buyers are advertiser-premium). Lead magnet -> later a paid "snagging/buying checklist" PDF.
+- Fit: VERY HIGH (QS insider knowledge = authority nobody else in this lane has; Dubai). Risk: never name a developer, say "trick" not "scam", facts checked.
+- Prototype: tools/samples/insider_trick_sample_2026-12-03.png (+ .py).
+### Card 2 - SCORE 6/10 - CAPABILITY RADAR: Claude Code AI-video skill packs (free open-weights) + comment-keyword funnels
+- FB Abhishek: "Comment DIRECTOR": open-source Higgsfield inside Claude Code, 37 free skills, /video-director writes story, makes shots with FLUX / LTX / Wan,
+  adds voice, music, captions, cuts a finished video. 112 reactions / 186 comments (comments > reactions = the funnel works). Guide on Notion.
+- FB Faceless Launchpad: "Comment FERN": Higgsfield "Mannequin" skill: Claude Code makes full 3D faceless-channel videos with consistent characters. 34 / 24 comments.
+- FB Viral Mentors: "Comment YOUTUBE": Claude does scripts, marks cuts, schedules via Postiz. 80 / 56 comments.
+- Free? PARTLY: open-weights LTX/Wan need a GPU (our cloud box has none; Mohamed's PC GPU unknown). Worth a learning-run check of the repo. Not escalated.
+### Card 3 - SCORE 6/10 - One-fact origin explainers (share bait) - confirms the "how it works one-fact twist" term
+- FB Endel Nunez Liriano "Why do ships measure speed in knots? It started with a real rope full of knots, a sand timer..." 10.7K / 81 / 1.1K shares (10%).
+- FB Learn Earn Japanese adze (Naguri) wood finish 3.9K / 74; Mildly Elsewhere "What if you dug a hole in a mountain?" (3D) 886. Hidden Build covers this.
+### Card 4 - SCORE 5/10 - December "Wrapped" trend (seasonal, ~3 weeks of life)
+- FB Roi In Marketing "Spotify has the best marketing in the world and your feed is proof"; Nikhil Promptcraft "ChatGPT WRAPPED is insane... Comment 2026" funnel.
+- Use: "GTA 6 Wrapped: week 1 in numbers" card set (see GTA hooks) and "Dubai construction 2026 Wrapped" for Hidden Build. Free: YES (PIL cards).
+### Card 5 - SCORE 4/10 - Money mechanic: low-ticket PDFs
+- FB Brad Lea "A company did $4 million a month selling $7 PDFs of information anyone could find online" 2.2K / 225 / 273 shares (12%).
+- Lesson: our free-guide lead magnet (Card 1) can later become a $7 "Dubai off-plan buyer's QS checklist". Needs Mohamed's yes before selling anything.
+### Seen, not makeable / low fit
+- TikTok: Sheikh Sudais recitation 1.5M / 35.9K shares / 137K saves; UAE National Day (Eid Al Etihad 55) air-show 35.3K and "Alhamdulillah for UAE" 32.6K;
+  МультВайб cartoon-history trivia ("Tom and Jerry is 85 years old") 38K / 4.2K shares / 6.5K saves (cartoon trivia, copyright-heavy);
+  It's Me Anis 2M likes / 22.8K shares (hashtags only); luxurysouq "Look rich or be wealthy?" 6.5K; 58-min 4K Downtown Dubai walk (Vista) 3.4K / 448 saves.
+- FB: BuzzFeed UK movie quote 35.9K / 3.3K shares; Craig Valentine speech tip 16.3K / 590; Malayalam/Tamil cinema clips 10K; Malayalam WhatsApp-sales tip (KelvirnWong, AI) 2.2K.
+### GTA 6 hooks (separate list)
+- FB Skill Games "The GTA 6 mission that plays like a full movie" (locker-bag deal, buyer is a cop, hospital escape, motel night) - long mission recap posts are running.
+- Hook: "GTA 6 WRAPPED: your first week in Vice City" (hours played, money, sales) - December Wrapped trend, PIL cards.
+- Hook (Quiet-Camel style, ties to Real Cost): "The Vice City SEA VIEW trick: the $2M 'ocean view' condo in GTA 6 would really cost..."
+- Our own "PS5 40M vs Xbox 13M" video appeared in the Page's TikTok For You (0 likes, own view; not a signal).

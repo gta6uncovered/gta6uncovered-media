@@ -1,5 +1,17 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-03 evening (discovery scout) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 7/10): "The Quiet Camel" - a calm cartoon QS in a suit + hard hat exposing Dubai property / construction tricks.**
+- Proof (your Reels feed tonight): Quiet Wolf "OIL CHANGE SCAM (3000 miles isn't true)" 60.3K reactions / 6.2K shares (10%), 2 more reels 12-21K;
+  Hollow's Bar "They charge you more on purpose" 50.8K / 10K shares (20%). Big title + calm suited cartoon animal + "watch this" captions.
+- How they earn: a FREE GUIDE link in the caption (lead magnet) + an affiliate link. Our version: "Comment CHECK" -> a free off-plan buyer's checklist.
+- Our topics (you know them): "sea view" = a sliver from one window; service-charge creep; "free DLD fee" baked into price; variation orders; snagging before handover.
+- Prototype: tools/samples/insider_trick_sample_2026-12-03.png (free, PIL). Original camel character, not a copy of the wolf.
+- Needs your YES: test 3 on Hidden Build (FB + Shorts)? If yes: give me 5 real tricks you have seen. Rule: never name a developer; say "trick", not "scam".
+**2. Capability seen (6/10):** free Claude Code video skill packs ("open-source Higgsfield" /video-director with FLUX/LTX/Wan; Higgsfield "Mannequin" 3D).
+Need a GPU; a learning run should check whether your PC can run them. **Seasonal:** "Wrapped" posts everywhere -> "GTA 6 Wrapped" cards this month.
+Found before you? Yes (none were in anything you sent).
+
 ## 2026-12-03 night (discovery scout) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 7/10): "Pravasi feelings" - sad cartoon reels about Gulf expat life, English + Malayalam.**
 - Proof: Facebook creator Oumy Sanctuary (286K followers) posts one sad ball-head cartoon + one relatable line + a question:

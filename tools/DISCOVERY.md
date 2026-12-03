@@ -15,7 +15,7 @@ A. NICHE-AGNOSTIC SCAN. Nightly scan logs every reel/video with >= 100K reaction
    as a FORMAT card: niche, format, hook, numbers, age, "can we make it free with code/AI? (yes/partly/no)", est. RPM, fit with
    Mohamed (QS/civil, Malayalam, Dubai). GTA hooks are a separate, second list.
 B. WIDER EYES. Search terms rotate across: explainer, how it works, how it's built, animation, stickman, cartoon story,
-   3D animation, satisfying, business story, money, AI story, Malayalam, Dubai, engineering. Plus the For You / Reels feeds. Added 1 Dec: learn Arabic, Gulf Arabic Malayalam, "how it works" one-fact twist.
+   3D animation, satisfying, business story, money, AI story, Malayalam, Dubai, engineering. Plus the For You / Reels feeds. Added 1 Dec: learn Arabic, Gulf Arabic Malayalam, "how it works" one-fact twist. Added 3 Dec: "scam explained", "industry secrets", "psychology of pricing".
    The Page and TikTok accounts follow/watch broad educational-animation creators only via WATCHING (never follow/like).
 C. OUTLIER CHANNEL HUNT (learning run, free): WebFetch public OutlierKit / Social Blade pages and WebSearch for
    "faceless channel" + "subscribers" growth stories; find channels < 18 months old with avg >= 100K views/video.
