@@ -1,5 +1,17 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-03 late (audience psychology run) - INSTRUCTIONS FOR THE MAKERS (no yes needed)
+**1. Viewers give us ~6 seconds, on both Pages, whatever the length.** First Windsor pull with Hidden Build: its 35-43 s reels were
+watched 4.8-6.4 s (11-18%), the 7-min falaj video 19 s; GTA 15-20 s reels 5-8 s. All 3 Hidden Build videos got the ~200-play test pool,
+so the topic passes; the length wastes it.
+- Makers: Hidden Build Facebook cut = max 20 s, object + surprising fact on screen by second 6. Keep a separate 28-35 s YouTube Shorts cut.
+  (PSYCHOLOGY rule 13)
+**2. GTA YouTube Shorts need our own visuals, not trailer footage.** 0-1 YouTube views each since 1 Dec, while Hidden Build's first Short
+(our drawings) got 1K on day 1. YouTube's 1 Oct rule: narration over someone else's footage is not "original".
+- Makers: cost cards, object drawings and maps for most of the runtime; trailer clips only as short context (aim <= 1/3). (rule 14)
+**3. Stop "Comment COST / FALAJ / WATER".** 0 comments on 12 of 12 reels; the 3 Dec mansion reel still used it.
+- Makers: question on screen in the first 2 s ("Guess the price"), number revealed in the last 2 s, caption = one two-option question. (rule 7)
+
 ## 2026-12-03 (daily learning run) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 8/10): "What Went Wrong" - real construction failures explained with the drawings (long videos + Shorts).**
 - Proof: a NexLev scan of 40 breakout faceless channels (7 Nov) lists "disasters / what went wrong" as a breakout niche: a 2-week-old
