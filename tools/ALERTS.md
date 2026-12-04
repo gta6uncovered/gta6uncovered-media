@@ -1,5 +1,16 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-04 late (audience psychology run) - INSTRUCTIONS FOR THE MAKERS (no yes needed)
+**1. Hidden Build's first flop: the Dubai 1833 -> 2010 timeline got 1 Facebook play (0.9 s watched).** Its other 3 reels each got ~200.
+A list of 6 dates with Wikipedia facts = no single object, no own math. Same failure as GTA's $653B list.
+- Makers: no timelines or date lists on Hidden Build. One thing, drawn by us, one surprising number/fact. (PSYCHOLOGY rules 9, 10)
+**2. Every Part 2 must make sense to a stranger.** Mansion Part 2 kept the ~200-play test pool but was watched only 4.8 s (worst of any
+reel that passed). Frame 1 was a 1.6 s counter "$6.77M SALE PRICE" with no house named, and the voice opened "That two million dollar mansion?"
+- Makers: Part 2 frame 1 = object word + GTA reference + new number, static, under 1 s. For 035 (FB Sun 6 Dec), change the hook card
+  from "$843,000 / JUST THE LAND" to "$843,000 / LAND UNDER A $50K GTA GARAGE". Never start a line with "That", "So" or "Part 2". (rule 15)
+**3. Delete the last "Comment <WORD>" lines before they post:** b031 end card + voice ("Comment COST"), Hidden Build d002 ("Comment DEEP").
+14 of 14 reels: 0 comments. Use a two-option question instead ("Under or over $1M?"). (rule 7)
+
 ## 2026-12-04 (daily learning run) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 7/10): "Every Type of X Explained in 10 Minutes" - long search videos for Hidden Build.**
 - Proof: Codist, a 1.8-year-old faceless channel, 21 long videos, avg ~131K views each; "Every Type of API Simply Explained in
