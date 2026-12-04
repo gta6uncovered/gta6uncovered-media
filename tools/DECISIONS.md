@@ -19,3 +19,5 @@
 - Windsor: reconnected. Only Hidden Build Page (1546346745220652) visible; GTA6 Uncovered (1471377252729945) missing -> reconnect ticking BOTH Pages.
 - 3 Dec 2026 (late): Mohamed: "stop pravasi now" -> Pravasi reels STOPPED. Do not script, render or post any Pravasi content until he says to restart.
 - 3 Dec 2026 (late): Windsor facebook_organic now shows BOTH Pages: Hidden Build 1546346745220652, GTA6 Uncovered 1471377252729945.
+- 4 Dec 2026: h002 barjeel APPROVED -> YouTube X5-PVS49m2w + FB reel, both public 6 Dec 17:00 UAE.
+- 4 Dec 2026: Mohamed on espeak robot voice: "it not understanding" -> REJECTED. Malayalam reels = Malayalam TEXT ON SCREEN + music, NO narration, until earning allows a paid natural voice.
