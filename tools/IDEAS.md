@@ -237,3 +237,63 @@ TikTok: the arrow button is aria-label "Go to next video" (JS .click() works); o
 - Registry search (video/animation/analytics/3D): no new free connector. vidIQ: 0 failed, 20 scheduled to 8 Dec, 0 credits spent.
 ### GTA 6 hooks (separate list)
 - "What went wrong" mini-format for Real Cost: "The GTA 6 bridge that would fail a real Miami inspection" (only with real code facts).
+
+## Discovery 2026-12-04 (nightly scout, read-only, Browser 1, ~20 min, ~21:00-21:40 UAE)
+Scanned: FB Reels feed 25 reels (personal feed, Malayalam UI; search pages comment-as shows Hidden Build), TikTok For You 20 videos
+(@gta6uncoveredyt: Quran recitation, UAE ads, Yousif family fan edits; our own CE-108255-1 GTA reel = 3 likes, own view, not a signal).
+Searches (FB video, 8 + 2): "how it works animation", "3D animation engineering", "stickman funny story", "crayon animation story",
+"cartoon true story", "Google Flow AI video", "money explained", "AI story series part 1", + "GTA 6", + "RedStick stickman" (to age-check Card 1).
+TikTok search skipped (CAPTCHA rule). FB search low-signal again except "Google Flow" (Malayalam tutorials) and the RedStick age-check.
+Process note: reel reader = one JS call per reel that clicks the caption's "see more" (label text contains "കാണുക"), reads the
+aria-labels "...പ്രതികരണങ്ങൾ / comments / shares", then clicks aria-label "അടുത്ത കാർഡ്". TikTok: read [data-e2e=anchoring-chrome-host]
+of the visible video, next = click the down chevron (1476,334).
+
+### Card 1 - SCORE 7/10 - NEW (ESCALATED) - 10-second stickman joke skits -> "Site Jokes" (construction-site humour, EN + Malayalam)
+- Proof: FB page RedStick (AI-labelled): "Who is Stupid?" 612K reactions / 4K comments / 31K shares (24 Sep, 5%); "You Are So Young!"
+  524K / 7.1K / 17K (6 Sep). Newer: "Bro Took Full Advantage!" 24.2K / 1.3K shares (26 Nov), "Wife's Unexpected Logic!" 379 (18 Nov)
+  = hit-driven; one in ~10 goes big, so volume matters. Fresh copycats today ("Stickman Funny", "Sticklol", "Stick Cartoon").
+- Format: 10 s, vertical; two flat stick figures (one white head, one red ball head) in a classroom/office background; huge yellow
+  black-outlined caption per line; setup line -> punchline; AI voice or none; caption = the title only.
+- Our version: engineer (white hard hat) vs foreman (orange vest) on a Dubai site; jokes from real site life (folded drawing, "as-built",
+  "approved by email", the consultant's red pen, "slab is dry, trust me"). English caption + Malayalam line. Original characters.
+- Free? YES: PIL frames + 2-3 poses + free TTS; 10 s = cheapest possible video (a batch of 10 in one run).
+- RPM: low ($0.2-1 FB reels; jokes don't sell ads) -> this is a REACH engine to grow Hidden Build followers, not the money maker.
+- Fit 8/10: Mohamed knows the site jokes; Malayalam construction humour has no AI-stickman channel we have seen.
+- Score: proof 8 x free 10 x RPM 3 x fit 8 -> 7.
+- Prototype: tools/samples/site_joke_sample_2026-12-04.png (script site_joke_sample.py). Malayalam line is a DRAFT.
+### Card 2 - SCORE 6/10 - Ball-head "relatable feelings" RE-CONFIRMED (supports 3 Dec Card 1 "Pravasi feelings", already escalated)
+- FB "No One Cares": "12:00 AM on my birthday" (ball-head alone in bed, phone, clock 11:59) 3.8M reactions / 12.4K comments / 59K shares.
+  Biggest reel in tonight's feed. No new card needed; it raises confidence in Pravasi feelings (first topic idea: "Birthday in the camp").
+### Card 3 - SCORE 6/10 - Framework quadrant posts get shared (14%) -> "4 types of clients/contractors a QS meets"
+- FB Dan Lok "The 4 Types of Clients and How to Manage Them" 263K / 4.6K comments / 37K shares (14%), funnel = masterclass link in caption.
+  Face-on-camera creator, so faceless proof is missing. Our version: animated 2x2 grid card (PIL), Hidden Build or a LinkedIn-style QS page.
+- Free YES; RPM medium (business $2-5); fit 9 (his job). Proof for faceless: unknown -> test only as 1 reel inside Hidden Build.
+### Card 4 - SCORE 5/10 - AI 3D animal fable "in another world" + traffic-arbitrage money mechanic
+- FB Sladar Movie (AI-labelled): "The Fable of the Tortoise and the Hare in Another World" 2.8M / 7.5K / 52K shares. Caption link
+  "Watch the next parts here" -> couponwhizzy.com/movies/... = sends viewers to an ad-heavy site (earns outside FB). Pixar-like 3D rabbit
+  close to a known film character (copyright risk).
+- Free? NO (needs Veo/Kling-class video). Money mechanic noted: "next part on our site" link. Not for us now.
+### Card 5 - SCORE 5/10 - Malayalam "Google Flow" AI-video tutorials are multiplying (Malayalam AI-tutorial lane filling up)
+- FB search: EduArts Tech "AI വീഡിയോ എങ്ങനെ തയ്യാറാക്കാം? | Google Flow Malayalam Tutorial" (29 Nov), Curiofy Ai "Google Flow-ലെ ക്രെഡിറ്റ്
+  തീർന്ന് നിൽക്കുകയാണോ?" (5 h old), Unscripted Lesson "kids' AI videos with Google Flow" (Kannur). Hindi leader Abhi Reacts
+  "Google Flow bhool jao - FREE unlimited 30 min" 101.2K / 1.8K / 4.1K shares (6 Oct).
+- Meaning: the 29 Nov Hackers pedia lane is getting crowded in Malayalam; the open angle is "free / no-credit" (credits running out is the pain).
+  We already make videos free with code -> a later "how we make videos for $0" Malayalam series has an angle. Not now.
+### Card 6 - SCORE 4/10 - Cinematic "lessons" text-over-footage + self-improvement listicles (high shares, low fit)
+- Keegan Jasper "learned more about myself than ever" (campfire, "a year full of lessons") 233K / 40K shares (17%);
+  Austin Kelly "7 things that gave me my spark back" 334K / 18K; Emily Higgins "only way to lose is to stop trying" 7.8K / 953 (12%).
+  Year-end reflection season (December). Needs real/AI footage; low fit. Seasonal note only.
+### Seen, not makeable / low fit
+- FB: Chinese "FULL MOVIE" drama clips 145K / 9.6K shares; Alexander Nazarov AI cinematic love story (Higgsfield) 439K / 27K;
+  Home Built By Jeff restomod 465K / 24K; Chris Hemsworth workout 715K; MrBeast 500K; Dina Belenkaya chess 569K; telekinesis prank 300K;
+  OpenArt "Openart really did this??" 1.8K / 1.1K comments (comment funnel); polsia "Filthy" Claude side-hustle 12.1K / 1.8K shares;
+  "watch this Stanford lecture on how ChatGPT and Claude work" 15.8K / 1.9K shares (12%).
+- TikTok: Quran recitation 72.4K; snow scene (JP) 32.2K / 2.5K shares; Uncle Jimbo 14.7K / 5.6K shares (38%, meme); ads (1 Billion
+  Followers Summit AI film deadline 5 Dec, Yas Island, Visa UAE, Sukoon). FB searches "how it works", "3D animation engineering",
+  "crayon", "cartoon true story", "money explained" = old/low counts.
+### GTA 6 hooks (separate list)
+- FB "GTA 6" search: fresh small posts every hour ("GTA 6 water makes RDR2 look like a puddle", "helicopter takeoff goes wrong ->
+  escape on a scooter", "missing rent sparks tension"): gameplay-moment clips dominate; none had counts > 10.
+- Hook (Site Jokes crossover): "GTA 6 construction site: the wall is not straight because the drawing was folded" - 10 s stickman joke
+  with a Vice City skyline (our own drawing, no trailer footage).
+- Hook (No One Cares style): "12:00 AM, 26 May 2026... GTA 6 still not on PC" ball-head waiting with phone (relatable gamer feeling).

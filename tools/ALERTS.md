@@ -1,5 +1,19 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-04 (discovery scout) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 7/10): "Site Jokes" - 10-second stickman joke skits on a Dubai construction site (English + Malayalam).**
+- Proof (your Reels feed tonight): RedStick, two stick figures + one punchline + huge yellow captions, AI-made:
+  "Who is Stupid?" 612K reactions / 31K shares (24 Sep), "You Are So Young!" 524K / 17K (6 Sep). Hit-driven: newer ones 24K and 379,
+  so it needs volume; copycats posting hourly.
+- Our version: engineer (white hard hat) vs foreman (orange vest). Jokes from real site life: folded drawing, "approved by email",
+  the consultant's red pen, "the slab is dry, trust me". 10 s each = the cheapest video we can make (10 per batch, free PIL + free TTS).
+- Honest money note: jokes earn very little per view; this is a FOLLOWER engine for Hidden Build, not the earner.
+- Prototype: tools/samples/site_joke_sample_2026-12-04.png (Malayalam line is a draft).
+- Needs your YES: add 3 Site Jokes to Hidden Build's next batch? If yes: send 5 real site jokes you've heard (any language).
+**2. Re-confirmed:** ball-head "relatable feelings" ("12:00 AM on my birthday", 3.8M / 59K shares) = biggest reel tonight -> backs the
+3 Dec "Pravasi feelings" proposal (still waiting for your yes). First topic idea: "Birthday in the camp".
+Found before you? Yes (none were in anything you sent).
+
 ## 2026-12-03 late (audience psychology run) - INSTRUCTIONS FOR THE MAKERS (no yes needed)
 **1. Viewers give us ~6 seconds, on both Pages, whatever the length.** First Windsor pull with Hidden Build: its 35-43 s reels were
 watched 4.8-6.4 s (11-18%), the 7-min falaj video 19 s; GTA 15-20 s reels 5-8 s. All 3 Hidden Build videos got the ~200-play test pool,
