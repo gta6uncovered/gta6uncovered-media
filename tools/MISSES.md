@@ -22,6 +22,7 @@
 | 3 Dec (learning run) | - (found by us first) "What Went Wrong" construction-failure explainers (NexLev breakout niche, ~385K avg for a 2-week channel) -> score 8 | YES | - | Glock Media/NexLev monthly breakout posts added as a hunt source |
 | 3 Dec (learning run) | re-check: Ricks Clips (29 Nov) surfaced again as a FREE Claude 2.5D kit (caesarscales, 24 Nov) = the format is commoditising | now covered | - | - |
 | 4 Dec night (scout) | - (found by us) 10 s stickman joke skits (RedStick 612K / 31K shares) -> Site Jokes, score 7; ball-head feelings re-confirmed (3.8M) | YES | - | new term: "stickman funny story"; Malayalam Google Flow tutorials multiplying (watch) |
+| 4 Dec (learning run) | - (found by us first) "Every Type of X Explained in N Minutes" long-form (Codist avg ~131K, 1.1M top) -> score 7 | YES | - | YouTube channel-ID search via vidIQ youtube-stats pages for new 3D construction channels (RSS URLs blocked); no new Mohamed link to check today |
 
 ## 2 Dec 2026 — 6 links from Mohamed
 | # | Link | What it is | Did we find it first? |

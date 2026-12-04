@@ -1,43 +1,45 @@
 # GTA6 Uncovered + Hidden Build: lessons (rewritten daily by the learning task)
 
-Today (2026-12-03): YT GTA Shorts since 1 Dec: 0-1 views each (distribution off) | Hidden Build d001 1K YT views + 213 FB plays in ~1 day,
-lf001 long-form 0 views at 14 h | FB GTA 7d: Real Cost P1 298, $4.7B->highway 253, hotel 214; news 2-10 | TikTok not read (0-credit rule) |
-vidIQ: 21 completed, 20 scheduled to 8 Dec, 0 failed, 0 credits | 4 outlier cards (1 at 8/10 escalated: "What Went Wrong" failures) |
-10M-Shorts-views-to-keep-pay rule VERIFIED | found before Mohamed: YES (1) + Ricks Clips resurfaced (now covered) | IDEAS 239 lines.
+Today (2026-12-04): YT GTA Shorts since 1 Dec: 0-2 views each (4th day) | Hidden Build d001 1.3K YT, h001 falaj 639, lf001 long-form
+2 YT views in ~1 day | FB 14d: GTA reels 210-290, Hidden Build 190-198 each | TikTok not read (0-credit rule) | vidIQ 1-8 Dec:
+28 completed, 16 scheduled, 0 failed, 0 credits | 3 outlier cards (1 at 7/10 escalated: "Every Type of X Explained") |
+found before Mohamed: YES (1) | IDEAS 217 lines.
 
 ## Doing more of
-- Hidden Build: its FIRST Short (1K views in a day) already beats every GTA Short since 29 Nov. Feed it, not GTA.
-- Real Cost on FB: still the only GTA topic Facebook distributes (200-300 plays). One picturable object per reel.
-- Long-form hunting: today's best card is long-form (watch hours), which is what the verified YPP rules reward.
-- Dated hunt sources: Glock Media/NexLev monthly breakout list, revid format pages, OutlierKit, vidIQ youtube-stats, taletok.
+- Hidden Build on YouTube: d001 (1.3K) and h001 (639) are our only YT Shorts with real reach since 1 Dec. Our own drawings win.
+- Real Cost on FB: steady 200-290 plays per reel; Part 1/Part 2 pairs keep running to 8 Dec.
+- Long-form, but SEARCH-shaped: titles people type ("Every Type of Foundation Explained") instead of curiosity titles that need
+  the feed. lf001's 2 views say our long video had no search door.
+- Dated hunt sources: OutlierKit channel pages (dated, avg views), Branzly, Glock/NexLev, Khaleej Times for Gulf creators.
 
 ## Stop doing
-- GTA trailer-fact / news Shorts on YouTube: 0-1 views each since 1 Dec. After the queued batch, GTA = Real Cost on FB/TikTok only.
-- Counting Shorts as income: with 10M Shorts views/90 days required to keep Shorts pay, our Shorts are a trailer for long videos.
-- Stock-footage "how it's made": channels doing it are dying (Engineering World 597K subs, new uploads ~7K views).
-- Listicle sources with no dates (fliki, invideo, vidpros, autofeed). Any paid vidIQ call.
+- GTA trailer-fact / news Shorts on YouTube (0-2 views, 4 days). After the queued batch, GTA = Real Cost on FB/TikTok only.
+- "Comment COST" CTAs: 0 comments in 12 reels. Good: the 5-8 Dec queue already switched to "guess the price" questions; keep it.
+- Guessing YouTube channel stats from URLs we built ourselves: RSS/feed URLs are refused (needs a search result first).
+- Undated listicles (fliki, autonolab, vidpros) and any paid vidIQ call.
 
 ## Test next
-- "What Went Wrong" pilot: 1 long-form (Hyatt Regency walkways, 8-10 min, own diagrams) + 2 Shorts cut from it. Metric: 48 h views
-  and avg view duration vs lf001.
-- Hidden Build lf001: why 0 views at 14 h? Check title/thumbnail + whether YT shows it in search (needs the free YT Data API key).
-- 3 ball-head / Quiet Camel / Pravasi feelings tests still wait for Mohamed's YES - do not build them unasked.
+- Hidden Build long-form #2 = "Every Type of Foundation Explained in 10 Minutes" (6 types, prototype ready). Metric: YT search
+  impressions + views at 7 days vs lf001.
+- "What Went Wrong" pilot (Hyatt walkways) still waits; it can share the same long-form engine.
+- Free "stickman-video-director" Claude skill vs our PIL stickman before any Site Jokes batch.
+- lf001: add a search title/description (keywords in first line) - makers' job, not this run's.
 
 ## Biggest risk / opportunity
-- RISK: too many open YES-questions to Mohamed (Site Arabic, Malayalam how-built, ball-head, Pravasi, Quiet Camel, now failures).
-  The 12:15 check-in should ask him to RANK them, not answer six at once.
-- RISK: tragedy content can be flagged as "upsetting"; keep official findings, no gore, respectful titles.
-- OPPORTUNITY: failure explainers are the first format that is long-form, high-RPM, free to draw AND exactly Mohamed's profession.
+- RISK: still 7 open YES-questions to Mohamed (Site Arabic, Malayalam how-built, ball-head, Pravasi, Quiet Camel, What Went Wrong,
+  Site Jokes). Today's card deliberately needs NO yes. The 12:15 check-in should ask him to RANK, not answer each.
+- RISK: AI-slop backlash and false AI-flags on YouTube; our protection = real engineer numbers + "drawn and checked by a site QS".
+- OPPORTUNITY: Hidden Build Shorts (our drawings) reach where GTA does not, and search long-form gives them a place to send viewers.
 
-## Owner's critique (3 Dec)
-- Did we find anything before Mohamed today? YES: "What Went Wrong" construction failures (not in any link he sent).
-  But the proof is a niche-level stat (NexLev, anonymised channels) - no named channel with dated counts. Weaker than O1/O6.
-- The 20-minute hunt was mostly generic listicles again; Social Blade and an OutlierKit page were blocked/withdrawn. Only Glock
-  Media, revid and the youmind kit post had dated numbers. Malayalam hunt found nothing new (2nd day running).
-- Not done: money-mechanics hunt (DISCOVERY F2) beyond "safer alternative" affiliate ending; Trywithmark-style Claude documentaries
-  (2 Dec miss) still not studied - today's failure format is our answer to it, not a study of it.
-- Prototype is a static PIL frame; no voice, no motion. Facts on it are the textbook summary, not yet checked against the NBS report.
-- Instagram off. Nothing published, edited or deleted. 0 credits.
+## Owner's critique (4 Dec)
+- Did we find anything before Mohamed today? YES: "Every Type of X Explained" (Codist), not in any link he sent. But it is a
+  TITLE TEMPLATE proven on a tech channel, and the construction example is a 2024 video by a big creator - weaker than a young
+  construction channel with dated counts.
+- The 20-minute hunt again hit walls: Social Blade blocked, YouTube RSS URLs refused, two new 3D construction channels
+  (How It's Built 3D, BuildVision 3D) found but no counts. Explainer Chris / Eero Alvar still unverified after 5 days - drop them
+  unless a source with formats appears.
+- Malayalam hunt: nothing new for the 3rd day. Money-mechanics hunt: only "human-made" positioning; no new funnel studied.
+- Prototype is a static PIL frame, schematic only; no voice, no motion. Instagram off. Nothing published, edited or deleted. 0 credits.
 
 ## Daily log
 - 2026-11-23: seed. 001-003 old style live. YT 2,754. TikTok 0. IG insights expired.
@@ -51,3 +53,4 @@ vidIQ: 21 completed, 20 scheduled to 8 Dec, 0 failed, 0 credits | 4 outlier card
 - 2026-12-01: YT ~12,550 (+~150/day). New GTA Shorts 3-99 views. 0 failed, 12 scheduled. Malayalam how-it's-built gap found first (7/10).
 - 2026-12-02: YT Shorts ~12,330, new GTA 0-19. FB RC P1 298. Hidden Build launched. 0 failed, 8 scheduled. Ball-head 3D cartoon found first (7/10); 4 of Mohamed's 6 links were misses.
 - 2026-12-03: GTA YT Shorts 0-1 views since 1 Dec. Hidden Build d001 1K YT / 213 FB. 0 failed, 20 scheduled. 10M Shorts rule verified. "What Went Wrong" failures found first (8/10).
+- 2026-12-04: GTA YT Shorts 0-2 views (4th day). Hidden Build d001 1.3K, h001 639, lf001 2 YT views. 0 failed, 16 scheduled. "Every Type of X Explained" long-form found first (7/10).

@@ -1,5 +1,20 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-04 (daily learning run) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 7/10): "Every Type of X Explained in 10 Minutes" - long search videos for Hidden Build.**
+- Proof: Codist, a 1.8-year-old faceless channel, 21 long videos, avg ~131K views each; "Every Type of API Simply Explained in
+  9 Minutes!" = 1.1M (OutlierKit, 10 Oct). The same title works in construction (Practical Engineering's "Every Kind of Bridge").
+- Why it matters: lf001 got 2 YouTube views in a day because long videos need SEARCH, not the Shorts feed. People type
+  "types of foundation" every day. One drawing per type, numbered, 30-90 s each = cheap, free (our PIL + voice).
+- Our first topics: Every Type of Foundation; Every Crane on a Dubai Site; Every Building Contract (FIDIC Red/Yellow/Silver);
+  Every Concrete Defect. Not bridges (Practical Engineering owns that one).
+- Honest money note: watch-hours builder for YPP (8K hours from Feb 2027), not fast cash (Codist est. only $150-490/month).
+- Prototype: tools/samples/every_type_sample_2026-12-04.png (schematic, not to scale).
+- No new channel and no new yes needed: makers can use it as Hidden Build's next long-form title. Only ask: which list do you know best?
+**2. Tool:** a free Claude skill "stickman-video-director" (script -> stickman video) appeared - test it before building Site Jokes.
+Canva (already connected) can now make videos inside Claude, but costs Canva credits - not used.
+Found before you? Yes (none were in anything you sent).
+
 ## 2026-12-04 (discovery scout) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 7/10): "Site Jokes" - 10-second stickman joke skits on a Dubai construction site (English + Malayalam).**
 - Proof (your Reels feed tonight): RedStick, two stick figures + one punchline + huge yellow captions, AI-made:
