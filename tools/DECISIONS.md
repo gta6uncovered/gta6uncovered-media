@@ -21,3 +21,4 @@
 - 3 Dec 2026 (late): Windsor facebook_organic now shows BOTH Pages: Hidden Build 1546346745220652, GTA6 Uncovered 1471377252729945.
 - 4 Dec 2026: h002 barjeel APPROVED -> YouTube X5-PVS49m2w + FB reel, both public 6 Dec 17:00 UAE.
 - 4 Dec 2026: Mohamed on espeak robot voice: "it not understanding" -> REJECTED. Malayalam reels = Malayalam TEXT ON SCREEN + music, NO narration, until earning allows a paid natural voice.
+- 4 Dec 2026: b001 ice-in-concrete (first ball-head) APPROVED -> YT LKU5VmqT5l4 + FB 19 s cut, both public 7 Dec 17:00 UAE.
