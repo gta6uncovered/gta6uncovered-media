@@ -36,3 +36,22 @@
 | 5 | IG hadibuilds.ai (19.7K comments) | Claude as a full social team, Malayalam scripts, "Comment TEAM" DM funnel | NO - comment-to-DM funnel + Malayalam |
 | 6 | FB Faceless Launchpad | Ink Explainer: stick-figure ancient-human explainers, 10+ min, 44.7K subs, monetized, ~1M views/video | NO - long-form simple-animation history |
 Lesson: discovery is still Shorts-only. Add long-form outlier hunt (10+ min faceless explainers) and funnel/monetization mechanics to the nightly scan.
+
+## 6 Dec 2026 — 29 links from Mohamed
+Repeats of 2 Dec (already logged): Extreme Marketing fake-fail, Freedom Witj, Trywithmark, Faceless Launchpad Remotion, hadibuilds.ai.
+| Link | What it is | Found first? | Action |
+|---|---|---|---|
+| Hidden Home "hole in your yard -> bunker bathroom" (12.7K reactions, 1.1K shares) - Mohamed: "the way it's prepared is good" | 3D cutaway, step-by-step build, no talking head | Partly (Buildenza 3D construction 29 Nov) | Prototype a code-drawn 3D cutaway step-build for Hidden Build |
+| Diane Foster "house on a hillside" (4.5K) | PROBLEM -> FIX list in a 3D build (9 problems, 9 engineering fixes) | NO - new structure | New series "Problem -> Fix" (e.g. villa on sand, tower on soft rock) |
+| Bold Minds ships float (5.9K) / river tunnel (14.1K) "Build it, break it, fix it" | 3D engineering explainers = direct Hidden Build competitor | Partly | Study as benchmark |
+| Dummytested "how to build a mud house" (13.8K) | 3D animated DIY build | Partly | same lane |
+| Hollow's Bar "They sold us our tap water" (111K, 20K shares) | suited-animal insider/scam explainer | YES (3 Dec Quiet Camel, score 7) | raise priority |
+| weird.techy: free 30-language studio voice incl. Malayalam in Google AI Studio (Gemini TTS) | FREE Malayalam AI voice | NO - we missed it (we tested bing/Google Translate only) | test in Mohamed's Chrome |
+| Hard Knocks Media: Facebook paid us more than any platform in 5 yrs | money mechanic | Partly (our FB focus) | check FB Content Monetization eligibility path |
+| Alt Ordo black-soldier-fly reel + PDF guide sale | cheap digital-product funnel from reels | NO | idea: low-cost PDF/guide product |
+| Comment-keyword funnels (TEAM 20K comments, STUDIO 3.6K, DIRECTOR 1.9K, VOX, LANG) | comment-bait + DM delivery | Partly (2 Dec) | comment-keyword CTA on our reels (deliver in a pinned comment, no DM bot) |
+| Khadin Akbar 6 Claude agents | same as our pipeline + 5 hooks scored per script, lesson saved per reel | Mostly YES | add "5 hooks, score, pick" step |
+| therealbrianmark "film 3-7 hooks, test, post winner"; Steven Bartlett viral secret; Arturo Leduc posting routine | hook A/B testing | Partly | test 2 hooks per episode (FB vs YT) |
+| itabhirvn: open-source Higgsfield (FLUX/LTX/Wan) + 3 repos (video breakdown / voice clone / SFX) | tools | NO | "eyes" repo could let us break down reels; GPU models not usable here |
+| AbdulGafar opus animations; Faceless Launchpad "$97K/month"; Nolan Vance FacelessReels ad; Whatthe Funn founder skill; AI.Georg Seedance prompts; India Growth TRIBE v2; Apex Motions 3D web; Allen Butts | hype / tool ads / low fit | - | none |
+Lesson: our scans missed (1) the PROBLEM -> FIX 3D build structure and (2) a free Malayalam voice route via a browser tool (AI Studio) - we only tested command-line routes. Add "free tool that works in the browser" checks before saying a voice/tool is impossible.
