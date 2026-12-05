@@ -25,3 +25,4 @@
 - 6 Dec 2026: g002 coral fort APPROVED -> YT iacUt8NavOQ + FB 19 s cut (AI label on), both public 8 Dec 17:00 UAE.
 - 6 Dec 2026: Mohamed: links he sends are NOT for new video types. Purpose = (1) find the VIRAL FACTOR and put it into OUR existing videos, (2) learn new AI features/tricks. Factors -> PSYCHOLOGY.md 'FROM MOHAMED'S LINKS' (F1-F11); tricks -> tools/AI_TRICKS.md. Do not propose new series from his links unless he asks.
 - 6 Dec 2026 (update): Mohamed: links are ALSO for new best IDEAS (topics/angles worth copying into our series), not only viral factors + AI features. Log ideas from his links in tools/IDEAS.md with source. Download approved for AI Studio Malayalam voice tests.
+- 6 Dec 2026: AI Studio Gemini TTS tested -> needs paid API key + billing. Not used (no spending until earning). Malayalam stays text + music.
