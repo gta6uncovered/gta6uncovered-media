@@ -23,3 +23,4 @@
 - 4 Dec 2026: Mohamed on espeak robot voice: "it not understanding" -> REJECTED. Malayalam reels = Malayalam TEXT ON SCREEN + music, NO narration, until earning allows a paid natural voice.
 - 4 Dec 2026: b001 ice-in-concrete (first ball-head) APPROVED -> YT LKU5VmqT5l4 + FB 19 s cut, both public 7 Dec 17:00 UAE.
 - 6 Dec 2026: g002 coral fort APPROVED -> YT iacUt8NavOQ + FB 19 s cut (AI label on), both public 8 Dec 17:00 UAE.
+- 6 Dec 2026: Mohamed: links he sends are NOT for new video types. Purpose = (1) find the VIRAL FACTOR and put it into OUR existing videos, (2) learn new AI features/tricks. Factors -> PSYCHOLOGY.md 'FROM MOHAMED'S LINKS' (F1-F11); tricks -> tools/AI_TRICKS.md. Do not propose new series from his links unless he asks.
