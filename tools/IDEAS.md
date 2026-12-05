@@ -215,3 +215,54 @@ of the visible video, next = click the down chevron (1476,334).
   entry rules + activity requirement from 1 Feb 2027. Facebook: nothing after Creator Fast Track (Mar 2026).
 - Registry (video/animation/analytics/TTS): Stewdio, Picsart, Motion again; nothing new free.
 - vidIQ (free list): 28 completed + 16 scheduled 1-8 Dec, 0 failed, 0 credits spent today.
+
+## Discovery 2026-12-05 (nightly scout, read-only, Browser 2, ~21:00-21:40 UAE)
+Seen: FB Reels feed ~30 reels (the browser now acts as the Hidden Build Page; its feed = money/mindset/travel/stickman), TikTok For You ~18
+(lots of UAE ads + Quran clips; our own TikTok "picked-up guns" tip at 0 likes). FB video searches (8 terms): how it's built, satisfying build,
+business story animation, Malayalam AI video, Claude video, AI story series, Dubai explained, history explained animation (+ GTA 6).
+TikTok search skipped (CAPTCHA rule since 30 Nov). FB search low-signal again (mostly <2K or years old).
+### Card 1 - SCORE 7/10 - NEW (ESCALATED) - "Gulf List": numbered sketch-card listicles ("5 X that never run out of work") for UAE site careers
+- Proof (Reels feed tonight, all AI-made sketch/stickman slides, 5-8 numbered cards, one per idea): Finance Theory "8 Businesses That Could
+  Make You Rich in 2027" 16.9K / 185 / 3.2K shares (19%); Stash Stick "THESE BUSINESSES NEVER GO OUT OF DEMAND! 1. FOOD BUSINESSES"
+  13.1K / 102 / 1.4K (10.7%); Money Stick "5 assets that build long-term wealth" (count truncated). Reactions are modest; SHARE RATE is the signal
+  (lists get saved/forwarded). Same family as Crayon Capital (29 Nov) but the share-bait is the numbered LIST, not the story.
+- Our version: pravasi/site careers, drawn by us: "5 UAE site jobs that never run out of work" (MEP tech, scaffolder, surveyor, QS, HSE),
+  "5 certificates that raise a site salary in Dubai", "5 site jobs AI can't take". Malayalam line on every card = forwardable in WhatsApp groups.
+  Salary/visa numbers ONLY from a real source (MOHRE, recruiter reports) - placeholder until then.
+- Format: 1080x1920, cream paper, black pencil stick figures, one card per item (3-4 s each), 20-25 s total, big number title, yellow "why" strip.
+- Free? YES (PIL; prototype tools/samples/gulf_list_sample.py -> gulf_list_sample_2026-12-05.png) + Kokoro/Malayalam voice later.
+- RPM: careers/money ~$6-12 (est.) on YouTube; FB pays on shares/watch. Fit 9/10 (Mohamed lives this). Risk: stickman lane is flooding (see Card 3),
+  so the edge must be the SUBJECT (real Gulf site knowledge), not the drawing.
+- Score: proof 5 x free 9 x RPM 8 x fit 9 -> 7.
+### Card 2 - SCORE 6/10 - "Dubai 2040 explained" future-city explainers (Hidden Build topic, not a new format)
+- Royal Crest Vivek "Dubai 2040 Explained: Creek Tower, Air Taxis, 20-Min City" 13.5K / 61 / 1.2K shares (9%), 1 yr old, still surfacing first
+  in "Dubai explained". Dubai Beat "Dubai Transportation Explained" 6:22, small (165). Build Explained page (new competitor in our lane) posting
+  "41 floors up - the Petronas skybridge isn't fixed to either tower" 5 h ago, tiny counts.
+- For us: ONE future project per video (Creek Tower, Etihad Rail, Dubai Loop) as a Hidden Build object, our own drawing + one number. Not a list
+  of 6 (PSYCHOLOGY rule 9/10). Free yes. Fit 9.
+### Card 3 - SCORE 5/10 (WARNING, not a build) - Stickman shorts are now a sold "Claude skill" -> the lane is commoditising
+- Smart Money Tactics: "This channel is 3 weeks old. 63M views. 12 videos. Animated stickman shorts are blowing up... Download the skill, drop it
+  into Claude, type 'make prompt 7'" 232 reactions / 279 comments (comment > likes = keyword-DM funnel). Same night: Stick Wiser, Snarky Stick
+  (25.5K), Stash Stick, Money Stick, Stick Explainer (posting hourly), Stick Cartoon doing GTA 6. Also Louis Raillé "Comment FIVE" Claude-skills
+  list 3.7K / 1.8K comments.
+- Meaning: Site Jokes (4 Dec) and any stickman plan must win on SUBJECT (Gulf site life, Malayalam), not style. The 63M claim is unverified.
+  Money mechanic re-confirmed: "Comment WORD -> DM the skill" works for sellers of tools (it fails for our viewers, 0/14).
+### Card 4 - SCORE 4/10 - Malayalam Pixar-style AI vegetable dramas (multi-part)
+- Pachakkaritalks: "ULLICHAN VS KIZHANGESAN" Part 1/2 (onion in a mundu vs potato), "THE POLISHER" Part 3 THE END, "Swami Saranam" Part 1;
+  1-2 min, posts every 1-3 days, counts tiny in search (0-1). Other Malayalam AI page വാലില്ലാകഥകൾ "Kokkini" 1.6K.
+- Not free (needs image/video gen + Malayalam voice acting); proof weak. Watch only (Malayalam AI skits lane from 29 Nov).
+### Card 5 - SCORE 4/10 - Quran recitation shorts (TikTok For You)
+- "Quran || قرآن" 3.5M likes / 110.7K shares; "Quran Shorts" 353.1K / 60.5K shares (17%). Verse text over calm footage + recitation audio.
+- Huge shares but low RPM, reciter-audio rights, needs a respectful owner; fit not stated by Mohamed. Not proposed.
+### Seen, not makeable / low fit
+- FB: Japan travel (Takashi Aono) 972K / 29K shares; Nathan Klatt "Relatable" meme 397K / 29K; Lukabalar Negga "Mindset" 1.3M / 64K (not opened
+  visually); Keegan Jasper "always talk good about yourself" 336K / 19K; Ellerenard Edinburgh 181K / 11K; Power of Positivity (AI) 86.5K / 8.7K;
+  The Millionaires' Drop "make 2027 the one you never forget" 18.2K / 830 (year-end season); Cashflow Chevelle cars 81.4K. Search: JCVD fight
+  scenes ~500-600K (old), "ASMR satisfying build" bed 59.7K (2025).
+- TikTok: JoeHattab New Zealand 214.9K / 10.4K; "full funny" 20.2K / 13K shares (64%, not opened); UAE ads (Yas Island, Geely M9, Adobe).
+### GTA 6 hooks (separate list)
+- Stick Cartoon is already posting GTA 6 stickman reels -> our stickman GTA idea is not unique; use our cost cards instead.
+- "GTA 6 style real life" POV (Insta360 footage graded like GTA) is a live trend on FB search tonight -> hook: "Dubai Marina, GTA 6 style: what
+  this street would cost in Leonida" (our cost card over a public-domain/own map, no trailer footage).
+- Portuguese clip "GTA 6: ordered a car by app and it arrived upside down" -> app-economy angle: "GTA 6 phone apps vs real Dubai apps: what each costs".
+- Our TikTok "picked-up guns can't be owned" tip: 0 likes 0 comments while sitting first in our own For You -> TikTok reach for GTA tips still ~0.

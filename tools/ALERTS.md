@@ -1,5 +1,19 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-05 (discovery scout) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 7/10): "Gulf List" - numbered sketch-card lists about UAE site careers (English + Malayalam line).**
+- Proof (Reels feed tonight): AI sketch/stickman list reels get shared far more than liked: "8 Businesses That Could Make You Rich in 2027"
+  16.9K reactions / 3.2K shares (19%); "These businesses never go out of demand" 13.1K / 1.4K (11%). Lists get saved and forwarded.
+- Our version: "5 UAE site jobs that never run out of work", "5 certificates that raise a site salary", "5 site jobs AI can't take".
+  One drawn card per item, 20-25 s, Malayalam line on each card so it travels in WhatsApp groups. Free (our PIL drawings).
+- Honest notes: reaction counts are modest (13-17K); stickman pages are flooding (one seller claims a Claude stickman skill made a
+  3-week channel hit 63M views - unverified), so our edge is the SUBJECT, not the drawing. Salary numbers only from a real source.
+- Prototype: tools/samples/gulf_list_sample_2026-12-05.png (Malayalam line is a draft).
+- Needs your YES: try 2 Gulf List reels on Hidden Build? If yes: which 5 site jobs would YOU put on the first list?
+**2. Hidden Build topic (no yes needed):** "Dubai 2040" explainer still the top "Dubai explained" result (13.5K / 9% shares) -> one future
+project per video (Creek Tower, Etihad Rail), one drawing, one number.
+Found before you? Yes (none were in anything you sent).
+
 ## 2026-12-04 late (audience psychology run) - INSTRUCTIONS FOR THE MAKERS (no yes needed)
 **1. Hidden Build's first flop: the Dubai 1833 -> 2010 timeline got 1 Facebook play (0.9 s watched).** Its other 3 reels each got ~200.
 A list of 6 dates with Wikipedia facts = no single object, no own math. Same failure as GTA's $653B list.
