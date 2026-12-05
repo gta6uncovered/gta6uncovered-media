@@ -1,5 +1,21 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-05 (daily learning run) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 7/10): "Build to Sleep" - 2-3 hour calm construction-history videos to fall asleep to (YouTube long-form).**
+- Proof: Bedtime & Historian, a 1.3-year-old faceless channel: 143 videos, 113K subs, avg ~89.6K views per 2.5 h video
+  ("The First Crusade" 598K; OutlierKit 23 Oct, est. ad revenue ~$5-6K/month). The Sleepy Scientist (1.2 yr): avg ~52.7K,
+  "Quantum Physics, Explained Slowly" 1.1M. In the sleep niche, 11 of 19 big outliers came from channels under 1K subs.
+- Why it matters: from Feb 2027 YouTube needs 8,000 watch hours. One sleep video watched for an hour by 300 people = 300 hours;
+  our Shorts give almost none. Nobody tells construction stories this way.
+- Our version: "Fall asleep to the ENTIRE story of how Dubai was built" (then the Burj Khalifa, the pyramids, the Panama Canal).
+  12-15 chapters, one slow chalk drawing each, calm Kokoro voice, no music drops. Free (our PIL + voice + long engine).
+- Honest notes: OutlierKit's money numbers are estimates. YouTube's "repetitive content" rule means every video needs its own
+  drawings and research (a QS angle: cost, workers, what went wrong). Our only long video so far (lf001) got ~2 views, so this is a test.
+  YouTube only (Facebook won't pay for it).
+- Prototype: tools/samples/sleep_build_sample_2026-12-05.png (pile numbers marked "verify"; Malayalam line is a draft).
+- Needs your YES: one 2-hour "Fall asleep to how Dubai was built" on Hidden Build as the weekly long-form test?
+Found before you? Yes (not in anything you sent).
+
 ## 2026-12-05 (discovery scout) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 7/10): "Gulf List" - numbered sketch-card lists about UAE site careers (English + Malayalam line).**
 - Proof (Reels feed tonight): AI sketch/stickman list reels get shared far more than liked: "8 Businesses That Could Make You Rich in 2027"

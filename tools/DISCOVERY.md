@@ -21,7 +21,7 @@ C. OUTLIER CHANNEL HUNT (learning run, free): WebFetch public OutlierKit / Socia
    "faceless channel" + "subscribers" growth stories; find channels < 18 months old with avg >= 100K views/video.
    Best sources so far: branzly.com/youtube-insights/fastest-growing-faceless-youtube-channels (dated, created dates),
    outlierkit.com/channel/<handle> (age, avg views, earnings est.), taletok.io/blog/best-faceless-youtube-channels (created dates,
-   counts), creatordb.app/creatorstats/<handle> (last-60-day views = is the lane saturating?), glockmedia.com monthly "faceless niches breaking out" (NexLev data, dated), revid.ai/<format> pages (counts + dates). Social Blade fetches often fail.
+   counts), creatordb.app/creatorstats/<handle> (last-60-day views = is the lane saturating?), glockmedia.com monthly "faceless niches breaking out" (NexLev data, dated), revid.ai/<format> pages (counts + dates), outlierkit.com/resources/sleep-ambient-niche-audit + sleep channel pages (added 5 Dec). Social Blade fetches often fail.
 D. SCORE + ESCALATE. Each format card gets a score (views proof x can-make-free x RPM x fit). Score >= 7/10 -> ALERTS.md top
    + a free PROTOTYPE frame/clip made within 24 h (like tools/samples/crayon_sample.py) -> shown in the next 12:15 check-in.
 E. SCOREBOARD tools/MISSES.md: every link Mohamed sends is checked against our logs: "seen before him?" yes/no.

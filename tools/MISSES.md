@@ -24,6 +24,7 @@
 | 4 Dec night (scout) | - (found by us) 10 s stickman joke skits (RedStick 612K / 31K shares) -> Site Jokes, score 7; ball-head feelings re-confirmed (3.8M) | YES | - | new term: "stickman funny story"; Malayalam Google Flow tutorials multiplying (watch) |
 | 4 Dec (learning run) | - (found by us first) "Every Type of X Explained in N Minutes" long-form (Codist avg ~131K, 1.1M top) -> score 7 | YES | - | YouTube channel-ID search via vidIQ youtube-stats pages for new 3D construction channels (RSS URLs blocked); no new Mohamed link to check today |
 | 5 Dec night (scout) | - (found by us) numbered sketch-card list reels (19% shares) -> "Gulf List" site careers, score 7; stickman lane flooding (Claude skill sellers) | YES | - | new terms for rotation: "jobs that never run out", "business ideas 2027", "future Dubai" |
+| 5 Dec (learning run) | - (found by us first) sleep-history long-form (Bedtime & Historian 1.3 yr, avg ~89.6K per 2.5 h video) -> "Build to Sleep", score 7 | YES | - | OutlierKit sleep/ambient pages added as a hunt source; no new Mohamed link to check today; no earlier Mohamed format re-surfaced |
 
 ## 2 Dec 2026 — 6 links from Mohamed
 | # | Link | What it is | Did we find it first? |
