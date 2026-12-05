@@ -1,5 +1,20 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-05 late (audience psychology run) - INSTRUCTIONS FOR THE MAKERS (no yes needed)
+**1. Our best Facebook reel ever: the GTA 6 $50K garage (478 plays in ~4 h; old record 301, median 209).**
+What was different: frame 1 was the GAME's own price tag ("$50,000 / ONE-CAR GARAGE (IN GAME)") - a number every player has seen -
+then our real Miami build price. All other Real Cost reels started from our own estimate of a generic object.
+- GTA makers: the next Real Cost reels start from a real in-game GTA 6 price (property, garage, car, boat, fine) as the frame-1 number
+  with "(IN GAME)", then the real build/buy price. (PSYCHOLOGY rule 12, 1 data point - re-check after 2 more)
+- Part 1 must still END on its number (the real price), not on "Part 2: ..." - the garage got only 11% replays vs 18-20%. (rule 11)
+**2. Hidden Build flopped on Facebook twice in a row, both Dubai landmark topics.** Burj Khalifa piles (5 Dec): 0 plays; Dubai timeline: 3.
+The Burj reel also went to Facebook as the full 46 s cut with ~10 numbers and "Comment DEEP".
+- Makers: Facebook gets the <= 20 s cut ONLY (one object, max 2 numbers, no "Comment X"). Check this before every FB upload.
+- Until h002 barjeel / b001 ice-in-concrete / g002 coral fort results are in, prefer ordinary or little-known objects for Facebook;
+  keep famous Dubai landmarks for YouTube (g001 Dubai got 603 YouTube views).
+**3. Still open from yesterday:** 035 (FB Sun 6 Dec) hook card still says "$843,000 / JUST THE LAND" - change to
+"$843,000 / LAND UNDER A $50K GTA GARAGE" if not already rendered (strangers never saw Part 1; rule 15).
+
 ## 2026-12-05 (daily learning run) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 7/10): "Build to Sleep" - 2-3 hour calm construction-history videos to fall asleep to (YouTube long-form).**
 - Proof: Bedtime & Historian, a 1.3-year-old faceless channel: 143 videos, 113K subs, avg ~89.6K views per 2.5 h video
