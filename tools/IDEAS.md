@@ -208,3 +208,58 @@ TikTok search skipped (CAPTCHA rule since 30 Nov). FB search low-signal again (m
   slideshows; AI personas posing as human experts can't monetize) and the Feb 2027 YPP rules. Facebook: no change found.
 - Registry (video/animation/TTS/analytics): Stewdio, Picsart, Motion again; nothing new free.
 - vidIQ (free list, 2-12 Dec window): 28 completed, 12 scheduled, 0 failed. 0 credits spent.
+
+## Discovery 2026-12-06 (night scout, read-only, Mohamed's Chrome; FB Reels feed 25 reels, TikTok For You 16 videos)
+Search terms tonight (FB video search; TikTok search skipped - CAPTCHA rule from 30 Nov): stickman explained, satisfying build,
+Malayalam AI video, money explained, how it works 3D animation, Google Flow AI video, Dubai, GTA 6. (+1 lookup: Stick Mash post date.)
+FB search again low-signal (old/small posts); the Reels FEED gave every strong card tonight.
+
+### D1 - SCORE 7/10 - ESCALATED - "How to Look Busy on Site": stickman worker comedy over a lit pseudo-3D workplace
+- Proof: Stick Mash (FB), "How to Look Busy at Work" - 374.7K reactions / 10.4K comments / 29K shares (7.7%), posted 12 Sep 2026,
+  still served in Reels 6 Dec (~3 months of tail). Stickman (white head, hard hat, orange vest) walking through a realistic 3D factory,
+  black top caption box, #relatable #humor. A low-effort AI copy (Cinta dan Kesetiaan, prison-escape stickman) had 6 likes = the style
+  alone doesn't carry it; the RELATABLE WORK GAG does.
+- Format: 9:16, 15-30 s, flat stickman composited over a shaded perspective background, top black caption, step-by-step gag beats, music + SFX, no voice.
+- Free? YES: PIL now (tools/samples/busy_on_site_sample.py -> busy_on_site_sample_2026-12-06.png); Blender (pip bpy) can render the
+  background plate once and reuse with different camera angles; stickman animated in PIL/Remotion.
+- RPM: comedy/relatable ~ low-mid (FB Reels payouts; YT Shorts low). Shares 7.7% = strong organic reach.
+- Fit 9/10: Mohamed lives this (site engineer / QS gags: "carry a drawing and walk fast", "point at the slab and frown", "phone to ear
+  when the consultant walks past"). Upgrade of our 4 Dec "Site Jokes" (RedStick, score 7) - same lane, better look, second proof.
+- Score: proof 8 x free 8 x RPM 5 x fit 9 -> 7.
+### D2 - SCORE 6/10 - "99% vs 1%" white-line split comparison (minimal stickman on black)
+- Simply Animated (FB): "Only 1% of people achieve success" - 287K reactions / 2K comments / 19K shares (6.6%). Left half "99% of people"
+  partying at the Eiffel Tower, right half "1%" at a desk at night. White line art on black, one split screen, music only.
+- Free YES (PIL line art, the easiest format we have seen). RPM low (motivation). Fit 6: "99% of engineers vs 1%", "99% of expats vs 1%
+  (send money home / invest)". Motivation lane is crowded. Score 6 - cheap test inside Site Jokes/Pravasi feelings, not a new page.
+### D3 - SCORE 5/10 - Business-advice stickman cards (lane saturating)
+- Money Stick 40.8K / 4.1K shares (10%, AI label) "Thinking about starting a business?"; The Xplainer 36.5K / 3.9K (10.7%)
+  "5 things before starting a business"; CashMind "7 ways to get rich" 13.6K / 1.6K (12%, AI label); Grow Rise flat-illustration
+  "Don't buy fish" 19.4K / 1.8K (9%). Shares stay ~10% but reactions are falling and 4 copies in 25 reels = flooding (as 5 Dec).
+- Free YES; RPM mid (finance); fit 5. Score 5 - do not enter unless with a Gulf/QS twist ("Gulf List", 5 Dec).
+### D4 - SCORE 5/10 - AI "genius DIY build" (fake-real AI video of a man building something clever)
+- Alex Demuner (FB, AI label): "This guy had a genius idea when he drilled these PVC pipes" - 599K / 5.9K / 56K shares (9.3%).
+- Free? PARTLY (needs AI video credits; Google Flow/Veo). Integrity risk (looks real, labelled AI). Fit 6 (building). Score 5.
+### D5 - SCORE 4/10 - AI old-millionaire persona advice
+- Walt Ashford (FB, AI label): rich old man in a car, "5 businesses Americans can't live without when the economy crashes" -
+  242K / 2.3K / 12K (5%). AI persona posing as a human expert = YouTube won't monetize (July 2026 rule); deceptive. Score 4, avoid.
+### D6 - SCORE 4/10 - 2D cartoon car culture (Desenhoturbo "Astra or Civic?" 1.1M / 6.5K / 22K) - hand-drawn, low fit. Score 4.
+### D7 - SCORE 3/10 - mood/aesthetic clips (TikTok: private jet in fog 1.7M / 122K shares; night sea 2.2M / 186K shares;
+  AI desert panther + Bugatti "this is ai." 61K / 8K saves / 5.3K shares). Huge shares, no words, no monetizable angle. Score 3.
+### Notes (no card)
+- Numbered list over a face (Kienobi "Learn these skills for camera presence") 27.5K / 5.2K shares = 19% shares: list-cards keep the
+  highest share rate we see (supports 5 Dec "Gulf List").
+- Hollow's Bar (suited animals) now cuts its own podcast + cartoon into split reels (43K / 5.3K, 12%) - Quiet Camel lane still alive.
+- Malayalam AI: വാലില്ലാകഥകൾ = AI bird-family Kerala-home serial at "Part 59" (1.6K / 724 per part): small but a long-running
+  Malayalam AI soap = the recurring-character serial works even at small scale. Google Flow Malayalam tutorials keep multiplying (EduArts Tech 29 Nov).
+- Long-form on FACEBOOK: Stick Explainer posts 9-min "Every Famous Bet Explained ... Every X Explained Episode 6" natively on FB
+  (supports 4 Dec Codist card); Beyonder "ENTIRE 10,000-year history of money" (29 Nov).
+- Money mechanic: GTA 6 clips tagged #vugolapartner #clipping (Vugola) = paid clipping program for GTA 6 content -> check terms (no sign-up without Mohamed).
+- Survival/self-sufficiency (Self-Sufficient Backyard 109K / 8.3K, real footage) - not makeable free.
+
+### GTA 6 hooks (from FB "GTA 6" search, 6 Dec - all fresh, small counts)
+- "GTA 6 runs at 30 FPS - why not 60? PS5 vs PS5 Pro" (Miletto, Digital Foundry angle) -> our cost card: "What 60 FPS would cost: the PS5 Pro upgrade in AED".
+- "Hidden car controls almost nobody knows (DualSense)" (Nawfel) -> "hidden" + list format works; ours: "hidden costs in Leonida nobody notices".
+- "First-person glitch still working after the patch" -> patch/glitch news has a search door.
+- "What if the cops did the robbing for you?" (Kalokohan group) -> what-if gags; ours: "What if Jason had to pay Dubai rent?".
+- "I'll renovate my parents' house with GTA 6" (Vugola clipping) -> real-life renovation cost vs in-game = our Real Cost lane exactly.
+- "Flying over Florida at night with Lucia" -> night aerial of Vice City; ours: "Vice City skyline vs Dubai skyline: what each tower cost".

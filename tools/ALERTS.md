@@ -1,5 +1,17 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-06 (night discovery scout) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 7/10): "How to Look Busy on Site" - stickman site worker comedy over a lit 3D-looking site.**
+- Proof: Stick Mash's "How to Look Busy at Work" (stickman in hard hat + orange vest walking through a realistic factory):
+  374.7K reactions, 29K shares (7.7%), posted 12 Sep and still pushed in Reels 3 months later.
+- Why it matters: this is our 4 Dec "Site Jokes" lane with a second, bigger proof and a better look. The gag is pure site life,
+  which Mohamed knows better than any of these creators ("carry a drawing and walk fast", "frown at the slab", "phone on ear when the consultant passes").
+- Our version: one gag per reel, 15-30 s, 3-4 steps, top black caption + Malayalam line, music + SFX, no voice. Free (PIL now, Blender background later).
+- Honest notes: the AI copies of the same style get almost nothing (6 likes seen tonight) - the joke must be real. Comedy pays less than explainers.
+- Prototype: tools/samples/busy_on_site_sample_2026-12-06.png (Malayalam line is a draft - please check the wording).
+- Needs Mohamed: 3-5 real "looking busy on site" gags from his own experience; yes/no to testing it on Hidden Build or a new page.
+**Also seen:** GTA 6 clips tagged #vugolapartner (Vugola paid clipping) - a paid-clipping route for GTA content; we did NOT sign up. Tell us if you want terms checked.
+
 ## 2026-12-05 late (audience psychology run) - INSTRUCTIONS FOR THE MAKERS (no yes needed)
 **1. Our best Facebook reel ever: the GTA 6 $50K garage (478 plays in ~4 h; old record 301, median 209).**
 What was different: frame 1 was the GAME's own price tag ("$50,000 / ONE-CAR GARAGE (IN GAME)") - a number every player has seen -
