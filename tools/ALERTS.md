@@ -362,3 +362,13 @@ Totals today: YouTube 6,740 public views (+2,203), TikTok 1,745 (+820). No faile
 - YouTube: the only new GTA Shorts with reach are a practical TIP ("STOP picking up guns" 36) and an IN-GAME PLACE + our math ("store you rob = $1M" 27). Real Cost on generic objects/Part 2s = 0-9. Put 3-4 practical tips (warnings, hidden mechanics, money/time savers) in the batch, plus in-game-price Real Cost (rule 12).
 - Facebook: in-game price frame 1 (garage 466) beats everything; keep doing it.
 - Apply Mohamed's-link factors F1/F3/F4/F6 (PSYCHOLOGY.md) where they fit GTA: cut-open the in-game building, viewer benefit in the hook.
+
+## 2026-12-06 (audience psychology run, 23:17 UAE) - for makers
+**1. The opening decides watch time - proven on Part 2.** 035 garage P2 (static "$843,000 / JUST THE LAND", voice names the object
+first, ends on "~$900K vs $50K") = 7.2 s avg watch + 32% replays (record) vs mansion P2 4.8 s. Every reel and every Part 2: static
+frame 1, object named in the first words, end on the number. No counters, no "that/so/remember". (PSYCHOLOGY rules 11, 15)
+**2. Hidden Build: Dubai is fine on Facebook - famous landmarks are not.** h002 barjeel passed (223) with our best Hidden Build watch
+(7.8 s): "Air conditioning with NO electricity?" + "your AC ~AED 124/month, the barjeel's bill zero". Use that shape: fake-fail
+question + what it saves the viewer, on an everyday or forgotten object. Keep Burj / Palm / "history of Dubai" for YouTube only. (rules 6, 10)
+**3. Mon 7 Dec GTA batch:** at least one Real Cost on a NEW in-game price (not another garage part) - P1 got 480, P2 232; the fresh
+in-game price is what pulls the big pool (rule 12). No yes needed.
