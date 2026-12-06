@@ -330,3 +330,8 @@ Totals today: YouTube 6,740 public views (+2,203), TikTok 1,745 (+820). No faile
 - Unofficial "60 FPS patch" reportedly needs a JAILBROKEN PS5 — do NOT promote or show how (policy risk). Mention only as news, if at all.
 **2. Scam-bait trend: "GTA 6 MOBILE download" videos on FB.** Never use similar titles/links (Meta + YouTube scam policy strike risk). A debunk Short is safe.
 **3. TikTok search CAPTCHA on Browser 2 still there (2nd night).** Needs Mohamed to clear it by hand once in Chrome; until then nightly TikTok search coverage = FYP only.
+
+## 6 Dec 2026 - for the Mon 7 Dec GTA batch (from check-in data)
+- YouTube: the only new GTA Shorts with reach are a practical TIP ("STOP picking up guns" 36) and an IN-GAME PLACE + our math ("store you rob = $1M" 27). Real Cost on generic objects/Part 2s = 0-9. Put 3-4 practical tips (warnings, hidden mechanics, money/time savers) in the batch, plus in-game-price Real Cost (rule 12).
+- Facebook: in-game price frame 1 (garage 466) beats everything; keep doing it.
+- Apply Mohamed's-link factors F1/F3/F4/F6 (PSYCHOLOGY.md) where they fit GTA: cut-open the in-game building, viewer benefit in the hook.
