@@ -1,5 +1,20 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-06 (daily learning run) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 7/10): "Secret Build" - wordless 1-minute build timelapses of a hidden room / tiny house, with OUR live cost counter.**
+- Proof: BunkerCore, a YouTube channel only 7 months old (joined 26 Apr 2026): 684K subscribers, 403M views from 136 Shorts,
+  +268K subscribers in the last 28 days, median 470K views per Short, top "Build of tinyhouse in the ditch by the road" ~55M (vidIQ public page, 3 Dec).
+  It is the same lane as the Hidden Home bunker reel you sent today ("the way it's prepared is good").
+- Why it matters: fastest-growing construction channel we have found. It's construction, so it's your subject. The leaders show NO
+  numbers. We add a QS cost counter ("STEP 4/7 BLOCK WALLS - AED 18,400 so far"), and the end asks "would you build it?".
+- Our version: a majlis room under a villa yard, a rooftop room, a desert tiny house, a water-tank room. 45-60 s, no voice, music + SFX, cost counter.
+- Honest notes: the leaders look AI-made (YouTube/Meta originality risk; our real rates are what makes ours original). Shorts pay very
+  little (~$6K/28 days on ~175M views), so this is for REACH and subscribers for Hidden Build, not ad money. Code-drawn layers are free but look
+  less real. The realistic look needs Google Flow clips through your Chrome (free tier, ~2-3 a day).
+- Prototype: tools/samples/secret_build_sample_2026-12-06.png (cost numbers are placeholders - need your Dubai rates).
+- Needs your YES: test 2 "Secret Build" Shorts on Hidden Build (code-drawn first)? If yes: what would a 3x4 m block room under a villa yard really cost in Dubai today?
+Found before you? Partly. You sent the Hidden Home bunker reel today. We found the channel (BunkerCore) and its numbers ourselves.
+
 ## 2026-12-06 (night discovery scout) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 7/10): "How to Look Busy on Site" - stickman site worker comedy over a lit 3D-looking site.**
 - Proof: Stick Mash's "How to Look Busy at Work" (stickman in hard hat + orange vest walking through a realistic factory):
