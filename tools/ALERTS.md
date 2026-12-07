@@ -383,3 +383,7 @@ frame 1, object named in the first words, end on the number. No counters, no "th
 question + what it saves the viewer, on an everyday or forgotten object. Keep Burj / Palm / "history of Dubai" for YouTube only. (rules 6, 10)
 **3. Mon 7 Dec GTA batch:** at least one Real Cost on a NEW in-game price (not another garage part) - P1 got 480, P2 232; the fresh
 in-game price is what pulls the big pool (rule 12). No yes needed.
+
+## 7 Dec 2026 - Mohamed said NO to stopping GTA YouTube: "find a way to get views and viral"
+Batch makers: follow tools/GTA_YT_RESCUE.md from the Thu 10 Dec batch: 0% trailer footage (Hidden Build-style drawings), 50% help/warning topics with search-phrase titles, 2 Shorts per batch uploaded via YouTube Studio in Chrome (upload-route test), and add 1-2 "GTA 6 vs real engineering" crossover Shorts. Game Awards results Short on Fri 11 Dec (approved).
+Corrections posted 7 Dec as comments (FB 032 + 035 reels, YT 032 pLCMCm81_BU, 035 HeH6kTlJApo, L02 XDfz1zqj8YM). YouTube pinning needs phone verification (Mohamed). Titles still say $50K: leave (changing titles of live Shorts can reset tests).
