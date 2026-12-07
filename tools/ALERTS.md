@@ -399,3 +399,17 @@ in-game price is what pulls the big pool (rule 12). No yes needed.
 ## 7 Dec 2026 - Mohamed said NO to stopping GTA YouTube: "find a way to get views and viral"
 Batch makers: follow tools/GTA_YT_RESCUE.md from the Thu 10 Dec batch: 0% trailer footage (Hidden Build-style drawings), 50% help/warning topics with search-phrase titles, 2 Shorts per batch uploaded via YouTube Studio in Chrome (upload-route test), and add 1-2 "GTA 6 vs real engineering" crossover Shorts. Game Awards results Short on Fri 11 Dec (approved).
 Corrections posted 7 Dec as comments (FB 032 + 035 reels, YT 032 pLCMCm81_BU, 035 HeH6kTlJApo, L02 XDfz1zqj8YM). YouTube pinning needs phone verification (Mohamed). Titles still say $50K: leave (changing titles of live Shorts can reset tests).
+
+## 2026-12-07 (audience psychology run, 23:17 UAE) - for makers
+**1. Hidden Build FB: do not name the Burj Khalifa (interim, until b002 result).** b001 ice-in-concrete = 0 plays ~6 h after posting.
+2 of 2 reels that name the Burj (d002, b001) got 0-1 plays; none of the 4 passers (198-230) name it. Until b002 crane (9 Dec) shows
+whether it is the Burj or the new ball-head style: no Burj / Palm / Museum of the Future in Hidden Build FACEBOOK scripts, captions
+or hashtags. YouTube cuts may keep them. b002 and d003 already comply - do not add them. (PSYCHOLOGY rule 10)
+**2. News numbers only as objects.** Same subject, opposite result: "sold 32.5M" = 5 plays; 038 "57M copies = 2,150 mansions" = 305 in
+~4 h. Any GTA news number (sales, Online price rumour $39.99, Guinness record) goes out only converted into ONE object we already
+priced. (rules 9, 10)
+**3. GTA topics players are talking about this week (VGTimes 3-7 Dec):** instant wanted-level escape, delivering Randy's cars without
+driving, luring police into bandit camps with C4, barge car park, can't rent hotel rooms, mystery bank-app charges, $0.99 map poster
+with costly shipping. ~90% of players have not finished the story -> tips and "did you know" beat ending/lore. Good fits for the
+help/warning Shorts in GTA_YT_RESCUE.md; verify each trick in 2 sources and never show jailbreak/PC-port piracy.
+**4. Two sources for every in-game price** before it goes on frame 1 (032/035 said $50K; real $40K). (rule 12)
