@@ -27,3 +27,8 @@
 - 6 Dec 2026 (update): Mohamed: links are ALSO for new best IDEAS (topics/angles worth copying into our series), not only viral factors + AI features. Log ideas from his links in tools/IDEAS.md with source. Download approved for AI Studio Malayalam voice tests.
 - 6 Dec 2026: AI Studio Gemini TTS tested -> needs paid API key + billing. Not used (no spending until earning). Malayalam stays text + music.
 - 7 Dec 2026: b002 crane APPROVED -> YT Fo-2lAu2_zY + FB 18 s cut, both public 9 Dec 17:00 UAE.
+- 7 Dec 2026: Mohamed: "1 approve, 2 yes, 3 No, find a way to get views and viral, 4 yes".
+  - Batch 044-052 APPROVED -> TT+FB all scheduled 7 Dec; YT 044-046 published 7 Dec; plan file yt_publish_plan_2026-12-07.md.
+  - $40K garage correction: pin on 032/035 (FB + YT) and L02. 
+  - Kill rule REJECTED: keep GTA on YouTube. Instead FIND A WAY to get GTA YouTube views/viral (plan in tools/GTA_YT_RESCUE.md).
+  - Game Awards same-day results Short Fri 11 Dec: YES (TikTok + Facebook; YouTube too if quota allows). Fri check-in makes it.
