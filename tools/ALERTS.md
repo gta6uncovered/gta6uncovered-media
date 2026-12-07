@@ -1,5 +1,17 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-07 (night discovery scout) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 7/10): "Payment Chain" - flat stickman "who works vs who gets paid" machine, on a Dubai site.**
+- Proof: MR Ali Stickman's "The employee sweats, the boss counts the coins!" (employee turns a wheel, a rope lifts coins to the
+  manager and the boss): 1.1M reactions, 8K comments, 45K shares, pushed in the Page's Reels feed tonight.
+- Why it matters: one simple picture with 1M+ proof, and the SITE version is Mohamed's QS work: retention, pay-when-paid,
+  variations, back-to-back payments, final account. We have not seen anyone draw the construction payment chain.
+- Our version: building cutaway, labourer cranks on the ground floor, money rises past subcontractor and main contractor to
+  the developer, the QS holds the 5% retention. One money fact per reel, 10-20 s, music + SFX, English caption + Malayalam line.
+- Free: YES (PIL / our engine). Prototype: tools/samples/payment_chain_sample_2026-12-07.png (no real rates shown; Malayalam line is a draft).
+- Honest notes: comedy/work pays less than explainers; keep it factual and funny (no named companies, no "bosses are evil").
+- Needs Mohamed: yes/no to 2 test reels on Hidden Build, and 3-5 real payment-chain truths he can stand behind.
+
 ## 2026-12-07 (Monday GTA batch) - 9 Shorts ready + 1 correction + 2 yes/no
 **1. Batch 044-052 is drafted (Wed 9 - Fri 11 Dec), not published.** Details: tools/BATCH_NOTE.md. Trailer footage cut to 15-39% per Short
 (own blueprint graphics instead), 3 gameplay tips, 4 own-math Facebook reels. YouTube plan: 3 uploads Mon, Tue, Wed.

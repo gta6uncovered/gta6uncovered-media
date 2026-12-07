@@ -27,6 +27,7 @@
 | 5 Dec (learning run) | - (found by us first) sleep-history long-form (Bedtime & Historian 1.3 yr, avg ~89.6K per 2.5 h video) -> "Build to Sleep", score 7 | YES | - | OutlierKit sleep/ambient pages added as a hunt source; no new Mohamed link to check today; no earlier Mohamed format re-surfaced |
 | 6 Dec night (scout) | - (found by us) stickman site-worker comedy on 3D-look background (Stick Mash 374.7K / 29K shares) -> "How to Look Busy on Site", score 7 | YES | - | FB search low-signal again (8 terms, nothing >= 100K); feed gave every card. Next rotation: "relatable work humor", "site engineer life", "stickman funny story" |
 | 6 Dec (learning run) | re-check: Hidden Home bunker build (Mohamed 6 Dec) surfaced again as BunkerCore (7 months old, 684K subs, 403M views) -> "Secret Build", score 7 | now covered (channel + numbers found by us; the format came from Mohamed first) | - | vidIQ youtube-stats channel pages via WebSearch "vidiq youtube-stats <format>" = best dated source today |
+| 7 Dec night (scout) | - (found by us) flat stickman "hierarchy machine" (MR Ali Stickman 1.1M / 45K shares) -> "Payment Chain" QS money reels, score 7 | YES | - | FB search low-signal 9/9 terms again; feed gave every card. New terms: "who gets paid", "cutaway how it's done", "payment chain" |
 
 ## 2 Dec 2026 — 6 links from Mohamed
 | # | Link | What it is | Did we find it first? |

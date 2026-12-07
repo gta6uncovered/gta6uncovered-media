@@ -185,3 +185,50 @@ FB search again low-signal (old/small posts); the Reels FEED gave every strong c
   "Remotion to HyperFrames" + "media-use" skills on skills-hub (free) - nothing we lack. Registry: Stewdio, HyperFrames by HeyGen, Picsart,
   Motion, Moda - same as before.
 - vidIQ (free list, 3-14 Dec): 28 completed, 8 scheduled, 0 failed. Balance 5 credits; 0 spent.
+
+## Discovery 2026-12-07 (night scout, read-only, Page's Chrome)
+Sources: FB Reels feed (29 reels), TikTok For You (~22 videos, low signal, no CAPTCHA on the feed), FB video search x 9 terms:
+"site engineer life", "cutaway animation how it works", "relatable work humor animation", "3D animation engineering explained",
+"AI story series part", "money explained animation", "Malayalam AI video", "satisfying build timelapse", "GTA 6".
+TikTok search skipped (CAPTCHA history). FB search low-signal again: every strong card came from the Reels feed.
+Note: reel post dates are not shown in the Reels viewer; ages are unknown unless stated.
+
+### D1 - SCORE 7/10 - NEW (ESCALATED) - "Payment Chain": flat 2D stickman "hierarchy machine" (who works vs who gets the money)
+- Proof: MR Ali Stickman (FB, AI label) "The employee sweats, the boss counts the coins!" - 1.1M reactions / 8K comments / 45K shares (4.1%).
+  Flat office cartoon: employee turns a wheel, a rope lifts coins to the manager and the boss, who counts them. One visual metaphor, no voice, 1 caption.
+- Format: 10-20 s, one static set + 2-3 moving parts (wheel, rope, coins), white round-head stickmen with role labels, bottom caption, music + SFX.
+- Free? YES (PIL frames / our engine; Blender not needed). RPM: low-mid (work/money comedy; higher if it leads to money explainers).
+- Fit 9: construction payment chain is Mohamed's QS core (retention, pay-when-paid, variations, back-to-back, final account). Nobody we
+  have seen draws the SITE money chain; the office version already has 1M+ proof. Score: proof 9 x free 9 x RPM 5 x fit 9 -> 7.
+- Prototype: samples/payment_chain_sample_2026-12-07.png (building cutaway: labourer cranks, money rises to developer, QS holds 5% retention).
+- Risk: "boss bad / worker good" can read as bitter; keep it factual and funny, no named companies.
+### D2 - SCORE 6/10 - 3D cutaway "how it's done" in a non-construction niche (gardening)
+- Cut Open (FB) "Potatoes with no digging, just a pile of hay" - 28.3K / 423 / 4.5K shares (16%). Clean low-poly 3D cutaway of soil layers,
+  bold top label "NO DIGGING", word-by-word captions. Shows the cutaway style travels to any "how it works" topic and earns high shares.
+- Free PARTLY (Blender pip bpy). Supports Hidden Build's cutaway style; topic outside Mohamed's fit -> 6. No new channel needed.
+### D3 - SCORE 6/10 - Bilingual "learn English" phrase reels (high share rate)
+- bright0gioitienganh (FB, Vietnamese learner page, Shopee affiliate) "If you can't find true love." - 225K / 2.9K / 43K shares (19%).
+- Re-confirms 1 Dec "Dubai Site Arabic" (language cards keep the highest share rate). Money mechanic: affiliate book link (Shopee). Score 6.
+### D4 - SCORE 5/10 - Cartoon animated over someone else's credited funny audio
+- whatthefun animation (FB, verified) "Work-life chaos" animating HRManifesto audio (credited "AC") - 94.5K / 993 / 7K (7.4%), 6 Oct.
+- Free PARTLY (needs permission/credit for audio; our own voice would be safer). Office humor, fit 6. Score 5.
+### D5 - SCORE 5/10 - AI quote/poetry reels
+- Whisprs (FB, AI label) "Be happy in what you have" - 492K / 2.4K / 49K shares (10%). Short sad quote over moody AI visuals.
+- Free PARTLY (PIL text over our own images). Low RPM. Malayalam pravasi-quote version = overlaps Pravasi feelings (3 Dec). Score 5.
+### D6 - SCORE 4/10 - AI anime outdoor cooking ASMR (Gentle Days Studio, AI label) "Stone-Grilled Stuffed Squid" 894K / 1K / 7.7K.
+- Needs AI video credits; no fit. Score 4.
+### D7 - SCORE 3/10 - AI eye-candy: "This Bird Looks Too Beautiful to Be Real" (Hey Chuchu 0.2, AI) 5.1M / 49.2K / 268K shares;
+  cozy rain room (Zohra Stacey) 357K / 18K; TikTok highjack luxury/money edit 1.4M likes / 163K saves / 83K shares. Huge but no fit, not free. Score 3.
+### Notes (no card)
+- Homestead993 "Three Sisters planting" 173K / 10K (5.8%) -> linktree to a paid backyard guide = reel -> e-book funnel again (as 6 Dec Alt Ordo).
+- Stickman lane still crowded: Anglais facile 01 stickman joke 25.5K / 2.1K; StickMania (AI) daily posts ~1 reaction; Unethical.stickmansjr
+  (Flipkart affiliate) 5.3K / 751. The concept (real joke / real truth) matters more than the stickman style.
+- Engineering Explained "flat four engine" 69.9K / 65K shares (old, 2018) - mechanical explainers get massive shares on FB.
+- Malayalam AI serials: വാലില്ലാകഥകൾ now "കിങ്ങിണി" new serial (5-10 reactions); Cini magic "Episode 30" Malayalam AI romance (50). Still tiny.
+- TikTok For You: Dubai list reels (Yalla_Dubai "30 places", 1.1K saves of 1.2K likes = save-heavy); "Dubai: My Second Home Part 640" 18K
+  (Malayali-style daily Dubai series at part 640 = consistency works); Python/OpenCV "AI attention tracker" coding demos 10K.
+
+### GTA 6 hooks (FB "GTA 6" search, 7 Dec - all fresh, tiny counts)
+- "Who taught you to lane-split in GTA 6?" (Fhenix Gaming, night highway, distance counter) -> ours: "Lane-splitting a Vice City highway: what that road cost to build".
+- GTA 6 stickman edits (Stick Cartoon) -> a Payment Chain GTA joke: "Who really gets paid for a Vice City heist?".
+- TikTok "4K 60FPS RDR2 DLSS 5" (KING GAMING) -> "Will GTA 6 get DLSS 5 on PC? What a 60 FPS rig costs in AED".
