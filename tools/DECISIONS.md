@@ -32,3 +32,4 @@
   - $40K garage correction: pin on 032/035 (FB + YT) and L02. 
   - Kill rule REJECTED: keep GTA on YouTube. Instead FIND A WAY to get GTA YouTube views/viral (plan in tools/GTA_YT_RESCUE.md).
   - Game Awards same-day results Short Fri 11 Dec: YES (TikTok + Facebook; YouTube too if quota allows). Fri check-in makes it.
+- 7 Dec 2026: d003 AC bus stops APPROVED -> YT uI8NCmDgNgg + FB 18 s cut (AI label on), both public 10 Dec 17:00 UAE. Next free Hidden Build slot: 11 Dec.
