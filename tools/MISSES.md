@@ -28,6 +28,7 @@
 | 6 Dec night (scout) | - (found by us) stickman site-worker comedy on 3D-look background (Stick Mash 374.7K / 29K shares) -> "How to Look Busy on Site", score 7 | YES | - | FB search low-signal again (8 terms, nothing >= 100K); feed gave every card. Next rotation: "relatable work humor", "site engineer life", "stickman funny story" |
 | 6 Dec (learning run) | re-check: Hidden Home bunker build (Mohamed 6 Dec) surfaced again as BunkerCore (7 months old, 684K subs, 403M views) -> "Secret Build", score 7 | now covered (channel + numbers found by us; the format came from Mohamed first) | - | vidIQ youtube-stats channel pages via WebSearch "vidiq youtube-stats <format>" = best dated source today |
 | 7 Dec night (scout) | - (found by us) flat stickman "hierarchy machine" (MR Ali Stickman 1.1M / 45K shares) -> "Payment Chain" QS money reels, score 7 | YES | - | FB search low-signal 9/9 terms again; feed gave every card. New terms: "who gets paid", "cutaway how it's done", "payment chain" |
+| 7 Dec (learning run) | - nothing new found first (best: O28 "Evolution of X" 6/10); no new Mohamed link to check; no earlier Mohamed format re-surfaced | NO | channels behind FB scout cards (MR Ali Stickman, Cut Open) have no public YouTube stats; listicle/format searches returned old channels | next hunt: search the scout card's exact caption on YouTube/TikTok to find the cross-posted channel; weekly radar moved to Mondays |
 
 ## 2 Dec 2026 — 6 links from Mohamed
 | # | Link | What it is | Did we find it first? |

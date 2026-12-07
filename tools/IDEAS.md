@@ -100,91 +100,16 @@
   -> "Fall asleep to how Dubai was built"; prototype sleep_build_sample. O25 (5) "explained slowly" long-form (simple, actually).
 - Radar 5 Dec: nothing new free; July inauthentic-content clarification still the latest; Stewdio/Picsart/Motion in registry.
 
-## Discovery 2026-12-06 (night scout, read-only, Mohamed's Chrome; FB Reels feed 25 reels, TikTok For You 16 videos)
-Search terms tonight (FB video search; TikTok search skipped - CAPTCHA rule from 30 Nov): stickman explained, satisfying build,
-Malayalam AI video, money explained, how it works 3D animation, Google Flow AI video, Dubai, GTA 6. (+1 lookup: Stick Mash post date.)
-FB search again low-signal (old/small posts); the Reels FEED gave every strong card tonight.
-
-### D1 - SCORE 7/10 - ESCALATED - "How to Look Busy on Site": stickman worker comedy over a lit pseudo-3D workplace
-- Proof: Stick Mash (FB), "How to Look Busy at Work" - 374.7K reactions / 10.4K comments / 29K shares (7.7%), posted 12 Sep 2026,
-  still served in Reels 6 Dec (~3 months of tail). Stickman (white head, hard hat, orange vest) walking through a realistic 3D factory,
-  black top caption box, #relatable #humor. A low-effort AI copy (Cinta dan Kesetiaan, prison-escape stickman) had 6 likes = the style
-  alone doesn't carry it; the RELATABLE WORK GAG does.
-- Format: 9:16, 15-30 s, flat stickman composited over a shaded perspective background, top black caption, step-by-step gag beats, music + SFX, no voice.
-- Free? YES: PIL now (tools/samples/busy_on_site_sample.py -> busy_on_site_sample_2026-12-06.png); Blender (pip bpy) can render the
-  background plate once and reuse with different camera angles; stickman animated in PIL/Remotion.
-- RPM: comedy/relatable ~ low-mid (FB Reels payouts; YT Shorts low). Shares 7.7% = strong organic reach.
-- Fit 9/10: Mohamed lives this (site engineer / QS gags: "carry a drawing and walk fast", "point at the slab and frown", "phone to ear
-  when the consultant walks past"). Upgrade of our 4 Dec "Site Jokes" (RedStick, score 7) - same lane, better look, second proof.
-- Score: proof 8 x free 8 x RPM 5 x fit 9 -> 7.
-### D2 - SCORE 6/10 - "99% vs 1%" white-line split comparison (minimal stickman on black)
-- Simply Animated (FB): "Only 1% of people achieve success" - 287K reactions / 2K comments / 19K shares (6.6%). Left half "99% of people"
-  partying at the Eiffel Tower, right half "1%" at a desk at night. White line art on black, one split screen, music only.
-- Free YES (PIL line art, the easiest format we have seen). RPM low (motivation). Fit 6: "99% of engineers vs 1%", "99% of expats vs 1%
-  (send money home / invest)". Motivation lane is crowded. Score 6 - cheap test inside Site Jokes/Pravasi feelings, not a new page.
-### D3 - SCORE 5/10 - Business-advice stickman cards (lane saturating)
-- Money Stick 40.8K / 4.1K shares (10%, AI label) "Thinking about starting a business?"; The Xplainer 36.5K / 3.9K (10.7%)
-  "5 things before starting a business"; CashMind "7 ways to get rich" 13.6K / 1.6K (12%, AI label); Grow Rise flat-illustration
-  "Don't buy fish" 19.4K / 1.8K (9%). Shares stay ~10% but reactions are falling and 4 copies in 25 reels = flooding (as 5 Dec).
-- Free YES; RPM mid (finance); fit 5. Score 5 - do not enter unless with a Gulf/QS twist ("Gulf List", 5 Dec).
-### D4 - SCORE 5/10 - AI "genius DIY build" (fake-real AI video of a man building something clever)
-- Alex Demuner (FB, AI label): "This guy had a genius idea when he drilled these PVC pipes" - 599K / 5.9K / 56K shares (9.3%).
-- Free? PARTLY (needs AI video credits; Google Flow/Veo). Integrity risk (looks real, labelled AI). Fit 6 (building). Score 5.
-### D5 - SCORE 4/10 - AI old-millionaire persona advice
-- Walt Ashford (FB, AI label): rich old man in a car, "5 businesses Americans can't live without when the economy crashes" -
-  242K / 2.3K / 12K (5%). AI persona posing as a human expert = YouTube won't monetize (July 2026 rule); deceptive. Score 4, avoid.
-### D6 - SCORE 4/10 - 2D cartoon car culture (Desenhoturbo "Astra or Civic?" 1.1M / 6.5K / 22K) - hand-drawn, low fit. Score 4.
-### D7 - SCORE 3/10 - mood/aesthetic clips (TikTok: private jet in fog 1.7M / 122K shares; night sea 2.2M / 186K shares;
-  AI desert panther + Bugatti "this is ai." 61K / 8K saves / 5.3K shares). Huge shares, no words, no monetizable angle. Score 3.
-### Notes (no card)
-- Numbered list over a face (Kienobi "Learn these skills for camera presence") 27.5K / 5.2K shares = 19% shares: list-cards keep the
-  highest share rate we see (supports 5 Dec "Gulf List").
-- Hollow's Bar (suited animals) now cuts its own podcast + cartoon into split reels (43K / 5.3K, 12%) - Quiet Camel lane still alive.
-- Malayalam AI: വാലില്ലാകഥകൾ = AI bird-family Kerala-home serial at "Part 59" (1.6K / 724 per part): small but a long-running
-  Malayalam AI soap = the recurring-character serial works even at small scale. Google Flow Malayalam tutorials keep multiplying (EduArts Tech 29 Nov).
-- Long-form on FACEBOOK: Stick Explainer posts 9-min "Every Famous Bet Explained ... Every X Explained Episode 6" natively on FB
-  (supports 4 Dec Codist card); Beyonder "ENTIRE 10,000-year history of money" (29 Nov).
-- Money mechanic: GTA 6 clips tagged #vugolapartner #clipping (Vugola) = paid clipping program for GTA 6 content -> check terms (no sign-up without Mohamed).
-- Survival/self-sufficiency (Self-Sufficient Backyard 109K / 8.3K, real footage) - not makeable free.
-
-### GTA 6 hooks (from FB "GTA 6" search, 6 Dec - all fresh, small counts)
-- "GTA 6 runs at 30 FPS - why not 60? PS5 vs PS5 Pro" (Miletto, Digital Foundry angle) -> our cost card: "What 60 FPS would cost: the PS5 Pro upgrade in AED".
-- "Hidden car controls almost nobody knows (DualSense)" (Nawfel) -> "hidden" + list format works; ours: "hidden costs in Leonida nobody notices".
-- "First-person glitch still working after the patch" -> patch/glitch news has a search door.
-- "What if the cops did the robbing for you?" (Kalokohan group) -> what-if gags; ours: "What if Jason had to pay Dubai rent?".
-- "I'll renovate my parents' house with GTA 6" (Vugola clipping) -> real-life renovation cost vs in-game = our Real Cost lane exactly.
-- "Flying over Florida at night with Lucia" -> night aerial of Vice City; ours: "Vice City skyline vs Dubai skyline: what each tower cost".
-
-
-## Outliers 2026-12-06 (daily learning run, free web only; vidIQ youtube-stats / OutlierKit figures are their own estimates)
-### O26 - SCORE 7/10 - NEW (ESCALATED) - "Secret Build": wordless ~60 s build-timelapse Shorts of hidden rooms / tiny houses / bunkers
-- Proof: BunkerCore (YouTube, joined 26 Apr 2026 = 7 months): 684K subs, 403M views, 136 videos (all recent = Shorts, median 1:06),
-  +268K subs and 29 uploads in the last 28 days, ~6.3M views/day, median 470K/Short, top "Build of tinyhouse in the ditch by the road"
-  ~55.1M. vidIQ est. ad revenue ~$6.1K / 28 days (Shorts RPM, ~$0.03-0.04 per 1K). Same lane as Mohamed's 6 Dec Hidden Home bunker
-  reel and IG secretshelter_ai (AI hyper-lapse, no voice, no text).
-- Why it works: curiosity (what is under the yard?), visible progress every second (PSYCHOLOGY F3), rough-outside -> cosy-inside reveal (F1).
-- Our version: same wordless build, plus what nobody else has: a live QS COST COUNTER and step label ("STEP 4/7 BLOCK WALLS - AED 18,400
-  so far"), end on the total + "would you build it?". Topics: majlis room under a villa yard, rooftop room, desert tiny house, water tank room.
-- Free? PARTLY: code-drawn layers (PIL now, Blender pip bpy later) are free but look less real than the AI timelapses; the realistic look
-  needs video credits (Google Flow free tier via Mohamed's Chrome, ~2-3 clips/day). Prototype: samples/secret_build_sample_2026-12-06.png.
-- Risks: the leaders look like AI slop (YouTube inauthentic-content purge risk; Meta originality rule) - our counter + real rates is the
-  originality; Shorts RPM is tiny, so value = fast subs/reach for Hidden Build, not ad money. Score: views 10 x free 5 x RPM 4 x fit 9 -> 7.
-### O27 - SCORE 5/10 - Construction-machine cartoon stories (kids)
-- Tiny Truck Stories (OutlierKit, ~0.1 yr old): 48 long videos (~7 min) of 3D toy tractors/JCB rescues, 710K views, top 139K in 13 days,
-  avg 14.8K. Construction Site (vidIQ, 2020): 6.2M subs, 138M views in 28 days; "The excavator was offended by the owner" 367K in 34 h.
-- Kids / "made for kids" = low RPM + AI-kids crackdown risk; Blender could make it. Parked (note: talking excavator = a Site Jokes character?).
-### Checked, nothing new: OutlierKit articles index (newest 20 Nov, no channel profiles), OutlierKit trending-niches (19 Aug: finance 16.7%,
-  true crime 12.5%, slow-living cooking 11.7%, AI tools 10% outlier hit rates; Indian finance outliers), business-doc teardown (old channels),
-  air.io fastest-growing (Oct, big Shorts creators), autofeed top-10 (old), Mallu Explainer (2020, 1.73M, ~8.6M views/28 d, steady),
-  Bandar Apna Dost press (Dec 2025, old). Reddit/NewTubers searches returned nothing usable; taletok fetch not approved in time.
-### Radar 2026-12-06 (tools & money, free reads)
-- Facebook: Wisevoter 1 Dec says In-Stream, Ads on Reels and Performance Bonus are merged into invite-only "Content Monetisation";
-  invites usually after 60-90 days of consistent compliant posting; re-uploaded TikTok watermarks can cost eligibility. Matches what we
-  already assumed (invite-only); no new action beyond "never post watermarked files".
-- YouTube: no new AI/inauthentic rule found after the July clarification (TechRepublic page failed to load). Claude video skills: HyperFrames
-  "Remotion to HyperFrames" + "media-use" skills on skills-hub (free) - nothing we lack. Registry: Stewdio, HyperFrames by HeyGen, Picsart,
-  Motion, Moda - same as before.
-- vidIQ (free list, 3-14 Dec): 28 completed, 8 scheduled, 0 failed. Balance 5 credits; 0 spent.
+## Discovery 2026-12-06 night + Outliers 2026-12-06 (condensed 7 Dec; full text in git history)
+- D1 (7, ESCALATED) "How to Look Busy on Site": stickman site-worker comedy over a lit pseudo-3D plate (Stick Mash 374.7K / 29K shares,
+  12 Sep, still served) -> busy_on_site_sample. D2 (6) "99% vs 1%" white-line split (287K / 19K). D3 (5) business-advice stickman cards
+  flooding. D4 (5) AI "genius DIY build" (599K, AI label, integrity risk). D5-D7 (3-4) AI millionaire persona, cartoon cars, mood clips.
+- Notes: list cards keep ~19% shares; Malayalam AI bird-family serial at Part 59 (small but long-running); Vugola paid clipping on GTA 6.
+- GTA hooks 6 Dec: 30 vs 60 FPS cost card; "hidden costs in Leonida"; "What if Jason paid Dubai rent?"; Vice City vs Dubai skyline costs.
+- O26 (7, ESCALATED) "Secret Build": BunkerCore (joined 26 Apr 2026, 684K subs, 403M views, 136 Shorts, median 470K, +268K subs/28 d)
+  wordless build timelapses; ours adds a live QS cost counter -> secret_build_sample. Shorts RPM tiny = reach play. O27 (5) kids
+  construction-machine cartoons (Tiny Truck Stories, Construction Site) - parked.
+- Radar 6 Dec: FB monetisation = invite-only after 60-90 days compliant posting, no watermarks; no new YT rule; registry unchanged.
 
 ## Discovery 2026-12-07 (night scout, read-only, Page's Chrome)
 Sources: FB Reels feed (29 reels), TikTok For You (~22 videos, low signal, no CAPTCHA on the feed), FB video search x 9 terms:
@@ -232,3 +157,32 @@ Note: reel post dates are not shown in the Reels viewer; ages are unknown unless
 - "Who taught you to lane-split in GTA 6?" (Fhenix Gaming, night highway, distance counter) -> ours: "Lane-splitting a Vice City highway: what that road cost to build".
 - GTA 6 stickman edits (Stick Cartoon) -> a Payment Chain GTA joke: "Who really gets paid for a Vice City heist?".
 - TikTok "4K 60FPS RDR2 DLSS 5" (KING GAMING) -> "Will GTA 6 get DLSS 5 on PC? What a 60 FPS rig costs in AED".
+
+
+## Outliers 2026-12-07 (daily learning run, free web only; vidIQ youtube-stats figures are their own estimates)
+Method: started from last night's scout cards (Payment Chain / MR Ali Stickman, Cut Open 3D cutaway) to find the channels behind them;
+neither has a public YouTube stats page we can reach (FB-only creators). Then format-word "vidiq youtube-stats" searches. No young
+(< 18 months) channel with >= 100K avg found today.
+### O28 - SCORE 6/10 - "Evolution of X (Animated)" long-form
+- Tell It Animated (vidIQ, joined Dec 2017): 2.27M subs, 649M views, only 101 videos (~6.4M avg), +3.8M views / 28 d on 2 uploads.
+  Top "The Evolution of Venom" 13.95M. Old channel, but the structure (one subject redrawn era by era, in date order) is reusable.
+- Our version (Hidden Build long-form): "The Evolution of the Dubai Villa 1960-2026", "Evolution of the Tower Crane", "Evolution of the
+  Burj skyline" - each era = one code-drawn frame + date + cost-per-m2 of that era (QS angle nobody has). Free YES (PIL/engine).
+- RPM mid (long-form, 8-12 min). Fit 8. Proof is old/fandom-driven (characters, not buildings) -> 6. Test as 1 long-form if Build to Sleep waits.
+### O29 - SCORE 5/10 - "A Day on Site in <era>" (POV daily-life history)
+- overseeros (updated 15 Nov) rates "What a normal day in ancient X looked like" as the strongest AI-history format; AI POV survival
+  vlogs had 14% shares (1 Dec, parked). No channel numbers found (povhistoryquest Social Blade page failed).
+- Ours: "A day as a builder of the pyramids / a Dubai pearl-diver's house 1950 / a Burj Khalifa steel fixer 2008" with wage + hours.
+  Needs AI video for the POV look (credits) or code-drawn stills (weaker). Score 5 - no proof numbers yet.
+### Checked, nothing new: Mallu Explainer (repeat, 2020), AmazingViz (2013, 447K, 3D size comparisons, 0 net subs in 28 d = stalled),
+  Construction Site RC (2020, 6.2M, ~$13K/28 d est.), OutlierKit trending-niches (still 19 Aug), Zack D Films teardown (Jul),
+  onlyhappynews "2M views in 23 days" (Aug, channel not named), vidIQ/opus/fliki listicles (undated, skipped). Stats pages for Stik
+  Animations, David Animations Shorts and 3D Countryballs came back empty (dynamic).
+### Radar 2026-12-07 (weekly, Monday)
+- YouTube: July 2026 inauthentic-content clarification is still the newest rule found; nothing new in the last 7 days.
+- Facebook: Creator Fast Track (Mar 2026) still the newest program; Content Monetization invite-only - no change found.
+- Claude video: HyperFrames (HeyGen) skills + "remotion-to-hyperframes" - same as 6 Dec. Registry (video/animation/analytics): Stewdio,
+  Picsart Media Studio, Motion Creative Analytics - same as before. No new free tool.
+- NEW lead (check only): "Home 2.1 - Procedural House Generator for Blender 5.2+" and "World Conceptor 2.0" by 3D Vision (5-19 Nov).
+  Could generate Hidden Build / Secret Build houses in Blender (pip bpy) instead of drawing each by hand. Price/licence not checked yet.
+- vidIQ (free list, 30 Nov-20 Dec): 56 completed, 17 scheduled, 0 failed. Balance 5 credits; 0 spent.
