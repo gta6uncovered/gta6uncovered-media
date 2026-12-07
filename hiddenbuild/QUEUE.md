@@ -12,3 +12,4 @@
 Posting how-to: compress to <3.8 MB (2-pass x264, see RUNBOOK), YouTube Studio upload as Hidden Build (AI used = Yes, not for kids), Facebook /reels/create as Hidden Build Page (AI label on, Boost OFF). Switch YouTube back to GTA6 Uncovered after.
 | lf001 falaj LONG-FORM (6:59) | youtu.be/W0wcpa-sj8E | posted 3 Dec ~10:30 UAE (FB treats it as a reel; AI label off, code-drawn) | scheduled public 2 Dec 19:00 UAE (not for kids, AI-use No: code-drawn, narration labelled in description) |
 | b002 crane unlocked before a storm (ball-head Site Facts) | youtube.com/shorts/Fo-2lAu2_zY (36 s) | scheduled 9 Dec 17:00 (18 s FB cut, AI label off: code-drawn; Boost off) | public 9 Dec 17:00 UAE (approved 7 Dec) |
+| d003 AC bus stops (Dubai air-conditions its bus stops; ads pay ~AED 205/day) | YT cut 28 s: videos/hb/d003_ac_bus_stop.mp4 | FB cut 18 s: videos/hb/d003_ac_bus_stop_fb.mp4 (AI label ON) | ready - awaiting approve (made 7 Dec) |
