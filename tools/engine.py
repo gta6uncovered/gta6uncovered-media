@@ -53,8 +53,29 @@ for s in SEGS:
         f, st = sh[0], sh[1]; m = sh[2] if len(sh) > 2 else 99
         CUTS.append(dict(file=f, src=st, m=m, a=s['t0'] + span * i / n, b=s['t0'] + span * (i + 1) / n))
 
+BPT = dict(b=((10, 26, 56), (22, 48, 90), (40, 80, 135)), r=((48, 12, 14), (80, 26, 30), (125, 45, 50)),
+           g=((8, 40, 28), (20, 70, 50), (40, 115, 80)), k=((14, 14, 20), (30, 30, 42), (55, 55, 75)))
+BPC = {}
+def blueprint(theme):
+    # OUR OWN PIXELS (PSYCHOLOGY rule 14): drafting-paper background with grid, glow and title-block lines
+    if theme in BPC: return BPC[theme]
+    bg, mn, mj = BPT.get(theme, BPT['b']); fw, fh = 1188, 2006
+    im = Image.new('RGB', (fw, fh), bg); d = ImageDraw.Draw(im)
+    for x in range(0, fw, 44): d.line([x, 0, x, fh], fill=mn, width=1)
+    for y in range(0, fh, 44): d.line([0, y, fw, y], fill=mn, width=1)
+    for x in range(0, fw, 220): d.line([x, 0, x, fh], fill=mj, width=3)
+    for y in range(0, fh, 220): d.line([0, y, fw, y], fill=mj, width=3)
+    glow = Image.new('L', (fw, fh), 0); gd = ImageDraw.Draw(glow)
+    for r in range(700, 0, -20): gd.ellipse([fw / 2 - r, fh * 0.42 - r, fw / 2 + r, fh * 0.42 + r], fill=int(70 * (1 - r / 700)))
+    im = Image.composite(Image.new('RGB', (fw, fh), tuple(min(255, v + 60) for v in mj)), im, glow)
+    d = ImageDraw.Draw(im); d.rectangle([60, 60, fw - 60, fh - 60], outline=mj, width=4)
+    d.text((fw - 90, fh - 330), 'GTA6 UNCOVERED · OUR MATH · QS-STYLE ESTIMATE', font=F(I4, 26), fill=mj, anchor='rm')
+    BPC[theme] = im; return im
+
 def load_shot(c):
     need = int(math.ceil((c['b'] - c['a']) * FPS)) + 2; n = min(need, int(c.get('m', 99) * FPS))
+    if c['file'].startswith('@'):
+        return [blueprint(c['file'][1:] or 'b')] * need
     cmd = ['ffmpeg', '-loglevel', 'error', '-ss', str(c['src']), '-i', f"{FOOT}/{c['file']}.mp4", '-frames:v', str(n), '-an',
            '-vf', ('fps=30,crop=512:864:704:108' if c['file'] == 't2' else 'fps=30,crop=640:1080:640:0') + ',scale=1188:2006:flags=lanczos,eq=contrast=1.08:saturation=1.18', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-']
     raw = subprocess.run(cmd, capture_output=True, check=True).stdout
@@ -166,6 +187,29 @@ def draw_el(d, e, lt):
             d.rounded_rectangle([70, yy - 62, W - 70, yy + 62], 26, fill=(60, 40, 10) if last else (16, 16, 22), outline=YEL if last else (110, 110, 130), width=5)
             d.text((110, yy), lab, font=F(I6, 40), fill=GRY, anchor='lm')
             d.text((W - 110, yy), val, font=F(AB, fit(d, val, 84 * s2, 640)), fill=YEL if last else WH, anchor='rm', stroke_width=5, stroke_fill=BLK)
+    elif ty == 'plan':
+        # a floor-plan rectangle drawn to scale, walls grow in, dimension strings outside
+        g = ease(lt / 0.9); wf, hf = e['wft'], e['hft']; sc_ = e.get('px', 50)
+        pw, ph = wf * sc_, hf * sc_; x0, y0 = W / 2 - pw / 2, y
+        d.rectangle([x0, y0, x0 + pw * g, y0 + ph * g], fill=(30, 60, 105), outline=WH, width=12)
+        if g > 0.95:
+            d.line([x0, y0 - 40, x0 + pw, y0 - 40], fill=YEL, width=4); d.text((W / 2, y0 - 70), f"{wf} FT", font=F(AB, 48), fill=YEL, anchor='mm', stroke_width=5, stroke_fill=BLK)
+            d.line([x0 + pw + 40, y0, x0 + pw + 40, y0 + ph], fill=YEL, width=4)
+            d.text((x0 + pw + 60, y0 + ph / 2), f"{hf} FT", font=F(AB, 48), fill=YEL, anchor='lm', stroke_width=5, stroke_fill=BLK)
+            if e.get('label'): text_c(d, (W / 2, y0 + ph / 2), e['label'], F(AB, fit(d, e['label'], 70, pw - 40)), WH, 8)
+    elif ty == 'receipt':
+        # itemised bill: rows appear one by one, total underlined
+        rows = e['rows']; x0, x1 = 130, W - 130
+        top = y - 40; bot = y + len(rows) * 92 + 140
+        if lt >= 0: d.rounded_rectangle([x0 - 30, top, x1 + 30, bot], 18, fill=(245, 242, 232), outline=(30, 30, 30), width=4)
+        d.text((W / 2, top + 36), e.get('title', 'RECEIPT'), font=F(AB, 40), fill=(40, 40, 40), anchor='mm')
+        for j, (lab, val) in enumerate(rows):
+            if lt < j * e.get('step', 0.35): continue
+            yy = y + 40 + j * 92
+            d.text((x0, yy), lab, font=F(I6, 40), fill=(40, 40, 40), anchor='lm'); d.text((x1, yy), val, font=F(AB, 46), fill=(20, 20, 20), anchor='rm')
+        if lt >= len(rows) * e.get('step', 0.35):
+            yy = y + 40 + len(rows) * 92; d.line([x0, yy - 30, x1, yy - 30], fill=(40, 40, 40), width=4)
+            d.text((x0, yy + 20), e.get('tl', 'TOTAL'), font=F(AB, 48), fill=(200, 30, 30), anchor='lm'); d.text((x1, yy + 20), e['total'], font=F(AB, 60), fill=(200, 30, 30), anchor='rm')
     elif ty == 'strike':
         size = fit(d, e['s'], e.get('size', 96)); f = F(AB, size * back(lt / 0.3))
         col = C(e.get('col', 'w')); sl = lt - e.get('at', 0.6)
@@ -191,9 +235,10 @@ def overlay(d, t):
             pop = 1.0 + (0.12 * (1 - clamp(wt / 0.12)) if j == act else 0)
             d.text((x + widths[j] * scl / 2, CAP_Y), w.upper(), font=F(AB, 78 * pop * scl), fill=YEL if j == act else WH, anchor='mm', stroke_width=10, stroke_fill=BLK)
             x += (widths[j] + sp) * scl
-    foot = 'Official Rockstar trailer footage · Unofficial fan channel'
+    cur = [c for c in CUTS if c['a'] <= t][-1]
+    foot = 'Unofficial fan channel · our own graphics' if cur['file'].startswith('@') else 'Official Rockstar trailer footage · Unofficial fan channel'
     d.text((W // 2, 1600), foot, font=F(I4, 28), fill=(220, 220, 225), anchor='mm', stroke_width=3, stroke_fill=BLK)
-    if SOURCE: d.text((W // 2, 1645), 'Source: ' + SOURCE, font=F(I4, 26), fill=(200, 200, 205), anchor='mm', stroke_width=3, stroke_fill=BLK)
+    if SOURCE: d.text((W // 2, 1645), 'Source: ' + SOURCE, font=F(I4, fit(d, 'Source: ' + SOURCE, 26, 1010, I4)), fill=(200, 200, 205), anchor='mm', stroke_width=3, stroke_fill=BLK)
 
 def frame_from(src, t, cut, lt):
     z = 1.0 + 0.06 * (lt / max(0.1, cut['b'] - cut['a'])) + 0.05 * (1 - ease(lt / 0.25))
@@ -325,7 +370,8 @@ if MODE == 'preview':
         im = frame_from(fr[min(len(fr) - 1, int(lt * FPS))], tt, CUTS[c], lt)
         overlay(ImageDraw.Draw(im), tt); ims.append(im.resize((360, 640)))
     cs = Image.new('RGB', (360 * len(ims), 640)); [cs.paste(im, (i * 360, 0)) for i, im in enumerate(ims)]; cs.save(OUT + '/contact.jpg', quality=85)
-    print('total', round(TOTAL, 2), 'cuts', len(CUTS))
+    tr = sum(c['b'] - c['a'] for c in CUTS if not c['file'].startswith('@'))
+    print('total', round(TOTAL, 2), 'cuts', len(CUTS), 'trailer share', f"{tr / TOTAL:.0%}")
 elif MODE == 'full':
     build_audio(); render()
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', OUT + '/video.tmp.mp4', '-i', OUT + '/mix.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
