@@ -1,5 +1,16 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-07 (Monday GTA batch) - 9 Shorts ready + 1 correction + 2 yes/no
+**1. Batch 044-052 is drafted (Wed 9 - Fri 11 Dec), not published.** Details: tools/BATCH_NOTE.md. Trailer footage cut to 15-39% per Short
+(own blueprint graphics instead), 3 gameplay tips, 4 own-math Facebook reels. YouTube plan: 3 uploads Mon, Tue, Wed.
+**2. CORRECTION NEEDED: the Atlantic Court garage is $40,000 in game, not $50,000.** VGC (24 Nov) and GameLeap (27 Nov) both list $40,000
+(all 8 garages = $160,000); we used Beebom's $50,000 in 032 (our FB record), 035 and L02. Suggested pinned comment:
+"Correction: the Atlantic Court garage is $40,000 in game (VGC, GameLeap), not $50,000. Real build cost is unchanged, so Rockstar's
+price is even further below the real ~$900K." OK to pin?
+**3. Yes/no:** (a) stop GTA uploads to YouTube if 044-052 average under 30 views at 72 h (move effort to Hidden Build)?
+(b) same-day Game Awards results Short on Fri 11 Dec (TikTok + Facebook)? 049 (Thu 7 PM UAE) must go out before the show or be dropped.
+**4. 048 is the first 2nd Facebook reel of a day (Thu 10 Dec 1 PM UAE).** Remove that FB destination if the Page has had any warning.
+
 ## 2026-12-06 (daily learning run) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 7/10): "Secret Build" - wordless 1-minute build timelapses of a hidden room / tiny house, with OUR live cost counter.**
 - Proof: BunkerCore, a YouTube channel only 7 months old (joined 26 Apr 2026): 684K subscribers, 403M views from 136 Shorts,

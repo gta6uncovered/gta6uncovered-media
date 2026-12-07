@@ -157,3 +157,9 @@ The main chat's daily 12:15 PM UAE check-in relays the batch to him, collects "a
 
 ## AUDIENCE PSYCHOLOGY (2 Dec 2026) — read tools/PSYCHOLOGY.md "CURRENT RULES" before writing ANY script (GTA or Hidden Build).
 Updated daily 23:17 UAE by the Audience Psychology agent (trig_01E8FtcqHibH4wL5wBz4MFoi). Voice default from 2 Dec: faster, ~180 wpm (Kokoro speed ~1.18).
+
+## Own-pixel backgrounds (7 Dec 2026) - PSYCHOLOGY rule 14
+- engine.py SHOTS may use ("@b", 0) / "@r" / "@g" / "@k" = our drawn blueprint background (blue / red / green / dark) instead of trailer footage.
+  The footer switches to "our own graphics". Preview prints "trailer share"; keep it <= 1/3 (aim ~25%).
+- New cards: receipt (title, rows [(label, value)], total) for fee/bill breakdowns; plan (wft, hft, px, label) draws a room to scale.
+- Every in-game price needs 2 sources (garage $50K vs $40K error, 7 Dec).

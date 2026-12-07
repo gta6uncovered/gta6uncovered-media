@@ -1,0 +1,84 @@
+{
+ "044": {
+  "postId": "98de583c-b9cd-4df1-b8f5-77a5b3a29def",
+  "rev": "179c8748-702e2195-dd29710e",
+  "at": "2026-12-09T01:00Z",
+  "fb_at": "2026-12-09T15:00Z",
+  "uploadId": "14001a58-0025-4262-b234-5e502fdae4e8",
+  "yt": "2eb28d46-fc31-4059-9fcc-3d9576d3aa94",
+  "tt": "5656be5e-dde5-4cd8-96e2-3e126d0e1230",
+  "fb": "815b0b31-3223-413b-a48f-8c7734acc451"
+ },
+ "045": {
+  "postId": "1fde8cbb-70aa-417e-a128-46d076ebcced",
+  "rev": "baf58222-e2987a30",
+  "at": "2026-12-09T09:00Z",
+  "uploadId": "518c5afe-6718-47cc-870d-07a2fa8a80b8",
+  "yt": "48897879-1da3-4d0b-9f2b-26b811fef5d4",
+  "tt": "e983c9db-62f7-4ed7-a1a8-1b4b784da9ca"
+ },
+ "046": {
+  "postId": "765674ca-d2d5-443b-bed5-8ff3fe17d491",
+  "rev": "64d48bca-e260d4ef",
+  "at": "2026-12-09T15:00Z",
+  "uploadId": "03911924-ef25-47c1-8519-04a494f6fc15",
+  "yt": "5a719a52-718d-4fb6-8750-20b58302c6d5",
+  "tt": "17d0d91f-bb86-47d6-9cb5-23d2d4851d0a"
+ },
+ "047": {
+  "postId": "07f31b21-d8e3-40dc-8f4d-7e1dbd9e92c2",
+  "rev": "76e0dfba-affd7748-e71d00bd",
+  "at": "2026-12-10T01:00Z",
+  "fb_at": "2026-12-10T15:00Z",
+  "uploadId": "128fe5b3-905a-4b53-9964-d40b7788c6dc",
+  "yt": "fa88c8bc-51ea-4966-92c5-fee4b3fc9002",
+  "tt": "14d02346-bf27-4f79-8b63-11f7ec441e44",
+  "fb": "a2148701-7733-45bd-bfc8-c654bf396a57"
+ },
+ "048": {
+  "postId": "e314da60-c948-4b99-adbc-0f5262095227",
+  "rev": "289ed603-47600e67-7b56a526",
+  "at": "2026-12-10T09:00Z",
+  "fb_at": "2026-12-10T09:00Z",
+  "note": "FB = 2nd reel of Thu 10 Dec (allowed from 10 Dec only if no Meta warnings; check-in removes the FB destination if any warning)",
+  "uploadId": "ff54f66a-8bbe-417f-b754-1f005deb2646",
+  "yt": "41002429-4fb8-4dff-b960-b446ddc1e0bb",
+  "tt": "94ad6c18-99fd-4c53-8b5f-1640820fe1df",
+  "fb": "dc4a05ae-91ef-4d06-ae2f-b2a959f68539"
+ },
+ "049": {
+  "postId": "97c2d92a-53ce-4ba4-8610-323d2d1a544e",
+  "rev": "a6d5d8f9-c59753c2",
+  "at": "2026-12-10T15:00Z",
+  "note": "Must go out BEFORE The Game Awards (Thu 10 Dec, LA evening = Fri ~04:30 UAE). If approval is late, drop it rather than post after the winners are known.",
+  "uploadId": "66e88bc6-417b-4966-b04f-c867f6dfe995",
+  "yt": "207fed74-4599-42e4-b706-58968994be76",
+  "tt": "92dfb960-3226-4067-9048-505f42fa33b6"
+ },
+ "050": {
+  "postId": "8eebb632-c5db-4893-8acb-98ca20e8d478",
+  "rev": "39f70aca-b4f4777f-c626ab4a",
+  "at": "2026-12-11T01:00Z",
+  "fb_at": "2026-12-11T15:00Z",
+  "uploadId": "2c122681-06a6-4662-a394-195a48d3be60",
+  "yt": "d72cdcb6-73b1-418c-bdca-c9686b72ba04",
+  "tt": "aa3f6b0e-2b5f-4e0b-a45f-56c47a658ca5",
+  "fb": "18435d43-a3e9-4a00-ba6f-35630ce97a01"
+ },
+ "051": {
+  "postId": "71aea996-d143-46c0-be76-5f7600f752a3",
+  "rev": "2259f6e8-3715bc03",
+  "at": "2026-12-11T09:00Z",
+  "uploadId": "9aa63f9c-b76e-4d74-bbea-08109b0fc3a6",
+  "yt": "f9849e37-43e1-4d00-bfdc-f3979c46b7ba",
+  "tt": "b492af9c-6466-45c0-8181-51d9d77b02d0"
+ },
+ "052": {
+  "postId": "54cc0278-58f5-42ae-9933-f6eac12421c7",
+  "rev": "04a1af8f-3a9eb9a8",
+  "at": "2026-12-11T15:00Z",
+  "uploadId": "5d7f4812-df3b-48d5-9a72-72d02b5c0605",
+  "yt": "450c36d8-84d9-48a0-a493-110912965b17",
+  "tt": "58c1581f-f338-40f3-818a-20b6a9ded64d"
+ }
+}

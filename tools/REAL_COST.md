@@ -41,7 +41,11 @@ Rules for every episode:
 | Miami-Dade housing units / population | 1,104,711 / 2,838,461 | | Census (2023 / 2024 estimates) | |
 | County-maintained roads | ~5,500 | miles | Miami-Dade Public Works | Excludes city roads and expressways. |
 | Miami towers 150 m+ / 200 m+ | 69 / 9 | buildings | Wikipedia list (Skyscraper Center definition), Oct 2025 | |
-| GTA 6 in-game garages | $4,000-50,000 (Atlantic Court, Ocean Beach, 1 car = $50,000; 8 paid garages total $170,000) | in-game $ | Beebom, 19 Nov 2026 (updated 25 Nov) | Game prices, for "game price vs real price". |
+| GTA 6 in-game garages | $4,000-40,000 (Atlantic Court, Ocean Beach = $40,000; 8 paid garages total $160,000) | in-game $ | VGC 24 Nov 2026 + GameLeap 27 Nov 2026 | CORRECTED 7 Dec: Beebom's $50,000 / $170,000 (used in 032, 035, L02) disagrees with 2 later sources. Every in-game price now needs 2 sources. |
+| GTA 6 car registration (personal vehicle) | first car free; $800 (Manchez) to $100,000 (Truffade Thrax) | in-game $ | The Tab, 25 Nov 2026 | Unlocks after Moses's mission, Chapter 2. |
+| Florida first registration, base state fees | $225 initial + $77.25 title (new) + $28 plate + $14.50-32.50 yearly tax | $ | FLHSMV fee schedule (checked 7 Dec 2026) | Other small statutory fees apply. |
+| GTA+ | $8 / month | $ | Engadget, 20 Nov 2026 | Includes Crosstown garage + '90 Elegy from Chapter 3. |
+| Miami Beach hotels, 2026 Jan-Aug | ADR $340.39, occupancy 71.4% | | GMCVB Greater Miami Occupancy and ADR, Aug 2026 | Greater Miami YTD ADR $261.54, 74.2%. |
 | Seven Mile Bridge (Florida Keys) | $45M (1982), ~$127M in 2025 dollars; 440 spans, ~6.77-6.79 mi | | Wikipedia (checked 3 Dec 2026) | FDOT recommends full replacement; cost not yet known (WUSF, May 2024). |
 | GTA 6 copies (estimate) | ~57M | copies | Alinea Analytics via TweakTown, early Dec 2026 | Estimate, not Take-Two. |
 | GTA 6 price | 79.99 / 99.99 | $ Standard / Ultimate | Beebom, 25 Nov 2026 | |
@@ -72,6 +76,10 @@ Not found: a Turner & Townsend Miami rate, a luxury-condo build rate, a bridge o
 | 040 short | Mon 7 Dec | Cheapest building: the warehouse | $4-7.5M | 50,000 sf (assumption) x $80-150 (RLB industrial) vs hospital $495-700. |
 | 041 short | Tue 8 Dec | The bridge to Key West | $45M (1982) = ~$127M today | Seven Mile Bridge (Wikipedia); Key West = fan rumour (Forbes 2 Dec). |
 | 043 short | Tue 8 Dec | Apartment build vs buy | build $185-285K, buy ~$1.03M | 1,000 sf (assumption) x $185-285 (RLB multifamily) vs $1,027/sf (Elliman). |
+| 044 short | Wed 9 Dec | $100K registration vs Florida | ~276x | $100,000 (The Tab) / $362.75 (FLHSMV base fees, 3,500 lb+ car). |
+| 047 short | Thu 10 Dec | GTA+ 10 months = GTA 6 | $80 vs $79.99 | $8 x 10 (Engadget) vs $79.99 (Beebom); 1 yr $96. |
+| 048 short | Thu 10 Dec | All 8 garages vs Miami Beach | 156 sf | $160,000 (VGC/GameLeap) / $1,027 per sf (Elliman Miami Beach condo). |
+| 050 short | Fri 11 Dec | Free GTA hotel room vs real | pay back 5-7 yrs | 1,000 sf/room (assumption) x $460-620 (RLB 5-star) = $460-620K; $340.39 x 365 x 71.4% = ~$88.7K/yr. |
 | GTA week one (data) | | Alinea Analytics est. (R. Elliott, X, 27 Nov 2026) | 53M copies, ~$4.7B, PS5 40M / Xbox 13M, US 33.5% of PS5, 7M players 50h+, 250K 100h+ | via Make Tech Easier 28 Nov 2026. Estimates, not Take-Two. |
 
 ## Next episodes (backlog)
