@@ -159,33 +159,10 @@ Note: reel post dates are not shown in the Reels viewer; ages are unknown unless
 - TikTok "4K 60FPS RDR2 DLSS 5" (KING GAMING) -> "Will GTA 6 get DLSS 5 on PC? What a 60 FPS rig costs in AED".
 
 
-## Outliers 2026-12-07 (daily learning run, free web only; vidIQ youtube-stats figures are their own estimates)
-Method: started from last night's scout cards (Payment Chain / MR Ali Stickman, Cut Open 3D cutaway) to find the channels behind them;
-neither has a public YouTube stats page we can reach (FB-only creators). Then format-word "vidiq youtube-stats" searches. No young
-(< 18 months) channel with >= 100K avg found today.
-### O28 - SCORE 6/10 - "Evolution of X (Animated)" long-form
-- Tell It Animated (vidIQ, joined Dec 2017): 2.27M subs, 649M views, only 101 videos (~6.4M avg), +3.8M views / 28 d on 2 uploads.
-  Top "The Evolution of Venom" 13.95M. Old channel, but the structure (one subject redrawn era by era, in date order) is reusable.
-- Our version (Hidden Build long-form): "The Evolution of the Dubai Villa 1960-2026", "Evolution of the Tower Crane", "Evolution of the
-  Burj skyline" - each era = one code-drawn frame + date + cost-per-m2 of that era (QS angle nobody has). Free YES (PIL/engine).
-- RPM mid (long-form, 8-12 min). Fit 8. Proof is old/fandom-driven (characters, not buildings) -> 6. Test as 1 long-form if Build to Sleep waits.
-### O29 - SCORE 5/10 - "A Day on Site in <era>" (POV daily-life history)
-- overseeros (updated 15 Nov) rates "What a normal day in ancient X looked like" as the strongest AI-history format; AI POV survival
-  vlogs had 14% shares (1 Dec, parked). No channel numbers found (povhistoryquest Social Blade page failed).
-- Ours: "A day as a builder of the pyramids / a Dubai pearl-diver's house 1950 / a Burj Khalifa steel fixer 2008" with wage + hours.
-  Needs AI video for the POV look (credits) or code-drawn stills (weaker). Score 5 - no proof numbers yet.
-### Checked, nothing new: Mallu Explainer (repeat, 2020), AmazingViz (2013, 447K, 3D size comparisons, 0 net subs in 28 d = stalled),
-  Construction Site RC (2020, 6.2M, ~$13K/28 d est.), OutlierKit trending-niches (still 19 Aug), Zack D Films teardown (Jul),
-  onlyhappynews "2M views in 23 days" (Aug, channel not named), vidIQ/opus/fliki listicles (undated, skipped). Stats pages for Stik
-  Animations, David Animations Shorts and 3D Countryballs came back empty (dynamic).
-### Radar 2026-12-07 (weekly, Monday)
-- YouTube: July 2026 inauthentic-content clarification is still the newest rule found; nothing new in the last 7 days.
-- Facebook: Creator Fast Track (Mar 2026) still the newest program; Content Monetization invite-only - no change found.
-- Claude video: HyperFrames (HeyGen) skills + "remotion-to-hyperframes" - same as 6 Dec. Registry (video/animation/analytics): Stewdio,
-  Picsart Media Studio, Motion Creative Analytics - same as before. No new free tool.
-- NEW lead (check only): "Home 2.1 - Procedural House Generator for Blender 5.2+" and "World Conceptor 2.0" by 3D Vision (5-19 Nov).
-  Could generate Hidden Build / Secret Build houses in Blender (pip bpy) instead of drawing each by hand. Price/licence not checked yet.
-- vidIQ (free list, 30 Nov-20 Dec): 56 completed, 17 scheduled, 0 failed. Balance 5 credits; 0 spent.
+## Outliers 2026-12-07 + Radar (condensed 8 Dec; full text in git history)
+- O28 (6) "Evolution of X (Animated)" (Tell It Animated, 2017, ~6.4M avg) -> "Evolution of the Dubai Villa 1960-2026" long-form, free YES.
+- O29 (5) "A Day on Site in <era>" POV history - no proof numbers. Checked/stalled: AmazingViz, Construction Site RC, Mallu Explainer.
+- Radar 7 Dec: no new YT/FB rule (July inauthentic clarification, Creator Fast Track Mar); lead to check: Blender "Home 2.1" procedural houses.
 
 ## Discovery 2026-12-08 (night scout, read-only, Page's FB Reels ~26 reels + TikTok For You ~17 videos + 8 FB video searches)
 Searches used (FB video search; TikTok search skipped, CAPTCHA history): "rich vs poor animation", "who gets paid construction",
@@ -230,3 +207,31 @@ signal because it showed how fast a format is being copied (6+ pages posting it 
   would cost to build" (Payment Chain/QS angle on a heist story).
 - KING GAMING GTA6 reel again 5K likes / 651 saves. FB "GTA 6" search: fan uploads only (fire-truck car wash, Tunisian streamer), all tiny.
 - Hook idea from DEMIC: "Same $40,000 in GTA 6: buy the garage or buy the car?" (split-screen two-choices, GTA prices vs real build cost).
+
+
+## Outliers 2026-12-08 (daily learning run, free web only; OutlierKit/vidIQ figures are their own estimates)
+Method: dfydave "Claude AI channels" list (2 Nov) -> OutlierKit channel pages; vidIQ youtube-stats via WebSearch. Listicles skipped.
+### O30 - SCORE 8/10 (ESCALATED) - "Gulf Mega-Doc": 10-15 min faceless engineering documentaries on GCC mega-projects
+- GoDocs (@GoDocumentaries, Turkiye, ~2.7 yr): 80.5K subs, 37.7M views, 60 videos = ~629K avg (8x subs), est. $2-6K/mo (OutlierKit, 7 Dec).
+  Top: "How a Country With Zero Rivers Drinks Water (Saudi Arabia)" 8.3M; Suez Canal 5.3M; "Why the Burj Khalifa Hasn't Collapsed Yet" 2.8M;
+  "Why Isn't Dubai's Palm Jumeirah Sinking?" 2.6M; deepest hole 1.4M. Avg ~13 min. Story = paradox hook -> history -> engineering -> cost -> open question.
+- Older than 18 months, but views >> subs and 4 of top 5 are Gulf/engineering = Mohamed's exact world, and a QS can add what they lack: real cost.
+- Lesson vs our data: Burj as a 20 s Short got 98 views (d002), as a 13 min doc 2.8M. Landmarks need the LONG story, not a Short.
+- Ours (Hidden Build long-form): "Why doesn't the Palm sink?", "How does Dubai drink with no rivers?" (desal), "Who paid for Dubai Metro?",
+  "How do you cool a city of 4M in 50 C?" (district cooling). Code-drawn cutaways + maps + Kokoro voice; 1 every 2 weeks.
+- Free PARTLY (13 min = ~150 visuals; engine_long.py exists, lf001 got 2 views so packaging must change: paradox title + map thumbnail).
+- RPM high (doc/engineering, US/UK audience ~$5-10). Fit 10. Prototype: tools/samples/gulf_megadoc_sample_2026-12-08.png (placeholders).
+### O31 - SCORE 5/10 - Animated "What If" long-form wave (2026)
+- Ifverse (@IfverseTales): 60.3K subs, 32 videos, ~297K avg, top "What If Your Reaction Time Was 10x Faster?" 4.6M. Awaken (@awaken.studios):
+  10 videos ~657K avg, top "Can 2 People Really Restart Humanity?" 5.2M. dfydave (2 Nov) lists 6 more new what-if channels (IFOLOGY,
+  Jeremy Bearimy "Claude-assisted", Manifesting ~800K 2nd upload). Sci-fi/self-help = low fit; overlap with O30 only as a title shell:
+  "What if Dubai lost desalination for 7 days?" Use as a title test inside O30, not a new channel. Score 5.
+### O32 - SCORE 6/10 (re-confirm, no new card) - local-language animated sitcom
+- Animation Pgc (@animationpgc, Kenya, Swahili, 2022): 418K subs, 200 videos ~1.04M avg; "Bob Kichwa Ngumu" episodes 3.8-6.9M; +7.6M views/28 d
+  on 3 uploads. Proves a recurring cartoon character in a low-competition language can pull millions -> supports Pravasi Pappan (A).
+### Checked, low/no fit: Ai Short YouTube (@zero_qq-s4k, Feb 2026, ~167K avg, "Remix" AI shorts, score 3); Just Explained (0.9 yr, 284K avg,
+  "Every X Explained") = re-confirms 4 Dec card; DecodingYT (creator tips, 2023); UK-POV (parkour, stalled); OutlierKit trending (still Aug).
+### Radar 2026-12-08 (light; full radar is Mondays)
+- YouTube: July 2026 inauthentic-content clarification still newest. Facebook: Creator Fast Track (Mar 2026) still newest. No change.
+- Registry (video/animation/analytics/remotion): Motion, Stewdio, Picsart Media Studio - same as before. Nothing new and free.
+- vidIQ free list 5-20 Dec: 28 completed, 13 scheduled, 0 failed. 0 credits spent.

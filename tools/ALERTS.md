@@ -1,5 +1,18 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-08 (daily learning run) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 8/10): "Gulf Mega-Doc" - 10-15 min faceless engineering documentaries about Gulf mega-projects, with a QS's real costs.**
+- Proof: GoDocs (YouTube, ~2.7 years old): only 80.5K subscribers but ~629K average views over 60 videos (OutlierKit estimate, 7 Dec).
+  Top videos: "How a Country With Zero Rivers Drinks Water (Saudi Arabia)" 8.3M, "Why the Burj Khalifa Hasn't Collapsed Yet" 2.8M,
+  "Why Isn't Dubai's Palm Jumeirah Sinking?" 2.6M. Views 8x subscribers = the topic sells itself, not the channel.
+- Why it matters: our Burj Short got 98 views; the same subject as a 13-minute story got 2.8M. Gulf landmarks need the long story.
+  This is Mohamed's own world, and none of these channels give the real cost. Long-form also pays far more per view than Shorts.
+- Our version (Hidden Build long-form, 1 every 2 weeks): "Why doesn't the Palm sink?", "How does Dubai drink with no rivers?",
+  "How do you cool a city in 50 C?". Paradox title, code-drawn cutaways and maps, AI voice, cost section by Mohamed.
+- Free: PARTLY (our long-form engine exists; ~150 visuals per video; our first long-form got 2 views, so the title/thumbnail must change).
+  Prototype: tools/samples/gulf_megadoc_sample_2026-12-08.png (all figures are placeholders).
+- Needs Mohamed: yes/no to ONE test documentary ("Why doesn't the Palm sink?"), and 3-5 cost facts he can stand behind.
+
 ## 2026-12-08 (night discovery scout) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 7/10): "Same Budget, Two Choices" - dark split-screen reel, construction version.**
 - Proof: DEMIC's "Same start, same 10 coins, two very different endings" (top: SPENDS FIRST buys a car; bottom: BUILDS FIRST builds
