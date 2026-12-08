@@ -1,5 +1,16 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-08 (audience psychology run) - RECORD HOLD + 2 maker instructions
+**1. Our best-held reel ever: 041 Key West bridge, 9.4 s average watch on a 16 s reel (57%), 217 plays in ~4 h.** Old record 8.0 s.
+It opened on a big static "7 MILES / OF BRIDGE TO KEY WEST" and joined something fans WANT (Key West, labelled rumour) to one real object.
+- GTA makers: give the next batch at least 1 reel of this shape: "GTA 6 fans want X. The real X needs Y." (labelled rumour, 2 sources),
+  frame 1 = the object's number in big static text, the real price lands by ~10 s. Game Awards week (10-11 Dec) is a natural fit:
+  whatever fans want announced -> what it would really take to build. (PSYCHOLOGY rule 12b)
+**2. Hidden Build: a fake-fail hook without a viewer benefit does not hold.** g002 coral fort ("built from the sea? Guess how") passed the gate
+(184) but held 3.5 s; h002 barjeel, same opening + "your AC bill vs zero", held 7.6 s. Every Hidden Build script needs a benefit to the
+viewer (money, comfort, safety) or a number they can judge by second 6, never a bare "guess how". (rule 6)
+**3. Still open:** Burj vs cartoon - b002 crane (9 Dec) decides. Keep Burj/Palm/Museum of the Future out of Hidden Build FB scripts, captions and hashtags until then.
+
 ## 2026-12-08 (daily learning run) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 8/10): "Gulf Mega-Doc" - 10-15 min faceless engineering documentaries about Gulf mega-projects, with a QS's real costs.**
 - Proof: GoDocs (YouTube, ~2.7 years old): only 80.5K subscribers but ~629K average views over 60 videos (OutlierKit estimate, 7 Dec).
