@@ -186,3 +186,47 @@ neither has a public YouTube stats page we can reach (FB-only creators). Then fo
 - NEW lead (check only): "Home 2.1 - Procedural House Generator for Blender 5.2+" and "World Conceptor 2.0" by 3D Vision (5-19 Nov).
   Could generate Hidden Build / Secret Build houses in Blender (pip bpy) instead of drawing each by hand. Price/licence not checked yet.
 - vidIQ (free list, 30 Nov-20 Dec): 56 completed, 17 scheduled, 0 failed. Balance 5 credits; 0 spent.
+
+## Discovery 2026-12-08 (night scout, read-only, Page's FB Reels ~26 reels + TikTok For You ~17 videos + 8 FB video searches)
+Searches used (FB video search; TikTok search skipped, CAPTCHA history): "rich vs poor animation", "who gets paid construction",
+"cutaway how it's done", "money explained animation", "same salary two choices animation", "Dubai construction explained",
+"history explained animation", "GTA 6". Signal: feed gave the proof; ONE search ("same salary two choices") was the night's best
+signal because it showed how fast a format is being copied (6+ pages posting it within 24 h). Counts = reactions / comments / shares.
+### D1 - SCORE 7/10 - "Same budget, two choices" dark split-screen mannequin money reel -> construction version
+- DEMIC (FB, verified) "Same start, same 10 coins, two very different endings." 282K / 1.2K / 8.4K (3%). Dark stage, top half
+  "SPENDS FIRST" (faceless grey mannequin, 5 coins, buys a car), bottom half "BUILDS FIRST" (glowing mannequin, 1 coin, builds a
+  house, then buys the car anyway). Wordless + caption; caption ends "What did you learn about money from your parents?" (comment bait).
+- Copy wave (search, same night): RM Animation "Same salary. Different year." (5 h, AI), Shas Bizz "Two friends. Same salary in Dubai
+  (AED 15,000)" (6 h, AI, Dubai!), "5 Years Later" page (19 h), Stick Wisdom BD (4 h, AI), Stick words "Same $3,000 salary" (17 Nov),
+  "Same Salary, Different Life" page (Sep). -> HOT and SATURATING fast in personal finance. Free YES (PIL / engine).
+- Our edge (nobody found doing it): the CONSTRUCTION version on Hidden Build: "Same AED 2M. Two villa owners: one builds without a BOQ,
+  one prices it first"; "Same plot: lowest tender vs best tender"; "Same tower: pays retention on time vs holds it". QS truths, real AED.
+- RPM mid-high (finance/property), fit 9 (QS, Dubai), proof 282K + copy wave, speed risk (lane filling). Score 7.
+- Prototype: tools/samples/two_choices_sample_2026-12-08.png (figures are PLACEHOLDERS).
+### D2 - SCORE 6/10 - Map + brand-logo reels ("The Biggest Brands in Japan")
+- GeoMaps (FB) 528K / 11.7K / 31K shares (5.9%). Satellite map of Japan, each region lights yellow with the brand born there (Honda...).
+- Map lane already logged (29 Nov map sample). New twist = brands/companies per region. Ours: "Biggest companies born in each emirate /
+  GCC country", "Who built every Dubai landmark (contractor per tower)" - the contractor version fits Mohamed. Free YES. Score 6.
+### D3 - SCORE 5/10 - Regional-language "Psychology of Money" animation (Bangla)
+- গল্পে গল্পে মনস্তত্ত্ব "50K salary, still the wife runs the house! Psychology of Money explained in Bangla" 68.6K / 410 / 1.3K (16 Nov, 2:11).
+- Re-confirms the low-competition-language money lane. Malayalam pravasi-money version = overlaps Pravasi feelings / Payment Chain. Score 5.
+### D4 - SCORE 5/10 - News-hook cutaway ("Cutaway: How It Works")
+- New page posting a cutaway explainer on the day's business news: "Verizon just agreed to buy Fidium for $6.5B. What they're really buying
+  is glass" -> how fiber optics works (11 h, 1 reaction). No proof yet; the STRUCTURE (news line -> how the thing works) is good for Hidden
+  Build: "Dubai just awarded X -> how a metro tunnel is built". Watch, score 5.
+### Re-confirmed (no new card)
+- Ball-head feelings: No One Cares "Current life situation" (savings box "Day 1") 377K / 7.1K / 16K (4%) -> Pravasi feelings (3 Dec) still works.
+- AI life-advice quote reels everywhere (Stoic Wisdom Quotes AI "Money means nothing without these 6 things" 54.8K / 8.3K shares = 15%;
+  Kellis Carmichael 63.6K / 7.4K = 12%; Hiyaku Visuals 37.8K). High share rate, low RPM, no fit. Score 4.
+- "Life Reality" billionaire-tests-shoe-shiner staged series 1.4M / 18K; Ajmaltruth Malayalam-translated anime PV 708K; Amazon Prime
+  clip 216K. No fit.
+- Lee's A-Z Construction "Who got paid?" (cash reel) 158.4K / 5.8K (Aug) - construction-money curiosity again supports Payment Chain.
+- Stick Explainer posting "Every X Explained | Why It Sucks" long-form daily (Ep 6-8, AI) = Codist-style lane now copied on FB.
+- TikTok For You (GTA account): weak - fashion transition, money-counting (bitqix 149K), BMW listing 78K, Dubai ads (Geely, Sukoon, Yas,
+  Deliveroo). Nothing >= 7.
+### GTA 6 hooks (tonight)
+- TikTok "Grand Theft Auto VI" fan page: serialized fake-heist story over trailer/edit footage ("THE NEXT MORNING, 11:" ... "Gold Coast
+  Development" sign), 2.5K likes / 522 saves (21% save rate). Ours: "The Vice City heist, priced: what the Gold Coast Development tower
+  would cost to build" (Payment Chain/QS angle on a heist story).
+- KING GAMING GTA6 reel again 5K likes / 651 saves. FB "GTA 6" search: fan uploads only (fire-truck car wash, Tunisian streamer), all tiny.
+- Hook idea from DEMIC: "Same $40,000 in GTA 6: buy the garage or buy the car?" (split-screen two-choices, GTA prices vs real build cost).

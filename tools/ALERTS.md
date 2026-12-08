@@ -1,5 +1,16 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-08 (night discovery scout) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 7/10): "Same Budget, Two Choices" - dark split-screen reel, construction version.**
+- Proof: DEMIC's "Same start, same 10 coins, two very different endings" (top: SPENDS FIRST buys a car; bottom: BUILDS FIRST builds
+  a house): 282K reactions, 1.2K comments, 8.4K shares, in the Page's Reels feed tonight. A Facebook search the same night found 6+
+  pages posting copies within the last 24 hours (one already a Dubai "same AED 15,000 salary" version) = hot, but filling fast.
+- Our edge: nobody is doing the CONSTRUCTION version. "Same AED 2M, two villa owners: one builds without a BOQ, one prices it first",
+  "lowest tender vs best tender", "pays retention on time vs holds it". One QS truth per reel, 15-25 s, music, no voice needed.
+- Free: YES (PIL / our engine). Prototype: tools/samples/two_choices_sample_2026-12-08.png (ALL figures are placeholders).
+- Honest notes: personal-finance copies will flood this within weeks, so speed matters; our real AED numbers are what keep it original.
+- Needs Mohamed: yes/no to 2 test reels on Hidden Build this week, and real (rounded) figures he can stand behind for one villa example.
+
 ## 2026-12-07 (night discovery scout) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 7/10): "Payment Chain" - flat stickman "who works vs who gets paid" machine, on a Dubai site.**
 - Proof: MR Ali Stickman's "The employee sweats, the boss counts the coins!" (employee turns a wheel, a rope lifts coins to the

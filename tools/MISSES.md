@@ -29,6 +29,7 @@
 | 6 Dec (learning run) | re-check: Hidden Home bunker build (Mohamed 6 Dec) surfaced again as BunkerCore (7 months old, 684K subs, 403M views) -> "Secret Build", score 7 | now covered (channel + numbers found by us; the format came from Mohamed first) | - | vidIQ youtube-stats channel pages via WebSearch "vidiq youtube-stats <format>" = best dated source today |
 | 7 Dec night (scout) | - (found by us) flat stickman "hierarchy machine" (MR Ali Stickman 1.1M / 45K shares) -> "Payment Chain" QS money reels, score 7 | YES | - | FB search low-signal 9/9 terms again; feed gave every card. New terms: "who gets paid", "cutaway how it's done", "payment chain" |
 | 7 Dec (learning run) | - nothing new found first (best: O28 "Evolution of X" 6/10); no new Mohamed link to check; no earlier Mohamed format re-surfaced | NO | channels behind FB scout cards (MR Ali Stickman, Cut Open) have no public YouTube stats; listicle/format searches returned old channels | next hunt: search the scout card's exact caption on YouTube/TikTok to find the cross-posted channel; weekly radar moved to Mondays |
+| 8 Dec night (scout) | - (found by us) dark split-screen "same start, two choices" money reels (DEMIC 282K / 8.4K) + a same-night copy wave (6+ pages in 24 h) -> construction "Same Budget, Two Choices", score 7 | YES | - | new terms: "same salary two choices", "spends first builds first", "10 years later"; search for copy waves (many pages < 24 h old) = early saturation signal |
 
 ## 2 Dec 2026 — 6 links from Mohamed
 | # | Link | What it is | Did we find it first? |
