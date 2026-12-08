@@ -33,3 +33,4 @@
   - Kill rule REJECTED: keep GTA on YouTube. Instead FIND A WAY to get GTA YouTube views/viral (plan in tools/GTA_YT_RESCUE.md).
   - Game Awards same-day results Short Fri 11 Dec: YES (TikTok + Facebook; YouTube too if quota allows). Fri check-in makes it.
 - 7 Dec 2026: d003 AC bus stops APPROVED -> YT uI8NCmDgNgg + FB 18 s cut (AI label on), both public 10 Dec 17:00 UAE. Next free Hidden Build slot: 11 Dec.
+- 8 Dec 2026: b003 cube crush APPROVED for BOTH (YT + FB, Mohamed chose both despite cartoon FB test) -> YT 2T3n8yinwZ4 + FB 17 s cut, public 11 Dec 17:00 UAE. Next free Hidden Build slot: 12 Dec.
