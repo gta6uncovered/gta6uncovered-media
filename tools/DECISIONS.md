@@ -35,3 +35,4 @@
 - 7 Dec 2026: d003 AC bus stops APPROVED -> YT uI8NCmDgNgg + FB 18 s cut (AI label on), both public 10 Dec 17:00 UAE. Next free Hidden Build slot: 11 Dec.
 - 8 Dec 2026: b003 cube crush APPROVED for BOTH (YT + FB, Mohamed chose both despite cartoon FB test) -> YT 2T3n8yinwZ4 + FB 17 s cut, public 11 Dec 17:00 UAE. Next free Hidden Build slot: 12 Dec.
 - 9 Dec 2026: h003 yakhchal APPROVED -> YT -Xriy_Vu83E + FB 19 s cut (AI label on), public 12 Dec 17:00 UAE. Next free Hidden Build slot: 13 Dec. PC was off 9 Dec morning: only Chrome-based steps (YT stats, uploads, nightly scan) pause; scheduled posts and cloud agents unaffected.
+- 9 Dec 2026: Chrome tab group was recreated; old tab 1059555294 is GONE. Check-ins must call tabs_context_mcp (createIfEmpty) and use whatever tab id it returns.
