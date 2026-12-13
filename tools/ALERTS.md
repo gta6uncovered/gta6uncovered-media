@@ -1,5 +1,18 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-13 (audience psychology run) - Hidden Build FB is a Page problem + 2 maker instructions
+**1. Hidden Build Facebook: the content is fine, the Page lost its test pool.** Last 5 reels: 16, 5, 1, 1 (+ b001 4) plays, in BOTH styles
+(cartoon and AI image), with and without the Burj, even with the exact barjeel shape that got 235. The few who saw them watched 5-6.6 s, as
+much as the old passers. Same reels on YouTube: 521-1,300 views. So keep Hidden Build FB paused and, when Mohamed can, check in Chrome:
+Professional dashboard > Page status / restrictions; open one reel > ... > "Why is this not recommended"; Settings > Reels eligibility.
+Do not change Hidden Build scripts because of the FB zeros. (PSYCHOLOGY rule 10)
+**2. Every maker: add a one-word verdict to the hook or the end.** "Genius or crazy?", "Worth it or a waste?", "Fair or a scam?" right after
+one concrete fact. Hidden Build Shorts with it: 4 of 5 got 521-1,300 YouTube views; the 3 before without it 63-136. GTA reels that END on a
+ratio verdict ("~276x more. Fair or a scam?") = 33% replays, our record. Verdict on the object, never on a person or company. (rule 8)
+**3. GTA FB: lead with a BIG in-game price, never "$0 / free".** 4 of 4 in-game-price reels passed, but the "$0 hotel room" was our weakest
+passer ever (138 plays, 5.6 s) - no shocking number on frame 1 and 4 numbers in 15 s. Big in-game number on frame 1, max 2 numbers, end on a
+ratio. (rules 9, 11, 12)
+
 ## 2026-12-13 (night discovery scout) - NEW FORMAT FOUND
 **1. NEW FORMAT FOUND (score 8/10): "Backyard Build" - 3D "How A [plain thing] In Your Backyard Becomes A [dream build].." Shorts.**
 - Proof: The Building Box (TikTok) posted its first video on 18 Oct 2026. In 8 weeks: 66K followers, 4.1M likes, and videos of
