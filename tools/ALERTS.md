@@ -1,5 +1,18 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-13 (night discovery scout) - NEW FORMAT FOUND
+**1. NEW FORMAT FOUND (score 8/10): "Backyard Build" - 3D "How A [plain thing] In Your Backyard Becomes A [dream build].." Shorts.**
+- Proof: The Building Box (TikTok) posted its first video on 18 Oct 2026. In 8 weeks: 66K followers, 4.1M likes, and videos of
+  22.5M ("How An Active Volcano Turns Into A Lava River In Your Backyard.."), 7.4M (hill -> swimming cave), 6.5M (glass bridge), 6.3M.
+  We saw its glass-bridge video at 287K on 29 Nov; it is now 6.5M and the channel is the fastest build format we have tracked.
+  Copies are starting (KudaBuild "how a house is built in 60 seconds", Couple Code skyscraper).
+- How it makes money: the bio sends viewers to its own app, not only ad revenue.
+- Our version (Hidden Build): real Dubai villa builds with the right step order and a QS cost tag - "How a sandy corner of your villa plot
+  becomes a sunken pool..", "...a car park becomes a basement cinema..". The fantasy channels never say what it costs; Mohamed can.
+- Free: YES for frames (PIL, made tonight), motion via Blender or Claude-written 3D code (free, needs a learning run to test).
+  Prototype: tools/samples/backyard_build_sample_2026-12-13.png (the AED figure is a placeholder).
+- Needs Mohamed: yes/no to 2 test Shorts on Hidden Build, and one real rounded AED figure for a villa plunge pool he can stand behind.
+
 ## 2026-12-08 (audience psychology run) - RECORD HOLD + 2 maker instructions
 **1. Our best-held reel ever: 041 Key West bridge, 9.4 s average watch on a 16 s reel (57%), 217 plays in ~4 h.** Old record 8.0 s.
 It opened on a big static "7 MILES / OF BRIDGE TO KEY WEST" and joined something fans WANT (Key West, labelled rumour) to one real object.

@@ -235,3 +235,57 @@ Method: dfydave "Claude AI channels" list (2 Nov) -> OutlierKit channel pages; v
 - YouTube: July 2026 inauthentic-content clarification still newest. Facebook: Creator Fast Track (Mar 2026) still newest. No change.
 - Registry (video/animation/analytics/remotion): Motion, Stewdio, Picsart Media Studio - same as before. Nothing new and free.
 - vidIQ free list 5-20 Dec: 28 completed, 13 scheduled, 0 failed. 0 credits spent.
+
+
+## Discovery 2026-12-13 (night scout, read-only, Page's Chrome: FB Reels ~32 reels + TikTok For You ~20 videos + 8 FB video searches + 4 TikTok searches)
+Searches (FB video): how it's built, crayon animation story, Malayalam AI video, Google Flow AI video, site engineer life, cartoon true story,
+money explained, GTA 6 -> low-signal again (old posts, nothing >= 100K). TikTok search: NO CAPTCHA tonight (4 queries: gta 6 trailer 3,
+how it's built 3d animation, AI story series part 1, The Building Box) -> TikTok search gave the best card. FB UI is in Malayalam; FB search
+runs as the Hidden Build Page.
+### C1 - SCORE 8/10 (ESCALATED) - "Backyard Build": 3D isometric "How A [plain thing] In Your Backyard Becomes A [dream build].."
+- The Building Box (TikTok @thebuildingbox): first video 18 Oct 2026 (= 8 weeks old), 66K followers, 4.1M likes. Popular: "How An Active
+  Volcano Turns Into A Lava River In Your Backyard.." 22.5M views; hill -> swimming cave 7.4M; glass bridge over a canyon 6.5M (we saw this one
+  at 287K on 29 Nov); kiddie pool on a cliff -> glass-bottom pool 6.3M; trench -> alligator moat 4M; roof hole -> 3-storey waterfall 3.5M;
+  lagoon -> shark tunnel 3.3M. Early posts: hole -> swimming pool 1.5M, basement 124K, roof 71K = it took ~1 week to find the "dream" angle.
+- Format: 3D low-poly/semi-real Blender look, one bald avatar "you", 30-60 s, build steps, one big kinetic word per beat ("to", "just", "wet",
+  "boils", "Submerged"), music, no voice. Title shell "How A X In Your Backyard Becomes A Y.." (two dots, impossible Y).
+- Money mechanic: bio link to its own app (thebuildingbox.app) = content -> app funnel, not just ad revenue.
+- Copiers already: KudaBuild "How a house is built, explained in 60 seconds" (Blender, 15 Nov, top liked), Couple Code skyscraper, Latent Reels.
+- Ours (Hidden Build): Dubai villa versions with a QS cost tag: "How a sandy corner of your villa plot becomes a sunken pool..", "...a car
+  park becomes a basement cinema..", "...a flat roof becomes a sky garden that doesn't leak.." Real step order + AED (Mohamed) = what the
+  fantasy channels lack. Also merges 29 Nov cutaway (D) + 6 Dec Secret Build.
+- Free: PARTLY -> YES. PIL fake-3D frame tonight; motion via Blender (pip bpy) or Claude-written Three.js rendered with Playwright
+  (Futurepedia 20 Nov: "Claude can make real 3D animations now... 37 ready-made styles"; nocode.joshua 18 Oct). RPM: TikTok/FB Shorts low,
+  home-improvement mid. Fit 9. Proof 10 (22.5M in 8 weeks). Score 8. Prototype: tools/samples/backyard_build_sample_2026-12-13.png (AED placeholder).
+### C2 - SCORE 6/10 - December "your year in hours" story reel
+- Mufti Menk x Quranly (TikTok For You): "If your phone showed you your year... 900 hours of gaming, 9 hours with his Baba" 199.9K likes /
+  22K saves / 18K shares (9%). Sponsored app ad, but the SHELL (a year as hour-counters) is seasonal now.
+- Ours: "A pravasi's 2026 in hours: 2,600 h on site, 480 h in traffic, 30 h on video calls home" (numbers from Mohamed / labelled estimates).
+  Free YES (PIL counters). Fit 8, RPM low, window closes ~5 Jan. Re-confirms 1 Dec "Wrapped" card (was 5) -> 6.
+### C3 - SCORE 5/10 - AI "impossible satisfying" reels own the FB feed tonight
+- Xinfu "Balancing on a Pole Atop a Rolling Barrel!" (AI label) 4.1M / 39.9K / 79K shares; Dondon Basig "Rice Dance" (AI) 3M / 42.6K / 157K
+  (5.2%); Oddly Learned "Christmas tree bloom out of fireworks" (AI) 718K / 9.9K / 105K (14.6% shares). Plantedinthegarden 4M / 92K (unlabelled).
+- Needs paid video models (or Flow free quota), low RPM, no fit, every page copying. Watch only. Score 5.
+### C4 - SCORE 5/10 - Stickman business-trick stories (re-confirm)
+- Stickmen (AI label) "Everyone thought he was crazy" (cold water $2 stall vs 'salty chips FREE' stall) 25.6K; Stash Stick "Don't Start a
+  Business Until You Know These 5 Things" 11.3K / 1.3K shares (11.5%). Construction version = "the contractor who gave the BOQ free". Free YES.
+  Lane flooded (see 5 Dec). Score 5.
+### C5 - SCORE 4/10 - AI micro-drama serials ("Part 1") incl. Malayalam
+- TikTok search "AI story series part 1": AI fruit-drama "Part 1" posts 22 h and 3 d old marked Top liked (juicy plot, LUMI, soulmorph);
+  "THE WAREHOUSE SYSTEM EP.1". FB Malayalam: aikalikudukka "THE KING IS BACK PART 5" 233 (9 h), Ari studios "Mrs. Sheru PART 2" 1.6K,
+  TalkDigital Ai Malayalam family drama 1.1K / 219 comments. Malayalam AI serials exist but are still small. Paid video models. Score 4, watch.
+### Re-confirmed / money mechanics (no new card)
+- Ball-head feelings: No One Cares "Much Needed" 1.4M / 5.8K / 154K shares (11%) -> Pravasi feelings (3 Dec) still the strongest share engine.
+- Comment-keyword funnel: Freelance it services "Want the setup? Comment STEPS" 3.2K reactions / 3.3K comments (comments > reactions!);
+  Ash Teaches AI Internet Money reposts a Zack D. Films 3D clip ("one shovel, no stopping") for 708 comments = repost + keyword funnel.
+- Grow-food reels: Keep on Growin' 73.2K / 6.9K shares (9.4%); Agrotonomy Tower Farms 110K. Low fit.
+- TikTok For You (GTA account): CazeTV AI-made Neymar clip 955.8K / 57K shares (real person - not for us); car-girl, UFC, Dubai supercar
+  rentals, Mall of the Emirates ad, StarVisitorEarth alien-POV "Why can't humans just move to Jupiter?" 10.2K (10% saves). Nothing >= 7.
+### GTA 6 hooks (tonight)
+- Building Box shell on GTA: "How an empty lot in Vice City becomes a Gold Coast tower.. (and what it would really cost)" - fantasy build +
+  QS price, same rule as 041 Key West bridge (fans want X -> real X needs Y).
+- GTA WORLD (TikTok, 2 d ago) "GTA 6's First Story DLC Just Got Teased... Is That The Weeknd?" 13.7K likes = DLC-rumour appetite right after
+  Game Awards week. Only with 2 sources and a "rumour" label.
+- Six Coast "GTA 6 Trailer 1 (2023) vs Trailer 3 (2026) - which looked better?" = comparison + comment question; ours: "Vice City 2023 vs
+  2026: which buildings changed?" (side-by-side, no claims beyond the footage).
+- TikTok "GTA 6 trailer 3" search: top liked are fan edits 70K / 36.3K (May); "GTA6 Extended look police chase" 4.6K. No new official info seen.
