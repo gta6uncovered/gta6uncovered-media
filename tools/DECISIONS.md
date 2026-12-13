@@ -39,3 +39,9 @@
 - 9 Dec 2026: Mohamed: Claude credit low -> PAUSE ALL scheduled tasks for 2 days, restart after Sat 12 Dec 6 PM UAE. Disabled: psychology, HB maker, trading brief, nightly scan, daily learning, GTA batch. Daily check-in moved to Sat 12 Dec 18:05 UAE as 'Resume all scheduled tasks' (re-enables everything). Skipped: Thu 10 Dec GTA batch, Fri 11 Dec Game Awards results Short. Already-scheduled posts (vidIQ/YouTube/Facebook) still go out.
 - 13 Dec 2026: resumed after pause. Re-enabled: HB maker, trading brief, nightly scan, daily learning, GTA batch (next Mon 14 Dec). Audience Psychology agent (trig_01E8FtcqHibH4wL5wBz4MFoi) still OFF - auto mode blocked re-enabling; ask Mohamed.
 - 13 Dec 2026: Mohamed chose Chrome 'Browser 1' (deviceId 2b9644b4-4405-45bc-bdb1-1a8893c611a8) for all YouTube Studio / Facebook / scan work. Call select_browser with it if asked. Audience Psychology agent re-enabled 13 Dec (Mohamed: 'all back on track') -> all 6 tasks ON.
+- 13 Dec 2026: Mohamed chose plan "A" + "keep learning always. We have to be the number 1 viral video creator in the near future - keep that in mind."
+  - GOAL STATEMENT for every agent: become the #1 viral faceless video creator; learn every day; copy what our own numbers prove.
+  - Hidden Build: 2 Shorts/day (daily maker makes 2 per run: 1 cartoon b### + 1 from d/h/g). YouTube slots 9:00 AM and 5:00 PM UAE. Hidden Build FACEBOOK PAUSED until the Page status check (reach fell to 0-14 on the last 5 reels).
+  - GTA: smaller. Facebook 2 reels/day (1 PM, 7 PM). YouTube + TikTok 1 Short/day (7 PM), help/tip/news first, 0% trailer. Mon batch ~6 videos, Thu batch ~8. Weekly long video dropped for now.
+  - Credit savings: nightly discovery scan every 2nd day (odd dates), daily learning every 2nd day (even dates). Audience Psychology agent stays DAILY (keep learning always).
+  - "Morning brief" + "Heartbeat" tasks (created 11 Dec, not by this project) use credits too - asked Mohamed whether to keep them.

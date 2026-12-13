@@ -1,3 +1,5 @@
+> NORTH STAR (Mohamed, 13 Dec 2026): become the number 1 viral faceless video creator. Keep learning every day; our own numbers beat outside opinion; copy what wins, kill what doesn't, fast.
+
 # Audience Psychology Playbook (living document)
 Owner: Audience Psychology agent (daily scheduled task, 23:17 UAE). Started 2 Dec 2026 at Mohamed's request:
 "their psychology and requirements change frequently - learn along and use it to hook and entertain them."
