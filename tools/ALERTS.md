@@ -1,5 +1,26 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-14 (daily learning run) - NEW FORMAT FOUND (2 cards, both 7/10)
+**1. NEW FORMAT FOUND (7/10): "Your Fixes vs the Storm" - a villa upgraded from viewers' comments, then tested against a UAE weather event.**
+- Proof: Oddly Engineered (YouTube, joined 29 Sep 2026 = 2.5 months): 29.1M views on 83 videos (~350K each), 40.5K subs. Shorts like
+  "Flat Truck vs Raised Truck Against a Tornado" 1.2M (3 Dec) and "TIV 2 or Dominator" 1.97M. Its series are BUILT FROM COMMENTS
+  ("Tornado Truck V8 Built From Your Comments", "We Built Joker 3 From Your Top Comment").
+- Why it matters for us: our reels get 0 comments. This format gives the comment a job (your fix goes into the next episode).
+- Our version (Hidden Build): "Villa V1 vs a Dubai rainstorm" -> V2 with your fixes (raised plinth, roof drains, flood barrier) -> V3,
+  each fix with a QS cost. Also "Your fixes vs a Vice City hurricane" for GTA.
+- Honest limits: its building episodes are its weakest (49-83K); vehicles win. Shorts pay little (~$1.4K/month on ~15M monthly views).
+- Free: PARTLY (frames now; physics motion via Blender, not yet tested). Prototype: tools/samples/your_fixes_storm_sample_2026-12-14.png
+  (figures are placeholders).
+**2. NEW FORMAT FOUND (7/10): "Never ..." Shorts - one rule + the hidden engineering reason.**
+- Proof: Furhitect (YouTube, joined 21 Nov 2026 = 3 weeks): 11.8M views on ~40 Shorts. "Never Keep a Rabbit in a Hutch" 3.65M, "Never Put
+  Gravel in an Axolotl Tank" 1.85M, "Never Put the Door in the Middle of a Dog House" 213K. Pet-housing design, Shorts only.
+- Our version: a hook shell for Hidden Build: "Never put the AC unit in a closed courtyard", "Never pour a slab at 2 PM in a Dubai summer",
+  "Never pay the last 10% before the snag list". GTA: "Never buy a GTA 6 garage before BuckMe Gold".
+- Free: YES (same engine as Hidden Build). Prototype: tools/samples/never_sample_2026-12-14.png (claim to be checked by Mohamed).
+- Needs Mohamed: pick ONE of these two (or neither) for 2 test Shorts, and confirm or correct the "Never" claims before anything is made.
+**FYI (YouTube, from 1 Feb 2027):** Partners also need an activity floor (1,000 watch hours/year OR 1M Shorts views/90 days OR 2 long videos
+or 5 Shorts per 90 days). Since 4 Dec, fully AI-generated music no longer earns subscription money - keep our music licensed or non-AI.
+
 ## 2026-12-13 (audience psychology run) - Hidden Build FB is a Page problem + 2 maker instructions
 **1. Hidden Build Facebook: the content is fine, the Page lost its test pool.** Last 5 reels: 16, 5, 1, 1 (+ b001 4) plays, in BOTH styles
 (cartoon and AI image), with and without the Burj, even with the exact barjeel shape that got 235. The few who saw them watched 5-6.6 s, as

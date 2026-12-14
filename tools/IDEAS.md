@@ -111,103 +111,18 @@
   construction-machine cartoons (Tiny Truck Stories, Construction Site) - parked.
 - Radar 6 Dec: FB monetisation = invite-only after 60-90 days compliant posting, no watermarks; no new YT rule; registry unchanged.
 
-## Discovery 2026-12-07 (night scout, read-only, Page's Chrome)
-Sources: FB Reels feed (29 reels), TikTok For You (~22 videos, low signal, no CAPTCHA on the feed), FB video search x 9 terms:
-"site engineer life", "cutaway animation how it works", "relatable work humor animation", "3D animation engineering explained",
-"AI story series part", "money explained animation", "Malayalam AI video", "satisfying build timelapse", "GTA 6".
-TikTok search skipped (CAPTCHA history). FB search low-signal again: every strong card came from the Reels feed.
-Note: reel post dates are not shown in the Reels viewer; ages are unknown unless stated.
-
-### D1 - SCORE 7/10 - NEW (ESCALATED) - "Payment Chain": flat 2D stickman "hierarchy machine" (who works vs who gets the money)
-- Proof: MR Ali Stickman (FB, AI label) "The employee sweats, the boss counts the coins!" - 1.1M reactions / 8K comments / 45K shares (4.1%).
-  Flat office cartoon: employee turns a wheel, a rope lifts coins to the manager and the boss, who counts them. One visual metaphor, no voice, 1 caption.
-- Format: 10-20 s, one static set + 2-3 moving parts (wheel, rope, coins), white round-head stickmen with role labels, bottom caption, music + SFX.
-- Free? YES (PIL frames / our engine; Blender not needed). RPM: low-mid (work/money comedy; higher if it leads to money explainers).
-- Fit 9: construction payment chain is Mohamed's QS core (retention, pay-when-paid, variations, back-to-back, final account). Nobody we
-  have seen draws the SITE money chain; the office version already has 1M+ proof. Score: proof 9 x free 9 x RPM 5 x fit 9 -> 7.
-- Prototype: samples/payment_chain_sample_2026-12-07.png (building cutaway: labourer cranks, money rises to developer, QS holds 5% retention).
-- Risk: "boss bad / worker good" can read as bitter; keep it factual and funny, no named companies.
-### D2 - SCORE 6/10 - 3D cutaway "how it's done" in a non-construction niche (gardening)
-- Cut Open (FB) "Potatoes with no digging, just a pile of hay" - 28.3K / 423 / 4.5K shares (16%). Clean low-poly 3D cutaway of soil layers,
-  bold top label "NO DIGGING", word-by-word captions. Shows the cutaway style travels to any "how it works" topic and earns high shares.
-- Free PARTLY (Blender pip bpy). Supports Hidden Build's cutaway style; topic outside Mohamed's fit -> 6. No new channel needed.
-### D3 - SCORE 6/10 - Bilingual "learn English" phrase reels (high share rate)
-- bright0gioitienganh (FB, Vietnamese learner page, Shopee affiliate) "If you can't find true love." - 225K / 2.9K / 43K shares (19%).
-- Re-confirms 1 Dec "Dubai Site Arabic" (language cards keep the highest share rate). Money mechanic: affiliate book link (Shopee). Score 6.
-### D4 - SCORE 5/10 - Cartoon animated over someone else's credited funny audio
-- whatthefun animation (FB, verified) "Work-life chaos" animating HRManifesto audio (credited "AC") - 94.5K / 993 / 7K (7.4%), 6 Oct.
-- Free PARTLY (needs permission/credit for audio; our own voice would be safer). Office humor, fit 6. Score 5.
-### D5 - SCORE 5/10 - AI quote/poetry reels
-- Whisprs (FB, AI label) "Be happy in what you have" - 492K / 2.4K / 49K shares (10%). Short sad quote over moody AI visuals.
-- Free PARTLY (PIL text over our own images). Low RPM. Malayalam pravasi-quote version = overlaps Pravasi feelings (3 Dec). Score 5.
-### D6 - SCORE 4/10 - AI anime outdoor cooking ASMR (Gentle Days Studio, AI label) "Stone-Grilled Stuffed Squid" 894K / 1K / 7.7K.
-- Needs AI video credits; no fit. Score 4.
-### D7 - SCORE 3/10 - AI eye-candy: "This Bird Looks Too Beautiful to Be Real" (Hey Chuchu 0.2, AI) 5.1M / 49.2K / 268K shares;
-  cozy rain room (Zohra Stacey) 357K / 18K; TikTok highjack luxury/money edit 1.4M likes / 163K saves / 83K shares. Huge but no fit, not free. Score 3.
-### Notes (no card)
-- Homestead993 "Three Sisters planting" 173K / 10K (5.8%) -> linktree to a paid backyard guide = reel -> e-book funnel again (as 6 Dec Alt Ordo).
-- Stickman lane still crowded: Anglais facile 01 stickman joke 25.5K / 2.1K; StickMania (AI) daily posts ~1 reaction; Unethical.stickmansjr
-  (Flipkart affiliate) 5.3K / 751. The concept (real joke / real truth) matters more than the stickman style.
-- Engineering Explained "flat four engine" 69.9K / 65K shares (old, 2018) - mechanical explainers get massive shares on FB.
-- Malayalam AI serials: വാലില്ലാകഥകൾ now "കിങ്ങിണി" new serial (5-10 reactions); Cini magic "Episode 30" Malayalam AI romance (50). Still tiny.
-- TikTok For You: Dubai list reels (Yalla_Dubai "30 places", 1.1K saves of 1.2K likes = save-heavy); "Dubai: My Second Home Part 640" 18K
-  (Malayali-style daily Dubai series at part 640 = consistency works); Python/OpenCV "AI attention tracker" coding demos 10K.
-
-### GTA 6 hooks (FB "GTA 6" search, 7 Dec - all fresh, tiny counts)
-- "Who taught you to lane-split in GTA 6?" (Fhenix Gaming, night highway, distance counter) -> ours: "Lane-splitting a Vice City highway: what that road cost to build".
-- GTA 6 stickman edits (Stick Cartoon) -> a Payment Chain GTA joke: "Who really gets paid for a Vice City heist?".
-- TikTok "4K 60FPS RDR2 DLSS 5" (KING GAMING) -> "Will GTA 6 get DLSS 5 on PC? What a 60 FPS rig costs in AED".
-
-
-## Outliers 2026-12-07 + Radar (condensed 8 Dec; full text in git history)
-- O28 (6) "Evolution of X (Animated)" (Tell It Animated, 2017, ~6.4M avg) -> "Evolution of the Dubai Villa 1960-2026" long-form, free YES.
-- O29 (5) "A Day on Site in <era>" POV history - no proof numbers. Checked/stalled: AmazingViz, Construction Site RC, Mallu Explainer.
-- Radar 7 Dec: no new YT/FB rule (July inauthentic clarification, Creator Fast Track Mar); lead to check: Blender "Home 2.1" procedural houses.
-
-## Discovery 2026-12-08 (night scout, read-only, Page's FB Reels ~26 reels + TikTok For You ~17 videos + 8 FB video searches)
-Searches used (FB video search; TikTok search skipped, CAPTCHA history): "rich vs poor animation", "who gets paid construction",
-"cutaway how it's done", "money explained animation", "same salary two choices animation", "Dubai construction explained",
-"history explained animation", "GTA 6". Signal: feed gave the proof; ONE search ("same salary two choices") was the night's best
-signal because it showed how fast a format is being copied (6+ pages posting it within 24 h). Counts = reactions / comments / shares.
-### D1 - SCORE 7/10 - "Same budget, two choices" dark split-screen mannequin money reel -> construction version
-- DEMIC (FB, verified) "Same start, same 10 coins, two very different endings." 282K / 1.2K / 8.4K (3%). Dark stage, top half
-  "SPENDS FIRST" (faceless grey mannequin, 5 coins, buys a car), bottom half "BUILDS FIRST" (glowing mannequin, 1 coin, builds a
-  house, then buys the car anyway). Wordless + caption; caption ends "What did you learn about money from your parents?" (comment bait).
-- Copy wave (search, same night): RM Animation "Same salary. Different year." (5 h, AI), Shas Bizz "Two friends. Same salary in Dubai
-  (AED 15,000)" (6 h, AI, Dubai!), "5 Years Later" page (19 h), Stick Wisdom BD (4 h, AI), Stick words "Same $3,000 salary" (17 Nov),
-  "Same Salary, Different Life" page (Sep). -> HOT and SATURATING fast in personal finance. Free YES (PIL / engine).
-- Our edge (nobody found doing it): the CONSTRUCTION version on Hidden Build: "Same AED 2M. Two villa owners: one builds without a BOQ,
-  one prices it first"; "Same plot: lowest tender vs best tender"; "Same tower: pays retention on time vs holds it". QS truths, real AED.
-- RPM mid-high (finance/property), fit 9 (QS, Dubai), proof 282K + copy wave, speed risk (lane filling). Score 7.
-- Prototype: tools/samples/two_choices_sample_2026-12-08.png (figures are PLACEHOLDERS).
-### D2 - SCORE 6/10 - Map + brand-logo reels ("The Biggest Brands in Japan")
-- GeoMaps (FB) 528K / 11.7K / 31K shares (5.9%). Satellite map of Japan, each region lights yellow with the brand born there (Honda...).
-- Map lane already logged (29 Nov map sample). New twist = brands/companies per region. Ours: "Biggest companies born in each emirate /
-  GCC country", "Who built every Dubai landmark (contractor per tower)" - the contractor version fits Mohamed. Free YES. Score 6.
-### D3 - SCORE 5/10 - Regional-language "Psychology of Money" animation (Bangla)
-- গল্পে গল্পে মনস্তত্ত্ব "50K salary, still the wife runs the house! Psychology of Money explained in Bangla" 68.6K / 410 / 1.3K (16 Nov, 2:11).
-- Re-confirms the low-competition-language money lane. Malayalam pravasi-money version = overlaps Pravasi feelings / Payment Chain. Score 5.
-### D4 - SCORE 5/10 - News-hook cutaway ("Cutaway: How It Works")
-- New page posting a cutaway explainer on the day's business news: "Verizon just agreed to buy Fidium for $6.5B. What they're really buying
-  is glass" -> how fiber optics works (11 h, 1 reaction). No proof yet; the STRUCTURE (news line -> how the thing works) is good for Hidden
-  Build: "Dubai just awarded X -> how a metro tunnel is built". Watch, score 5.
-### Re-confirmed (no new card)
-- Ball-head feelings: No One Cares "Current life situation" (savings box "Day 1") 377K / 7.1K / 16K (4%) -> Pravasi feelings (3 Dec) still works.
-- AI life-advice quote reels everywhere (Stoic Wisdom Quotes AI "Money means nothing without these 6 things" 54.8K / 8.3K shares = 15%;
-  Kellis Carmichael 63.6K / 7.4K = 12%; Hiyaku Visuals 37.8K). High share rate, low RPM, no fit. Score 4.
-- "Life Reality" billionaire-tests-shoe-shiner staged series 1.4M / 18K; Ajmaltruth Malayalam-translated anime PV 708K; Amazon Prime
-  clip 216K. No fit.
-- Lee's A-Z Construction "Who got paid?" (cash reel) 158.4K / 5.8K (Aug) - construction-money curiosity again supports Payment Chain.
-- Stick Explainer posting "Every X Explained | Why It Sucks" long-form daily (Ep 6-8, AI) = Codist-style lane now copied on FB.
-- TikTok For You (GTA account): weak - fashion transition, money-counting (bitqix 149K), BMW listing 78K, Dubai ads (Geely, Sukoon, Yas,
-  Deliveroo). Nothing >= 7.
-### GTA 6 hooks (tonight)
-- TikTok "Grand Theft Auto VI" fan page: serialized fake-heist story over trailer/edit footage ("THE NEXT MORNING, 11:" ... "Gold Coast
-  Development" sign), 2.5K likes / 522 saves (21% save rate). Ours: "The Vice City heist, priced: what the Gold Coast Development tower
-  would cost to build" (Payment Chain/QS angle on a heist story).
-- KING GAMING GTA6 reel again 5K likes / 651 saves. FB "GTA 6" search: fan uploads only (fire-truck car wash, Tunisian streamer), all tiny.
-- Hook idea from DEMIC: "Same $40,000 in GTA 6: buy the garage or buy the car?" (split-screen two-choices, GTA prices vs real build cost).
-
+## Discovery 2026-12-07 / 12-08 night + Outliers 2026-12-07 (condensed 14 Dec; full text in git history)
+- 7 Dec D1 (7, ESCALATED) "Payment Chain": flat stickman hierarchy machine (MR Ali Stickman 1.1M / 45K shares) -> site money chain
+  (retention, pay-when-paid) -> payment_chain_sample. D2 (6) 3D cutaway gardening (Cut Open 16% shares) = cutaway travels. D3 (6) bilingual
+  phrase cards 19% shares (= Dubai Site Arabic). D4-D7 (3-5) cartoon over credited audio, AI quotes, AI cooking ASMR, AI eye-candy.
+- 8 Dec D1 (7, ESCALATED) "Same Budget, Two Choices": DEMIC split-screen 282K + 6-page copy wave in 24 h -> construction version (BOQ vs no
+  BOQ, lowest vs best tender) -> two_choices_sample. D2 (6) map + brand-logo per region (GeoMaps 528K) -> "contractor per landmark".
+  D3 (5) Bangla Psychology of Money. D4 (5) news-hook cutaway ("X just bought Y -> how the thing works").
+- Notes: reel -> e-book funnels (Homestead993); Stick Explainer copying "Every X Explained" daily; "Dubai: My Second Home Part 640"
+  (consistency); Malayalam AI serials still tiny; ball-head feelings still 377K.
+- GTA hooks: lane-split highway cost; "Who really gets paid for a Vice City heist?"; DLSS 5 rig in AED; "Same $40,000: garage or car?";
+  heist story priced via Gold Coast Development tower.
+- O28 (6) "Evolution of X (Animated)" -> "Evolution of the Dubai Villa 1960-2026"; O29 (5) "A Day on Site in <era>". Radar 7 Dec: no change.
 
 ## Outliers 2026-12-08 (daily learning run, free web only; OutlierKit/vidIQ figures are their own estimates)
 Method: dfydave "Claude AI channels" list (2 Nov) -> OutlierKit channel pages; vidIQ youtube-stats via WebSearch. Listicles skipped.
@@ -221,11 +136,7 @@ Method: dfydave "Claude AI channels" list (2 Nov) -> OutlierKit channel pages; v
   "How do you cool a city of 4M in 50 C?" (district cooling). Code-drawn cutaways + maps + Kokoro voice; 1 every 2 weeks.
 - Free PARTLY (13 min = ~150 visuals; engine_long.py exists, lf001 got 2 views so packaging must change: paradox title + map thumbnail).
 - RPM high (doc/engineering, US/UK audience ~$5-10). Fit 10. Prototype: tools/samples/gulf_megadoc_sample_2026-12-08.png (placeholders).
-### O31 - SCORE 5/10 - Animated "What If" long-form wave (2026)
-- Ifverse (@IfverseTales): 60.3K subs, 32 videos, ~297K avg, top "What If Your Reaction Time Was 10x Faster?" 4.6M. Awaken (@awaken.studios):
-  10 videos ~657K avg, top "Can 2 People Really Restart Humanity?" 5.2M. dfydave (2 Nov) lists 6 more new what-if channels (IFOLOGY,
-  Jeremy Bearimy "Claude-assisted", Manifesting ~800K 2nd upload). Sci-fi/self-help = low fit; overlap with O30 only as a title shell:
-  "What if Dubai lost desalination for 7 days?" Use as a title test inside O30, not a new channel. Score 5.
+### O31 - SCORE 5/10 - Animated "What If" long-form wave (Ifverse ~297K avg, Awaken ~657K avg): low fit; title shell inside O30 only.
 ### O32 - SCORE 6/10 (re-confirm, no new card) - local-language animated sitcom
 - Animation Pgc (@animationpgc, Kenya, Swahili, 2022): 418K subs, 200 videos ~1.04M avg; "Bob Kichwa Ngumu" episodes 3.8-6.9M; +7.6M views/28 d
   on 3 uploads. Proves a recurring cartoon character in a low-competition language can pull millions -> supports Pravasi Pappan (A).
@@ -289,3 +200,48 @@ runs as the Hidden Build Page.
 - Six Coast "GTA 6 Trailer 1 (2023) vs Trailer 3 (2026) - which looked better?" = comparison + comment question; ours: "Vice City 2023 vs
   2026: which buildings changed?" (side-by-side, no claims beyond the footage).
 - TikTok "GTA 6 trailer 3" search: top liked are fan edits 70K / 36.3K (May); "GTA6 Extended look police chase" 4.6K. No new official info seen.
+
+
+## Outliers 2026-12-14 (daily learning run, free web only; vidIQ youtube-stats figures are their own estimates, read 14 Dec)
+Method: WebSearch "vidiq youtube-stats <format> 2026 joined" -> channel + /videos pages (best source again). Listicles skipped (undated).
+### O33 - SCORE 7/10 (ESCALATED) - "Your Fixes vs the Storm": one vehicle/building upgraded from viewers' comments, then tested vs a disaster
+- Oddly Engineered (@oddlyengineeredanimations, joined 29 Sep 2026 = 2.5 months): 40.5K subs, 29.1M views, 83 videos (~350K/video),
+  ~503K views/day. 47 of the last 48 uploads are Shorts (one 8:19 long-form). Top: "TIV 2 vs Dominator 3: How They Survive Tornados" 2.2M,
+  "TIV 2 or Dominator: Which One Holds Its Ground?" 1.97M, "Why Titus Flew and TIV-2 Didn't" 1.55M, "Flat Truck vs Raised Truck Against a
+  Tornado" 1.21M (3 Dec). Series mechanic: "Tornado Truck V8 Built From Your Comments", "We Built Joker 3 From Your Top Comment", "1,500
+  Comments Built This Tornado Truck (Part 6)" = comments are the script. Also rode GTA 6 ("If GTA 6 Had a Storm Chaser Mission" 144K).
+- Weak spots: BUILDING episodes are its smallest ("Beach House Designed to Fall Apart on Purpose" 49K, "Why Tornado Shelters Are Built Like
+  This" 83K); vidIQ est. only ~$1.4K/month on ~15M monthly views (Shorts RPM ~$0.1). Visual style not verified (page lists titles only).
+- Ours (Hidden Build): "Villa V1 vs a Dubai rainstorm" -> comments add fixes -> V2, V3 (raised plinth, bigger roof drains, flood barrier,
+  sand-proof AC intake) vs April-2024-style rain / shamal / 50 C. Each fix carries the QS cost. Comments finally get a job (we have 0 comments
+  on 18 of 18 FB reels). GTA cross-over: "Your fixes vs a Vice City hurricane" (Leonida = Florida).
+- Free PARTLY: PIL frames now; physics motion = Blender rigid body / fluid (pip bpy, untested here). Proof 9, RPM 3, fit 8, free 6 -> 7.
+- Prototype: tools/samples/your_fixes_storm_sample_2026-12-14.png (figures are placeholders).
+### O34 - SCORE 7/10 (ESCALATED) - "Never ..." design-reason Shorts (one rule + the hidden reason, drawn)
+- Furhitect (@furhitect, joined 21 Nov 2026 = 3 weeks, Croatia): 18.1K subs, 11.8M views on ~40 Shorts, all in the last 28 days.
+  "Never Keep a Rabbit in a Hutch" 3.65M, "Never Put Gravel in an Axolotl Tank" 1.85M, "Never Flip a Hognose Snake" 1.82M, "Never Keep a
+  Rat Alone" 1.28M; later uploads 214-341K (incl. "Never Put the Door in the Middle of a Dog House"). Name = fur + architect (pet housing
+  design). vidIQ est. ~$240 on 11.8M views (Shorts, pet niche) = reach, not money. Style not verified.
+- Why it works: a forbidding one-word hook ("Never") + a thing the viewer owns/does + a reason they did not know. Same psychology as our
+  verdict rule but stronger on frame 1.
+- Ours (Hidden Build): "Never put the AC unit in a closed courtyard", "Never pour a slab at 2 PM in a Dubai summer", "Never pay the last
+  10% before the snag list", "Never buy an off-plan villa without checking the drainage level". Mohamed checks every claim. Also a GTA shell:
+  "Never buy a GTA 6 garage before BuckMe Gold" (already our best FB pattern = in-game money tip).
+- Free YES (PIL / engine, same as Hidden Build). Proof 9 (3 weeks), RPM 3, fit 9, free 10 -> 7 (overlaps Hidden Build; it is a hook shell).
+- Prototype: tools/samples/never_sample_2026-12-14.png (claim to be checked).
+### Checked, no new card
+- Building Upgrade (@building_upgrade, Jan 2025): 144K subs, 49.7M views, 34 videos (~1.46M avg), "My Nosy Neighbor Dont Like My Container
+  House Build" 39M (Oct 2026), concrete-pipe house 7.6M, 9.6M views/28 d. AI story-build "Remix" = re-confirms Backyard Build (13 Dec) and
+  Secret Build (6 Dec). No new card.
+- Engineering Secrets (2023, stalled, 675 views/day); OutlierKit business-doc teardown (Jul 2026, old channels only); Malayalam AI search:
+  only news (Bandar Apna Dost, Dino Mukk, Milan anime) - no new Malayalam channel with numbers.
+### Radar 2026-12-14 (Monday = full)
+- YouTube (AIR Media-Tech timeline, updated 10 Dec): from 1 Feb 2027 every Partner needs an ACTIVITY floor (1,000 watch h/365 d OR 1M Shorts
+  views/90 d OR 2 long videos or 5 Shorts per 90 d, 90-day grace); new 45% direct share on advertiser-picked (<=5 channels) targeted ads;
+  4 Dec: fully AI-generated MUSIC excluded from subscription payouts (ads still pay) -> keep our music non-AI or licensed. Existing: 10M Shorts
+  views/90 d for Shorts pool; new applicants 8K h or 20M Shorts after 31 Jan.
+- Facebook: no change found (Creator Fast Track, Mar 2026, still newest). Claude video skills: HyperFrames (HeyGen) skill/MCP listed on
+  mcpservers.org + skills directories (free, open-source HTML-to-video) - same lane as our Remotion; no new free AI video tier found.
+- Registry (video/animation/analytics/3D): Stewdio, Picsart Media Studio, Motion - unchanged. Nothing new and free.
+- vidIQ free list 8-22 Dec: 26 completed, 9 scheduled (GTA FB 16-18 Dec + TikTok + 1 YT), 0 failed. Balance 5 add-on credits, 0 spent.
+
