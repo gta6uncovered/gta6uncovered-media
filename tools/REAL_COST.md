@@ -44,6 +44,12 @@ Rules for every episode:
 | GTA 6 in-game garages | $4,000-40,000 (Atlantic Court, Ocean Beach = $40,000; 8 paid garages total $160,000) | in-game $ | VGC 24 Nov 2026 + GameLeap 27 Nov 2026 | CORRECTED 7 Dec: Beebom's $50,000 / $170,000 (used in 032, 035, L02) disagrees with 2 later sources. Every in-game price now needs 2 sources. |
 | GTA 6 car registration (personal vehicle) | first car free; $800 (Manchez) to $100,000 (Truffade Thrax) | in-game $ | The Tab, 25 Nov 2026 | Unlocks after Moses's mission, Chapter 2. |
 | Florida first registration, base state fees | $225 initial + $77.25 title (new) + $28 plate + $14.50-32.50 yearly tax | $ | FLHSMV fee schedule (checked 7 Dec 2026) | Other small statutory fees apply. |
+| GTA 6 garages, list vs BuckMe Gold | list $5,000-50,000 (all 8 = $200,000); with BuckMe Gold 20% off = $4,000-40,000 (all 8 = $160,000) | in-game $ | Conquest Capped (11 Dec 2026) + Insider Gaming tiers (8 Dec 2026) | UPDATE 14 Dec: $50,000 (Beebom) was the LIST price, $40,000 the discounted price. Both are right. |
+| GTA 6 BuckMe Family Savings tiers | $5K / $10K (20% off RydeMe) / $100K (20% off garages) / $500K (10% off liveries) / $1M / $2M goal pays back $200K | in-game $ | Insider Gaming (8 Dec 2026) + Player.One (8 Dec 2026) | |
+| GTA 6 vault payouts | Lombank Downtown / Ocean Beach $135K-205K; Fleeca $65K-150K; ~30 s before cops | in-game $ | Conquest Capped (11 Dec 2026) + FandomWire (21 Nov 2026); TweakTown (30 Nov) | |
+| US median weekly earnings, full time | 1,232 | $/week | BLS Usual Weekly Earnings Q3 2026 (21 Oct 2026) | |
+| One World Trade Center | 3.9 | $B | Wikipedia (2012 estimate) | |
+| GTA 6 paper map | $0.99 + ~$10 US / $32 Canada shipping (reported) | $ | TechRadar (4 Dec 2026) | Free download on the GTA 6 site. |
 | GTA+ | $8 / month | $ | Engadget, 20 Nov 2026 | Includes Crosstown garage + '90 Elegy from Chapter 3. |
 | Miami Beach hotels, 2026 Jan-Aug | ADR $340.39, occupancy 71.4% | | GMCVB Greater Miami Occupancy and ADR, Aug 2026 | Greater Miami YTD ADR $261.54, 74.2%. |
 | Seven Mile Bridge (Florida Keys) | $45M (1982), ~$127M in 2025 dollars; 440 spans, ~6.77-6.79 mi | | Wikipedia (checked 3 Dec 2026) | FDOT recommends full replacement; cost not yet known (WUSF, May 2024). |
@@ -90,3 +96,9 @@ Not found: a Turner & Townsend Miami rate, a luxury-condo build rate, a bridge o
 
 ## Wording rule (Mohamed, 26 Nov 2026)
 Use "QS-style estimate". Never "I'm a quantity surveyor", "I price buildings for a living", "a quantity surveyor's estimate" or "checked by a QS", in voice, on screen or in captions. Mohamed does not personally check the numbers.
+| 053 short | Wed 16 Dec | Garages: wait for BuckMe Gold | save $40,000 | $200,000 list x 20% = $40,000 = Atlantic Court (list $50K, disc. $40K). |
+| 054 short | Thu 17 Dec | $0.99 map vs shipping | 32x | $32 Canada shipping (reported) / $0.99. |
+| 056 short | Fri 18 Dec | Liberty City ship vs One WTC | 48.8M copies | $3.9B / $79.99 vs ~57M sold (est.). |
+| 057 short | Thu 17 Dec | $2M savings goal | 10% back | $2M in, $200K back; $1.8M / $40K = 45 garages. |
+| 058 short | Wed 16 Dec | Best vault vs real pay | 3.2 years | $205,000 / $1,232 per week = 166 weeks. |
+| 059 short | Fri 18 Dec | Online summer 2027 vs GTA 5 | 15x | 214 days (19 Nov 2026 to 21 Jun 2027) / 14 days (2013). |

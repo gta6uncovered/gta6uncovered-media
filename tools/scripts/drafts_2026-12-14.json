@@ -1,0 +1,15 @@
+{
+  "batch": "Monday run 14 Dec 2026 (slots Wed 16 - Fri 18 Dec)",
+  "status": "DRAFTS ONLY - not published. Publish only after Mohamed's approve in the main chat.",
+  "note": "Parallel vidiq_video_upload calls returned 058/059 uploadIds swapped; fixed and md5-verified (all 7 uploads match videos/*.mp4).",
+  "drafts": [
+    {"video": "058-best-vault-vs-real-pay.mp4", "uploadId": "f98e4ec9-9df1-4379-9acc-a91bea3bb3ec", "postId": "61ae636e-99f1-4467-93d0-2013dcd8f471", "revision": "87882e79", "slot_utc": "2026-12-16T09:00:00Z", "slot_uae": "Wed 16 Dec 1:00 PM", "publicationIds": {"fb": "b76fe0c2-6b23-4a1e-be78-30b5ecc127cd"}},
+    {"video": "053-garages-20-off-buckme-gold-tip.mp4", "uploadId": "995a8bd0-c47d-4bd6-865a-fb6d83f9313e", "postId": "2588c575-d271-4979-901a-4a1636780dd7", "revision": "aceebdb1-c868a64d-eee796e3", "slot_utc": "2026-12-16T15:00:00Z", "slot_uae": "Wed 16 Dec 7:00 PM", "publicationIds": {"yt": "959be532-51bf-4210-86c4-5348c4072f16", "tt": "e5cc738d-ecea-44ae-9273-db960be582bd", "fb": "1d17d4a8-fd26-4140-9d0c-4786acb3bd8d"}},
+    {"video": "057-2m-savings-10-percent-back.mp4", "uploadId": "71a626b0-de47-4a76-9468-96bb4cd63f4a", "postId": "fbf93a5f-b95f-4f29-ad8e-a0b8e76c3356", "revision": "6ed70e79", "slot_utc": "2026-12-17T09:00:00Z", "slot_uae": "Thu 17 Dec 1:00 PM", "publicationIds": {"fb": "aa2fd8fc-cb66-497e-8de0-827a2b7c2f68"}},
+    {"video": "054-paper-map-99c-vs-shipping.mp4", "uploadId": "0276013f-dfad-4277-aef1-c76fd51043d1", "postId": "34067046-9b49-41c5-997c-5dc4768c83dd", "revision": "8755c5b7-8c6ebffe-acd310ec", "slot_utc": "2026-12-17T15:00:00Z", "slot_uae": "Thu 17 Dec 7:00 PM", "publicationIds": {"yt": "0aaa5548-eff4-44f2-b967-ff3280252c63", "tt": "cf2c8805-08ab-401c-b617-2b4037733180", "fb": "706d5586-acd1-4419-9970-7e30ec0a3658"}},
+    {"video": "056-liberty-city-ship-vs-one-wtc.mp4", "uploadId": "3cf76621-520e-46ce-8d78-1d9d739ecf4d", "postId": "bbedd2d1-9959-4473-953d-db2d6d587414", "revision": "5aa31113", "slot_utc": "2026-12-18T09:00:00Z", "slot_uae": "Fri 18 Dec 1:00 PM", "publicationIds": {"fb": "5e02d8ab-00c2-4696-a86e-b1a15afe67ef"}},
+    {"video": "055-mission-stuck-update-fix.mp4", "uploadId": "37bbaed6-0791-481e-b0f7-2c599a5b95a2", "postId": "92d29208-985b-4c67-bb5c-d9cbeff08a74", "revision": "268b5d16-9597fac9", "slot_utc": "2026-12-18T15:00:00Z", "slot_uae": "Fri 18 Dec 7:00 PM", "publicationIds": {"yt": "8ac6eec6-27c7-4589-8ed6-ea49621fa683", "tt": "615ad80e-7f37-409e-b12e-e99f15967d5f"}},
+    {"video": "059-online-summer-2027-vs-gta5.mp4", "uploadId": "a6564f4c-4e5c-48db-8318-7e90a1447798", "postId": "c0f3a2a9-9db8-4cf4-a243-7476f1f4e5fb", "revision": "cd13d408", "slot_utc": "2026-12-18T15:00:00Z", "slot_uae": "Fri 18 Dec 7:00 PM", "publicationIds": {"fb": "48fdb746-17b8-44c0-afbe-39543a11e7f5"}}
+  ],
+  "youtube_upload_plan": "3 YouTube destinations only (053, 054, 055) - all fit in one day's vidIQ quota (3/day); each carries its own publishAt."
+}
