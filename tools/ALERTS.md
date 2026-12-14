@@ -1,5 +1,15 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-14 (audience psychology run) - correction to yesterday's Hidden Build FB alert
+**1. Hidden Build Facebook is NOT penalised.** The Page check (14 Dec) shows no issues, no restrictions, 'Recommendable', 0 followers; it was
+a BUSINESS Page and is now a CREATOR Page. Tomorrow's b004 flood reel (15 Dec 17:00 UAE) is the test: 100+ plays = the Page type was
+the cause -> resume HB FB 1/day with the SAME scripts; 0-15 again = keep FB paused. Makers: do not change Hidden Build content because of
+this one result; judge HB content on YouTube. (PSYCHOLOGY rule 10)
+**2. Judge every FB reel at ~24 h.** Reels add only 0-3 plays after day 1 (Key West 223 -> 226). Decide at 24 h and move on.
+**3. Next GTA idea to test (no yes needed, fits GTA_YT_RESCUE crossover):** this week's viral GTA 6 clips test how REAL the world is
+(plane at the map edge sinks instead of vanishing). One Short: "GTA 6 [thing] vs the real [thing]" - in-game number on frame 1, the real
+engineering number, end on "Realistic or fake?".
+
 ## 2026-12-14 (daily learning run) - NEW FORMAT FOUND (2 cards, both 7/10)
 **1. NEW FORMAT FOUND (7/10): "Your Fixes vs the Storm" - a villa upgraded from viewers' comments, then tested against a UAE weather event.**
 - Proof: Oddly Engineered (YouTube, joined 29 Sep 2026 = 2.5 months): 29.1M views on 83 videos (~350K each), 40.5K subs. Shorts like
