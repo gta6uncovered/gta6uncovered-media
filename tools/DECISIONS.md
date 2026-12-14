@@ -45,3 +45,4 @@
   - GTA: smaller. Facebook 2 reels/day (1 PM, 7 PM). YouTube + TikTok 1 Short/day (7 PM), help/tip/news first, 0% trailer. Mon batch ~6 videos, Thu batch ~8. Weekly long video dropped for now.
   - Credit savings: nightly discovery scan every 2nd day (odd dates), daily learning every 2nd day (even dates). Audience Psychology agent stays DAILY (keep learning always).
   - "Morning brief" + "Heartbeat" tasks (created 11 Dec, not by this project) use credits too - asked Mohamed whether to keep them.
+- 14 Dec: Mohamed approved GTA batch 053-059 (all scheduled 16-18 Dec) and HB b004 + g003 (YT 15 Dec 9 AM / 5 PM). Pinned correction rewording: NO. Same-day news slot swap: NO. HB FB Page quality check needs a switch to his personal FB profile - asked him to do it himself. Studio time field: focus #time-of-day-container input via JS, then type + Return.
