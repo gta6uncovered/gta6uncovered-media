@@ -1,5 +1,18 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-15 (audience psychology run) - Hidden Build Facebook is getting viewers again + recut 2 reels first
+**1. The test reel worked, provisionally.** b004 flood got 94 plays within ~6 h (the 5 before it: 1-16). Final read at ~24 h on 16 Dec: 100+ = resume
+HB Facebook 1/day; below 100 = one more test reel first. Cause not proven (Page type changed AND the Page rested 2 days). (PSYCHOLOGY rule 10)
+**2. But people left after 2.8 s.** The picture did not change for ~4 s and "your bedroom never floods" came only at ~15 s.
+- Hidden Build maker: BEFORE any more FB posts, recut the two cartoon FB cuts (YouTube cuts stay as they are):
+  b005 = hook -> tiles pop up, "you pay to redo the floor" -> why tiles grow -> payoff. b006 = hook -> sewer smell at home -> the water plug -> fix.
+  First picture change by ~2.5 s, the viewer's loss seen AND said by second 3-4. Check it on the rendered file, not in the script. (rule 6)
+- Next FB reel = recut b005. Beat 2.8 s by a clear margin (5 s+) and the rule is confirmed; same ~3 s = suspect the cartoon style.
+**3. Check-in: read "Stayed to watch" % and engaged views for Hidden Build Shorts in Studio.** A public Shorts view only means the video started,
+so our 500-1,300 views do not yet show that people stay. (rule 8)
+**4. GTA idea for the next batch:** the manure-spreader robbery (reported 4M+ views since 13 Dec). Our angle: what the real machine costs vs what the
+robbery pays, big in-game loot number on frame 1, end on "Worth it, or a waste?". Both numbers still need checking (2 sources for the in-game one).
+
 ## 2026-12-15 (night discovery scout) - NEW FORMAT FOUND (2 new cards + 1 old alert made stronger)
 **1. NEW FORMAT FOUND (9/10): "Real strange buildings" - a 3D how-it-works Short about a REAL odd building. The proof video is in Abu Dhabi.**
 - Proof: thequietbuilder1 (TikTok, started ~1 Nov 2026, only 2.4K followers). Its invented builds got 1-6K plays. On 6 Dec it switched to real odd
