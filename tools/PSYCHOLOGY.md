@@ -57,3 +57,7 @@ Makers: apply F1, F3, F4, F6 from the next episode; F2, F7, F8, F11 as tests. Ps
 4. DECIDE: confirm, change or retire rules. A rule changes only with evidence (our data beats outside opinion). Log every change with date + reason, so we can see how tastes shift over time.
 5. ACT: if a change is big, write it to tools/ALERTS.md and a concrete instruction for the makers.
 Zero vidIQ credits, read-only (never like/comment/follow/post), never Instagram.
+
+## FROM MOHAMED'S LINKS 16 Dec
+F12 WHAT-IF hook in 3D-cartoon style (zach-d-films style, 238M views claimed): one impossible question, then the slow-motion impact moment with a red ripple at the payoff. For Hidden Build: "What if builders skipped the flood test?", "What if a tower crane stayed locked in a storm?" - our facts, their format. Test 1 Hidden Build what-if reel.
+F13 "Paid thing is now FREE" angle drives the AI-tool reels (1.1M) - not our niche; only usable as "the yakhchal's bill: zero" style money contrast, which we already do.

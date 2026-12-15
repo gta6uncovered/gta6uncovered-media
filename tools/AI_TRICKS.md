@@ -13,3 +13,9 @@ Newest first. Status: USE = in our pipeline, TRY = worth testing, NO = not usabl
 - KNOW: Meta TRIBE v2 predicts brain response to video/audio/text (research only). Future idea: score hooks.
 - KNOW (money): Facebook paid one big creator more than any platform for 5 years (Hard Knocks Media) -> keep FB first; check FB Content Monetization requirements.
 - KNOW (money): reels that sell a cheap PDF guide via the caption link (Alt Ordo) - low-cost product idea.
+
+## 16 Dec 2026 - Mohamed's 5 links (none about trading)
+- "zach-d-films" Claude Code skill (FB Faceless Launchpad): types a WHAT-IF question -> script + every shot drawn in 3D by code (no Blender UI), free local voiceover, captions timed to it. Style: cartoon characters, props, slow-motion impact with a red ripple. Claimed source channel 238M views since Sept. Repo link not in the caption (comment-gated) - find it before testing. FITS US (code-drawn, zero cost, CPU).
+- "Open-source Higgsfield" /video-director pack (37 skills; Hasan Toor 1.1M views + Abhishek R.): FLUX/LTX/Wan shots + voice + music + captions. Needs a 16 GB GPU or paid Colab -> NOT usable (no GPU, no spend). Higgsfield sent a cease-and-desist.
+- Wan 2.2 local video with Claude (Kumud R.): needs GPU -> NOT usable.
+- Allen Butts (IG, Claude audience growth): video not readable logged-out; comments mention graphify (token saving). Nothing to act on.
