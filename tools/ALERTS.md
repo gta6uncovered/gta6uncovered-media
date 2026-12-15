@@ -1,5 +1,22 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-15 (night discovery scout) - NEW FORMAT FOUND (2 new cards + 1 old alert made stronger)
+**1. NEW FORMAT FOUND (9/10): "Real strange buildings" - a 3D how-it-works Short about a REAL odd building. The proof video is in Abu Dhabi.**
+- Proof: thequietbuilder1 (TikTok, started ~1 Nov 2026, only 2.4K followers). Its invented builds got 1-6K plays. On 6 Dec it switched to real odd
+  buildings: 1.4M, 794K (2 days), 524K, 202K. The 1.4M one shows a tower whose panels close in the sun; commenters recognise Al Bahr Towers,
+  Abu Dhabi. The title and caption never name it.
+- Our version (Hidden Build): name the building, explain the trick, add the engineer's detail. First two: Al Bahr Towers, then Capital Gate (leans 18 degrees).
+- Free: YES. Real 3D now works on our side at no cost (Blender). Picture: tools/samples/moving_tower_sample_2026-12-15.png, 3-second motion test:
+  tools/samples/moving_tower_motion_2026-12-15.mp4
+- Honest limits: one small channel, two of its real-building videos stayed under 7K, and Shorts pay little.
+**2. NEW FORMAT FOUND (8/10): "Every Country's Craziest Building, Part N" - one numbered series.**
+- Proof: warhistory.animated (TikTok, ~16 days old): 17 videos with ONE title, "Every Country's Craziest Soldier": 787K, 601K, 420K, 420K; the weakest
+  we could read got 130K. Viewers comment to ask for their country.
+- Our version: buildings instead of soldiers. Picture: tools/samples/craziest_building_sample_2026-12-15.png
+**3. STRONGER PROOF for the 1 Dec alert (7/10): how-it-is-built in Malayalam.** A Brazilian channel does civil-engineering 3D in Portuguese: 8 weeks, 89.5K
+  followers, "How does a house stand on a slope?" 4.2M plays. It earns by selling a course. Malayalam demand is still unproven.
+- **Needs Mohamed:** yes/no to 2 test Shorts on Hidden Build: Al Bahr Towers, and "Every Country's Craziest Building, Part 1: UAE" (Capital Gate).
+
 ## 2026-12-14 (audience psychology run) - correction to yesterday's Hidden Build FB alert
 **1. Hidden Build Facebook is NOT penalised.** The Page check (14 Dec) shows no issues, no restrictions, 'Recommendable', 0 followers; it was
 a BUSINESS Page and is now a CREATOR Page. Tomorrow's b004 flood reel (15 Dec 17:00 UAE) is the test: 100+ plays = the Page type was

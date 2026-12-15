@@ -245,3 +245,66 @@ Method: WebSearch "vidiq youtube-stats <format> 2026 joined" -> channel + /video
 - Registry (video/animation/analytics/3D): Stewdio, Picsart Media Studio, Motion - unchanged. Nothing new and free.
 - vidIQ free list 8-22 Dec: 26 completed, 9 scheduled (GTA FB 16-18 Dec + TikTok + 1 YT), 0 failed. Balance 5 add-on credits, 0 spent.
 
+
+## Discovery 2026-12-15 (night scout, read-only, Page's Chrome: FB Reels 29 reels + TikTok For You 20 videos + 4 TikTok searches + 8 FB video searches)
+Searches. TikTok (no CAPTCHA): construction explained 3d animation, stickman explained, history explained animation, gta 6. FB video: how it works
+3D animation, stickman explained, Claude video, satisfying build animation, Dubai building engineering, business story animation, faceless channel
+results, history explained -> FB search low-signal again (nothing new >= 100K). TikTok search + opening the CHANNEL gave every top card.
+Note: TikTok search cards show LIKES, profile grids show PLAYS. Plays read 15 Dec ~18:00 UTC.
+### C1 - SCORE 9/10 (ESCALATED) - "Real strange buildings": 3D how-it-works of a REAL odd building
+- thequietbuilder1 (TikTok, oldest post 1 Nov 2026, only 2.4K followers, 237K likes). Natural experiment on one channel: invented builds in Nov
+  ("Secret room under the lawn", "Building Forest Cabin", "Cozy Garden") = 0.9-6K plays each. From 6 Dec REAL odd buildings: "A building that
+  changes shape depending on the weather" 1.4M (83.1K likes, 105 comments, 4.4K saves), "A museum shaped like a giant carpet" 794K in 2 days,
+  "A building with giant moving wings" 524K, "A house shaped like a ball" 202K, "A university on twelve giants legs" 114K in 1 day.
+  Not every one hits: "A building that moves with the wind" 6.2K, "alien spaceship museum" 6.9K (posted today).
+- THE GAP: a top comment says the 1.4M building is "Al bahr tower Abu Dhabi". The video never names it in title or caption. It is in our backyard.
+- Format: plain low-poly 3D, 47 s, voice + one-word captions + a tilted sticker word per beat (SHADE! FLOOD! 2,000+ PANELS), shell "A building that
+  [does something buildings don't do]". The one we watched goes normal glass tower -> problem -> the trick -> rain/snow variants -> panels follow sun.
+- Ours (Hidden Build): name the place + the reason + Mohamed's engineer detail. List: Al Bahr Towers (panels), Capital Gate (18 deg lean, core built
+  leaning the other way), Museum of the Future, Dubai Frame, Cayan Tower twist, Aldar HQ disc, Louvre Abu Dhabi dome. Each
+  fact needs 2 sources before scripting (only the first two were checked tonight).
+- Checked facts: AHR (the architect) gives 2,098 units across the TWO towers and up to 50% less solar gain; Wikipedia gives 145 m, floors listed as 25 or 29.
+- Free YES: Blender now proven here (pip install bpy 5.3.1, Cycles on CPU; 1080x1920 still = ~70 s). RPM: Shorts low, long-form engineering mid.
+  Fit 10, proof 9. Prototype: tools/samples/moving_tower_sample_2026-12-15.png (+ motion test moving_tower_motion_2026-12-15.mp4).
+### C2 - SCORE 8/10 (ESCALATED) - "Every Country's Craziest ___, Part N" (one numbered series = the whole channel)
+- warhistory.animated (TikTok, posts since ~30 Nov 2026 = ~16 days): 12.9K followers, 370.5K likes. 17 videos, ONE title. Plays: Part 8 Vietnam
+  787K, Part 10 601K, Part 3 Germany 420K, Part 9 Ireland 420K, Part 6 Turkey 367K, Part 13 334K; the weakest we could read 130K.
+- Format: 86 s; globe spins -> zooms to the country -> flag map -> black silhouette hero on a sunset with name + dates -> flat 2D story scenes, two-tone
+  word captions. Cover = flag + silhouette + "PART N" tag. AI label on. Bio: "Comment what we should cover next!".
+- Why it works: every viewer waits for HIS country, and argues in comments (Part 16: 13K likes, 426 comments = 3.3%; our reels get 0).
+- Ours: "Every Country's Craziest Building, Part N" (UAE Capital Gate -> India -> Saudi -> Egypt ...). Same shell gives ~190 episodes.
+- Free YES (globe/map engine + PIL silhouettes; same C1 research). RPM: 60 s+ length can qualify for TikTok's creator programme where it is offered;
+  UAE eligibility NOT checked. Fit 9, proof 9, free 9. Risk: flags and war heroes are sensitive; buildings avoid that.
+- Prototype: tools/samples/craziest_building_sample_2026-12-15.png. C1 + C2 can be ONE channel series.
+### C3 - SCORE 7/10 (strengthens O10, 1 Dec alert) - 3D "how it stands" explainer in the LOCAL language with a worker mascot
+- DesmontandoOMundo (TikTok, Brazilian Portuguese, oldest post 21 Oct 2026 = 8 weeks): 89.5K followers, 1.7M likes. "How does a house stand on sloping
+  ground?" 4.2M plays / 425.5K likes; parachute 1.6M; foundations "before the first brick" 1.2M; lift 1.1M; stadium 725K; high-rise 584K; dam 446K.
+- Format: toy-like low-poly 3D, one recurring yellow worker character, question title, Portuguese voice + captions. Money: sells an EDITING COURSE in bio.
+- Ours: the same civil-engineering questions in Malayalam with our own character. Civil topics are its top topics = Mohamed's job.
+- Free YES (Blender, shown tonight). Proof 9 (in Portuguese), Malayalam demand NOT proven, so 7. Picture already exists: malayalam_howbuilt_sample_2026-12-01.png.
+### C4 - 6/10 - Dark line-art with ONE glowing figure (Mind Codex, FB)
+- "One of the most truth in life" 79.6K / 703 / 11K shares (13.8%), 2.6M plays, 26 s, posted 23 Oct. Black scene in white outlines, only the hero
+  glows yellow. Free YES (PIL). BUT its other reels in the same yellow style got 1.7-7K and most of its 79 reels are 1-10K = one hit, not a system.
+  Use the LOOK (one glowing subject) inside Pravasi feelings / Hidden Build. RPM low.
+### C5 - 5/10 - Disease and disaster history as short animated songs (bestanimation, TikTok)
+- 166.7K followers, 3.6M likes, about one post a day; "The English sweat" 312.6K likes (2 Dec). Needs original songs; YouTube cut AI music payouts (4 Dec). Low fit.
+### C6 - 5/10 - Numbered stick-man money rules (re-confirm, flooded lane)
+- Finance Theory "6 Money Rules" 27K / 4.6K shares (17%), 19 s, 11 Oct; Stick Mints "5 Things before 30" 4.4K / 747 (17%). Free YES. Best use: "6 rules
+  before you sign a villa contract" as one Hidden Build test.
+### C7 - 5/10 - 3D "what if / how it happened" mini-stories (Mildly Elsewhere, TikTok)
+- 102.3K followers, 6.7M likes; "How a Hole in a Hill Becomes..." 323.4K likes (11 Nov); cover = 2-3 huge words ("THE HILL MOVED", "HE BURIED IT").
+  Recent posts down to 5-100K. Steal the 2-3 word covers. Start date not checked.
+### Over 100K reactions, not for us (logged so nothing is lost)
+- FB: Pickuplines & Memes film-clip joke "You going to work tomorrow?" 1.1M / 142K shares (12.9%; film footage = copyright) 2; Always Nature AI garden 471K 3;
+  Dondon Basig AI kids dance 284K 2; Wanderful in Nature poem over river 212K / 13K (6%) 4; Chef Kaito AI Japanese cooking 168K / 17K (10%) in
+  < 21 HOURS 5 (exploding, needs paid AI video).
+- TikTok: Jacob & Co watch 400.8K (brand) 1; Toulon Pauline car-girl 100.5K 1. 3D construction wave: net.files6 "Great Wall in the sea" 206.7K (29 Nov),
+  dannysdiaryvault "How to build a balcony" 196.2K (6 Nov), theworlddcd "How a tower crane builds itself" 93.3K (20 Nov), architecturetimmy 63.8K in 19 h
+  = 3D construction lane is very hot and filling fast. History cartoons: sectorbeta 281.1K (8 Nov), dullarthur 119.5K (21 Nov), sticktaleyt 363.3K (14 Nov).
+- High shares, low fit: joshhongmakes AI sitcom with real tech CEOs 7.2K / 1.3K (18%) - real people's faces, never copy.
+### GTA 6 hooks (TikTok search + For You)
+- "6 SECRET Legendary Item Locations in GTA 6" 753.6K likes (3 Dec); "These are the best scoop containers in GTA" 471.6K (9 Dec) = numbered
+  location / best-value guides win now the game is out.
+- "Bro really tried robbing a store with a banana" 181.8K (11 Dec) = funny NPC-reaction clips.
+- "This GTA 6 chest keeps giving you money" 70.5K (12 Dec); "This setting can make driving feel SO much better" 61.9K (1 Dec) = one-tip videos.
+- Cross-over: C1 shell on the map: "The strangest real building GTA 6 copied" (needs a checked real match first).
