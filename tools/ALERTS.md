@@ -1,5 +1,24 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-16 (daily learning run) - ACT FIRST: Facebook AI label + NEW FORMAT FOUND (7/10)
+**1. Turn the AI label ON for every Facebook reel that has our AI voice. The next reel is Thu 17 Dec 13:00 UAE.**
+- Since 2 Dec, Facebook stops recommending realistic AI video, images or AUDIO posted without the label; repeat cases can cost the whole Page its reach.
+  Guides quoting Meta give this example of what needs it: "a reel narrated with a realistic AI-generated voiceover". The label itself costs no reach.
+- Ours: b004 flood went out 15 Dec with the label OFF because the pictures are code-drawn. The voice is still AI, so "drawn = no label" looks wrong.
+- Check-in: (a) set the label on the 4 scheduled GTA reels (17 Dec 13:00 + 19:00, 18 Dec 13:00 + 19:00 UAE). Their setting was NOT checked by this run. If it
+  cannot be set before posting, switch it on right after. (b) Same for b005 and b006. (c) Switch it on for b004 and the recent reels.
+- Honest limits: read in guides and news, not on Meta's own page (it did not open here). Whether our voice counts as "realistic" is a judgement; labelling is
+  the safe side. This is NOT shown to be why Hidden Build got 1-16 plays. Sources: scenemixer.com guide, wisevoter.com 13 Dec, relevantaudience.com 2 Dec.
+**2. NEW FORMAT FOUND (7/10): "Built wrong ON PURPOSE".**
+- Proof: one story, "He built his bridge 6 inches too short... on purpose", shows up as at least 16 separate YouTube Shorts. The same shell is
+  used for a dam bent the wrong way and a bridge with 1,000 holes. View counts could NOT be read, so this is a copy wave, not proven views.
+- Our version: Capital Gate, Abu Dhabi. They built the core leaning the WRONG way (350 mm at the top, by design), and the floors pulled it straight.
+  The bridge itself is flooded; do not copy it.
+- Free: YES. Picture: tools/samples/on_purpose_sample_2026-12-16.png
+- **Needs Mohamed:** nothing new. If he says yes to the Capital Gate Short (15 Dec alert), use this hook: "They built it crooked. On purpose."
+**3. FYI: the 3D "what if" skill from his link today is found** (free, no key, slow without a graphics card). Maker: one test what-if reel, with our own
+characters. Details: tools/AI_TRICKS.md.
+
 ## 2026-12-15 (audience psychology run) - Hidden Build Facebook is getting viewers again + recut 2 reels first
 **1. The test reel worked, provisionally.** b004 flood got 94 plays within ~6 h (the 5 before it: 1-16). Final read at ~24 h on 16 Dec: 100+ = resume
 HB Facebook 1/day; below 100 = one more test reel first. Cause not proven (Page type changed AND the Page rested 2 days). (PSYCHOLOGY rule 10)

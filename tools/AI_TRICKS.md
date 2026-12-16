@@ -19,3 +19,8 @@ Newest first. Status: USE = in our pipeline, TRY = worth testing, NO = not usabl
 - "Open-source Higgsfield" /video-director pack (37 skills; Hasan Toor 1.1M views + Abhishek R.): FLUX/LTX/Wan shots + voice + music + captions. Needs a 16 GB GPU or paid Colab -> NOT usable (no GPU, no spend). Higgsfield sent a cease-and-desist.
 - Wan 2.2 local video with Claude (Kumud R.): needs GPU -> NOT usable.
 - Allen Butts (IG, Claude audience growth): video not readable logged-out; comments mention graphify (token saving). Nothing to act on.
+- FOUND (learning run, 16 Dec): the zach-d-films skill is in github.com/artemnovitckii/claude-animation-skills (16 skills: low-poly, 3D map route, exploded view,
+  line art...). Free; a December list gives the licence as MIT (check the repo). Version 1.0.0 on skills-hub.ai is dated 11 Dec. Renders three.js in headless Chrome,
+  9:16 mp4, local Kokoro voice (same family as ours), no API key. No GPU = software rendering (GL=swiftshader), slow: a reviewer (thetoolnerd, 3 Dec) took
+  ~55 min for one clip and wrote ~900 lines because the sample props did not fit the topic. ~1 GB setup. skills-hub marks it "not reviewed yet": read it before running.
+  NOT tested by us. Use our own characters and look, not the Zack D. Films ones. The exploded-view skill fits Hidden Build (F1 cut-open) and is worth trying too.

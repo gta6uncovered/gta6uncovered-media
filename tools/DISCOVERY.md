@@ -23,6 +23,8 @@ C. OUTLIER CHANNEL HUNT (learning run, free): WebFetch public OutlierKit / Socia
    outlierkit.com/channel/<handle> (age, avg views, earnings est.), taletok.io/blog/best-faceless-youtube-channels (created dates,
    counts), creatordb.app/creatorstats/<handle> (last-60-day views = is the lane saturating?), glockmedia.com monthly "faceless niches breaking out" (NexLev data, dated), revid.ai/<format> pages (counts + dates), outlierkit.com/resources/sleep-ambient-niche-audit + sleep channel pages (added 5 Dec). Social Blade fetches often fail. Added 14 Dec: WebSearch "vidiq youtube-stats channel <format words> 2026 joined" then open the
    channel's /videos page (titles + dates + views for every recent upload) = fastest way to find channels < 3 months old.
+   Added 16 Dec: COPY-WAVE search = search one story's exact title; 10+ separate uploads of it = a format being copied now. YouTube pages return
+   no views here, so the night scout confirms views in Chrome before any score above 7. "Who they copied" beats "best niches" lists.
 D. SCORE + ESCALATE. Each format card gets a score (views proof x can-make-free x RPM x fit). Score >= 7/10 -> ALERTS.md top
    + a free PROTOTYPE frame/clip made within 24 h (like tools/samples/crayon_sample.py) -> shown in the next 12:15 check-in.
 E. SCOREBOARD tools/MISSES.md: every link Mohamed sends is checked against our logs: "seen before him?" yes/no.
