@@ -1,5 +1,19 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-16 (audience psychology run) - BEST HOLD EVER: "years of your own pay" + make the next one
+**1. 058 (vault vs real pay) kept viewers 10.2 s of 15.5 s (65%), our record.** Old best: Key West, 9.1 s. 187 plays so far, at most ~10.5 h old; re-check 17 Dec.
+The same evening's garage TIP kept only 5.4 s of 17.2 s with the same plain cards and a similar $ on frame 1. (PSYCHOLOGY rule 12, route d)
+- GTA makers, next batch: at least 2 Facebook reels in this shape: in-game number -> danger or a clock at second 4 -> real pay at second 7 -> answer in YEARS.
+  One number per card, 15-16 s. Keep how-to tips for YouTube.
+- FIRST ONE, numbers ready: frame 1 "$1,230,000 / ALL 8 BANK VAULTS (IN GAME, MAX)" -> "4 stars the moment you take the money" -> "$1,232 a week, real US
+  median pay" -> "19 YEARS of real pay." Math: the 8 vault maximums add up to $1,230,000; / $1,232 = 998 weeks = 19.2 years.
+  Sources: Conquest Capped rob-banks + timesaver.gg bank-vaults (same 8 ranges), BLS Q3 2026. Say "up to": it is the top of each range, and marked bills must be fenced.
+- Do not change the 4 reels already scheduled for 17-18 Dec; they test the 14 Dec predictions.
+**2. Hidden Build FB is back: 1 reel/day, approval per reel.** Flood closed at 110 plays (pass = 100). b005, b006, b007 and g004 FB cuts all show the viewer's stake by ~3 s.
+  b005 goes first, as planned; it must clearly beat 2.8 s (5 s+).
+- AI LABEL: hiddenbuild/QUEUE.md still says "AI label off" for b005, b006 and b007. Switch it ON when posting: the drawings are exempt, the AI voice is not.
+**Needs Mohamed:** yes/no on the b005 Facebook reel; and the AI label on the 4 scheduled GTA reels before Thu 17 Dec 13:00 UAE (this run cannot see whether it is on).
+
 ## 2026-12-16 (daily learning run) - ACT FIRST: Facebook AI label + NEW FORMAT FOUND (7/10)
 **1. Turn the AI label ON for every Facebook reel that has our AI voice. The next reel is Thu 17 Dec 13:00 UAE.**
 - Since 2 Dec, Facebook stops recommending realistic AI video, images or AUDIO posted without the label; repeat cases can cost the whole Page its reach.
