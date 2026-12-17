@@ -235,3 +235,49 @@ Method: ~60 searches/fetches. YouTube pages come back empty here (no views, date
 - Also new and free (getkeyframes list, 9-14 Dec): cartoon-shorts-kit, true-story-video, lumina-sfx. YouTube: nothing after 4 Dec. Facebook pay = one
   invite-only programme. Registry: VideoDB (video search/edit, sign-up) not logged before; cost not checked; not needed.
 - Posts 14-18 Dec (vidIQ list): 6 completed, 6 scheduled, 0 failed. 0 credits spent (5 left, renew 20 Dec).
+
+## Discovery 2026-12-17 (night scout, read-only, Browser 1: FB Reels ~38 reels + TikTok For You 17 videos + 8 TikTok searches + 1 FB video search)
+Terms. TikTok (no CAPTCHA): bridge 6 inches too short, a building that 3D explained, money explained animation story, gta 6 explained, how was designed dubai
+3D animation, Malayalam AI animation story, crayon animation story explained, China is not playing (to date that video). FB: how it was designed 3D animation.
+Limits: (1) Facebook in Browser 1 was on a personal profile, not the Page, so FB searches stopped after one; its feed is trading/movies/Malayalam and is not
+comparable with earlier nights. (2) TikTok search cards show LIKES, profile grids show PLAYS. (3) FB reels show no date, so ages there are unknown.
+### C8 - SCORE 9/10 (ESCALATED; makes C1 of 15 Dec stronger) - "How [building] was designed": problem -> fix -> problem -> fix, until the real building appears
+- architecturetimmy (TikTok, earliest video shown 27 Oct 2026 = 7 weeks): 29.6K followers, 3.9M likes, 25 videos, ~46.8M plays (our sum), median 1.4M, 14 of 25 at 1.4M+.
+  The Sphere 6.7M, ATLANTIS THE ROYAL DUBAI 6.2M (29 Nov, 456.6K likes, 964 comments), Raffles City Chongqing 5.6M, Guangzhou Circle 5M, Vancouver House 3.9M.
+  On 15 Dec we logged it only as "63.8K in 19 h" and did not open the channel = our miss.
+- Newcomer test: lm.pencilart was a pencil-drawing page, switched to this on ~5 Dec. Palm Jumeirah 889K (7 Dec), St. Regis Chicago 335K, Marina Bay 303K, Burj Al Arab
+  232K in 4 days. But 5 others got 1-4K. So it can be copied, about half the tries fail, and copies of the Atlantis video are already up (mei.qiu24, 9 Dec).
+- What fails at Timmy: famous but plain shapes or "how it was built". Burj Khalifa "was built in the desert" 58K, Pantheon 13K, aircraft carrier 63K, Halley VI 20K.
+  What wins: a building with a HOLE, GAP, TWIST or STACK that makes you ask "why is it like that?". (Our reading of 25 titles, not proven.)
+- Structure, read frame by frame on Atlantis (64 s): no title, no building name. Sec 0 "you" spray sand to make an island -> sec 4 stack 800 rooms as a plain wall ->
+  sec 7 two small characters on the beach cannot see the sea -> sec 10 pull the block apart like toy bricks -> sec 14 they get their view -> sec 16 "Dubai summers are
+  hot" -> the blocks shade each other, sky gardens -> bridge -> cladding -> real building -> joke with the character at the end. A visible change every ~2-4 s,
+  2-3 word captions in the middle, calm voice speaking to "you". Viewers name the building in the comments.
+- Ours (Hidden Build), NOT done by Timmy yet: The Opus (hole in a cube), Aldar HQ (a coin standing up), Capital Gate (leans), Al Bahr Towers (panels that close), Cayan
+  Tower (twist), Dubai Frame, Museum of the Future. Own mascot, own words, own joke; never reuse his characters, script or model. Mohamed's edge = the engineer's reason.
+- Facts checked for The Opus: 93 m high (worldconstructionnetwork.com); 8-storey void, 4,300 glass units, 3-storey bridge 38 m wide, 71 m above ground, LEDs at night (theplan.it).
+  One source each: second source needed before scripting.
+- Free YES (Blender, 3 stills in ~70 s). A 60 s Short needs many modelled stages: the real cost is maker time, so start with ONE. Proof 10, free 8, fit 10, RPM 3.
+- MONEY: TikTok's creator programme does not run in the UAE (monetizednow.com, 3 Nov 2026; the site sells TikTok accounts, so check inside the app). So this format is for
+  YouTube + Facebook reach first; same models can later feed a longer video. Prototype: tools/samples/how_designed_sample_2026-12-17.png
+### C9 - SCORE 6/10 - Malayalam founder "from nothing" story
+- DhanamOnline: 36-min interview with the Dentcare founder: 26.6K reactions, 5.6K shares = 21%, 901 comments. Age unknown, real person filmed, one video only.
+- Ours: 60-90 s drawn Malayalam business stories (public facts, two sources each). Free YES. Supports the Malayalam plan; demand for a drawn version NOT proven.
+### C10 - SCORE 6/10 - "$X is INSANE for all this" price shock + feature list
+- Sergi, "China is NOT playing PT 4", 1:27, car camper: 2M likes, 17.2K comments, 456K shares (23% of likes). Reposts of the same clip date from 20 Nov. Filmed on location = not ours.
+- Steal the shell: price first, then one feature every 2-3 s. Ours: "What AED 1M really builds in Dubai", item by item from a QS. Free YES as drawings; unproven drawn.
+### C11 - SCORE 6/10 - One Excel trick, screen recording (Exenova)
+- "Side panel that moves with one click, no macros": 8.6K reactions, 1.1K shares = 12.8%, 173 s, AI-translated. Small but people save it; age unknown.
+- Ours: Excel for quantity surveyors, with a paid template at the end. Higher-value viewers than any other card tonight, small audience. Free YES.
+### O35 "Built wrong on purpose" re-checked in Chrome: 7 -> 5
+- 25 copies of the bridge story read on TikTok. Oldest ones 26 Nov. Best = 118.7K likes (Hindi/Urdu version), next 14.4K, 11.9K, 11.5K; 15 of them under 250 likes.
+  The story is used up. Keep "they built it crooked, on purpose" only as a hook for Capital Gate. YouTube views were not checked.
+### Seen, not for us
+- InDrama fantasy films 369K / 25K shares and 110K / 9.4K (film uploads, rights unclear). Null Monolith money cartoons 355K likes, but uses Tom (copyright). Voltrex44 Vessel 1.8M likes (June)
+  = same 3D lane, older. Hollow's Bar 1.4K / 10% (known). Malayalam AI series (malluaistory, ai.storyva part 32): likes not readable. Crayon search: nothing fresh.
+### GTA 6 hooks
+- MYSTERY beats TIPS, same channel (dbp246, 32.1K followers): "GTA 6 says these symbols don't mean anything. So why..." 8.6M plays (8 Dec); stone for "those still here in 2143"
+  2.4M; aliens' burnt shadows 395K. Its how-to tips the week before: mostly 11-100K, but two "stuck player" guides did well (who to let in the club 660K, 1010 post missing 558K).
+- "5 Secrets & Easter Eggs" 502.5K likes (6 Dec); "GTA 6 is a DISASTER, refunds, part 2" 201.8K (14 Dec); "This map shows you where EVERYTHING is" 51.7K in 21 h;
+  "12 hidden commands" 69K (11 Dec).
+- Next batch: one "the game says X. So why is Y there?" video, only with evidence we can show or draw.

@@ -1,5 +1,19 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-17 (night discovery scout) - NEW FORMAT FOUND (9/10) + check the Facebook login first
+**0. BEFORE ANY FACEBOOK POST: Browser 1 is on a personal profile, not the Page.** Every maker and check-in must look at the profile picture and switch to the right Page
+before posting. The scout did not switch it. Reels already scheduled were not checked.
+**1. NEW FORMAT FOUND (9/10): "How this building was designed" (problem -> fix -> problem -> fix, until the real building appears).**
+- Proof: architecturetimmy (TikTok), 7 weeks old, 25 videos, about 46.8M plays, half of them at 1.4M or more. Its Dubai video (Atlantis The Royal) has 6.2M.
+- It can be copied: a pencil-drawing page switched to it about 12 days ago and got 889K with Palm Jumeirah. But half of that page's tries stayed under 5K.
+- This is not another idea for the pile. It is the same "real strange buildings" idea that already waits for a yes (15 Dec), with a far better script shape.
+- Our first one: The Opus, Dubai (the cube with a hole). Own mascot, own words. Picture: tools/samples/how_designed_sample_2026-12-17.png
+- Script shape: no name at the start, a plain ugly block first, someone has a problem with it by second 7, one visible change every 2-4 seconds, the real building last.
+- Honest limits: TikTok's creator programme reportedly does not pay creators living in the UAE, so this is for reach on YouTube and Facebook first. The lane is filling fast.
+**2. GTA makers:** mystery beats tips. One channel got 8.6M plays with "GTA 6 says these symbols don't mean anything. So why...", while most of its tips got 11-100K.
+**3. "Built wrong on purpose" drops from 7 to 5.** We read 25 copies: one reached 118.7K likes, 15 stayed under 250. Use it only as the Capital Gate hook.
+**Needs Mohamed:** one yes/no: make The Opus as ONE test Short for Hidden Build. It replaces the Al Bahr Towers question from 15 Dec as the first test.
+
 ## 2026-12-16 (audience psychology run) - BEST HOLD EVER: "years of your own pay" + make the next one
 **1. 058 (vault vs real pay) kept viewers 10.2 s of 15.5 s (65%), our record.** Old best: Key West, 9.1 s. 187 plays so far, at most ~10.5 h old; re-check 17 Dec.
 The same evening's garage TIP kept only 5.4 s of 17.2 s with the same plain cards and a similar $ on frame 1. (PSYCHOLOGY rule 12, route d)

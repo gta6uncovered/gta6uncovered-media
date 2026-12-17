@@ -36,6 +36,7 @@
 | 15 Dec night (scout) | - (found by us) "Real strange buildings" 3D (thequietbuilder1, 1.4M, Al Bahr Towers) -> score 9; "Every Country's Craziest X, Part N" (warhistory.animated, 16 days old) -> score 8 | YES | - | TikTok video search + open the channel, sort Popular and Oldest = best scout route again; FB video search low-signal 8/8 terms. New terms: "a building that", "every country's", "part 1 every" |
 | 16 Dec (learning run) | - (found by us) "Built wrong ON PURPOSE" engineering Shorts (one bridge story, 16+ separate uploads) -> score 7; views not readable | YES (as a copy wave) | - | new method: search one story's exact title; many separate uploads = a format being copied. Scout must read the views in Chrome |
 | 16 Dec (learning run) | re-check: "zach-d-films" 3D what-if (Mohamed, 16 Dec) surfaced in our hunt; its free source is now found | now covered (he found it first) | skill directories were not on our radar list | add skills-hub.ai and the getkeyframes.com Claude video skills list to the Monday radar |
+| 17 Dec night (scout) | - (found by us) "How X was designed" 3D chain (architecturetimmy, 7 weeks, ~46.8M plays, Atlantis The Royal 6.2M) -> score 9 | YES, but late | on 15 Dec we logged one of its videos (63.8K in 19 h) and did not open the channel: same mistake as 13 Dec | ALWAYS open the channel of any video that passes 50K in < 24 h; new terms: "how was designed", "a building that"; check which Facebook profile is active before reading the feed |
 
 ## 2 Dec 2026 — 6 links from Mohamed
 | # | Link | What it is | Did we find it first? |
