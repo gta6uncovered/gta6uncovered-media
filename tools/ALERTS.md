@@ -1,5 +1,20 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-17 (audience psychology run, 23:22 UAE) - CHECK FIRST: today's GTA Facebook reel shows 1 play
+**1. 057 "$2M savings" (posted 13:01 UAE) had 1 play at least 6 hours later.** Yesterday's vault reel had 187 at a similar age. It is published and public.
+The evening reel (054 paper map) also shows 1, but it was too young to judge. Hidden Build's Page started its 1-16 play run the same way. Cause NOT known;
+the number could also be stale.
+- Check-in 18 Dec, BEFORE the 13:00 UAE reel, logged in as the GTA6 Uncovered Page: (a) real plays on 057 and 054; (b) Page status / recommendation status;
+  (c) is the AI label on for 053, 054, 057, 058? Switch on any that are missing, and set it on 056 and 059 as soon as they post.
+  Guides quoting Meta say repeated unlabelled AI audio can stop a whole Page being recommended, and adding the labels can restore it.
+- THE TEST = 056 Liberty City (18 Dec 13:00 UAE), read 6 h+ later: 100+ plays = one-off, carry on. 0-16 = hold the 19-22 Dec Facebook reels until the Page is
+  checked. 17-99 = wait for the 24 h read. TikTok and YouTube are not affected.
+- Do NOT rewrite scripts because of this number.
+**2. The vault reel's record held after a full day:** 196 plays, 9.9 s of 15.5 s (64%). Keep the "years of your own pay" shape; 060, 062 and 066 are its real test (8 s+).
+**3. GTA makers, next batch:** (a) every reel needs danger or a person by second 4-7; 057 had five numbers and nobody in it. (b) Make one mystery reel:
+"The game says these symbols mean nothing. So why are they here?", using only evidence we can draw. (c) Put the drawn object in the empty middle of the screen.
+**Needs Mohamed:** before approving the 19-22 Dec batch, wait for the 056 result (Fri 18 Dec evening) for the Facebook part.
+
 ## 2026-12-17 (night discovery scout) - NEW FORMAT FOUND (9/10) + check the Facebook login first
 **0. BEFORE ANY FACEBOOK POST: Browser 1 is on a personal profile, not the Page.** Every maker and check-in must look at the profile picture and switch to the right Page
 before posting. The scout did not switch it. Reels already scheduled were not checked.
