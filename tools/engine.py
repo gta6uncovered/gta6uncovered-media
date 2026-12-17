@@ -125,6 +125,119 @@ def fit(d, s, size, maxw=980, font=AB):
     while size > 20 and d.textlength(s, font=F(font, size)) > maxw: size -= 2
     return size
 
+def star(d, x, y, r, fill):
+    pts = [(x + (r if i % 2 == 0 else r * 0.42) * math.sin(i * math.pi / 5), y - (r if i % 2 == 0 else r * 0.42) * math.cos(i * math.pi / 5)) for i in range(10)]
+    d.polygon(pts, fill=fill, outline=BLK)
+
+def draw_icon(d, name, x, y, z, lt, e):
+    R = lambda a, b, c, f, **k: d.rounded_rectangle([x + a * z, y + b * z, x + c * z, y + f * z], max(1, int(k.pop('r', 14) * z)), **k)
+    E = lambda cx, cy, r, **k: d.ellipse([x + (cx - r) * z, y + (cy - r) * z, x + (cx + r) * z, y + (cy + r) * z], **k)
+    L = lambda pts, f, w: d.line([(x + a * z, y + b * z) for a, b in pts], fill=f, width=max(1, int(w * z)), joint='curve')
+    PG = lambda pts, f, **k: d.polygon([(x + a * z, y + b * z) for a, b in pts], fill=f, **k)
+    ST, DK, LT = (150, 160, 178), (50, 56, 70), (205, 212, 225)
+    if name == 'vault':
+        R(-260, -230, 260, 230, fill=DK, outline=LT, width=8, r=24); E(0, 0, 190, fill=ST, outline=LT, width=10); E(0, 0, 140, fill=(110, 120, 140), outline=DK, width=6)
+        for i in range(8):
+            a = i * math.pi / 4; E(166 * math.cos(a), 166 * math.sin(a), 12, fill=DK)
+        for i in range(3):
+            a = lt * 1.6 + i * 2 * math.pi / 3; L([(0, 0), (105 * math.cos(a), 105 * math.sin(a))], YEL, 20); E(105 * math.cos(a), 105 * math.sin(a), 18, fill=YEL)
+        E(0, 0, 32, fill=YEL, outline=BLK, width=3)
+    elif name == 'vaults8':
+        for i in range(8):
+            if lt < i * 0.12: continue
+            a, b = -330 + (i % 4) * 220, -110 + (i // 4) * 220
+            R(a - 92, b - 92, a + 92, b + 92, fill=DK, outline=LT, width=5); E(a, b, 66, fill=ST, outline=LT, width=5)
+            for j in range(3):
+                q = lt * 1.6 + j * 2 * math.pi / 3 + i; L([(a, b), (a + 42 * math.cos(q), b + 42 * math.sin(q))], YEL, 10)
+            E(a, b, 13, fill=YEL)
+    elif name == 'stars':
+        n, on = e.get('n', 6), e.get('on', 4)
+        for i in range(n):
+            lit = i < on and lt > i * 0.18; blink = lit and int(lt * 5) % 2 == 0
+            star(d, x + (i - (n - 1) / 2) * 150 * z, y, 68 * z, ((255, 255, 255) if blink else YEL) if lit else (60, 60, 72))
+    elif name == 'siren':
+        on = int(lt * 5) % 2
+        for j, (a, c) in enumerate(((-130, (230, 40, 50)), (130, (50, 110, 255)))):
+            hot = on == j
+            if hot:
+                for k in range(7):
+                    q = math.pi + k * math.pi / 6; L([(a + 110 * math.cos(q), 110 * math.sin(q)), (a + 175 * math.cos(q), 175 * math.sin(q))], c, 12)
+            d.pieslice([x + (a - 90) * z, y - 90 * z, x + (a + 90) * z, y + 90 * z], 180, 360, fill=c if hot else tuple(v // 3 for v in c), outline=WH, width=4)
+        R(-270, 4, 270, 60, fill=DK, outline=LT, width=5)
+    elif name == 'atm':
+        sh = 8 * math.sin(lt * 40) if e.get('shake') else 0; x += sh * z
+        R(-170, -250, 170, 250, fill=(36, 84, 150), outline=LT, width=8, r=20); R(-120, -200, 120, -60, fill=(12, 24, 36), outline=LT, width=5)
+        d.text((x, y - 130 * z), '$', font=F(AB, 110 * z), fill=GRN, anchor='mm')
+        for i in range(9): R(-100 + (i % 3) * 46, -35 + (i // 3) * 40, -64 + (i % 3) * 46, -5 + (i // 3) * 40, fill=LT, r=5)
+        R(55, -30, 120, -10, fill=BLK, r=3); R(-120, 120, 120, 150, fill=BLK, r=4)
+        n = int(lt * 4) % 4; R(-95, 135, 95, 135 + 30 + n * 22, fill=(90, 190, 120), outline=(20, 90, 50), width=4, r=4)
+    elif name == 'car':
+        c = C(e.get('col', 'r'))
+        PG([(-330, 40), (-320, -30), (-190, -55), (-80, -150), (70, -155), (210, -70), (320, -30), (345, 45)], c); R(-335, -10, 345, 72, fill=c, r=26)
+        PG([(-155, -58), (-70, -128), (-5, -130), (-5, -58)], (25, 35, 50)); PG([(15, -58), (15, -130), (62, -131), (160, -62)], (25, 35, 50))
+        PG([(235, -62), (350, -108), (362, -88), (290, -40)], c); R(-338, 5, -300, 32, fill=YEL, r=8); R(315, 5, 345, 30, fill=(255, 60, 60), r=6)
+        for a in (-205, 210):
+            E(a, 72, 68, fill=(18, 18, 22), outline=(80, 80, 90), width=4); E(a, 72, 38, fill=LT)
+            for k in range(5):
+                q = lt * 5 + k * 2 * math.pi / 5; L([(a, 72), (a + 36 * math.cos(q), 72 + 36 * math.sin(q))], DK, 7)
+    elif name == 'derby':
+        g = ease(lt / 0.5); bx = 130 + 170 * (1 - g); x0 = x
+        for side, col in ((-1, 'a'), (1, 'b')):
+            ee = dict(col={'a': 'r', 'b': (60, 130, 230)}[col]); draw_icon(d, 'car', x0 + side * bx * 2.0 * z, y + (6 * math.sin(lt * 30) if g > 0.9 else 0), z * 0.62, lt, ee)
+        if g > 0.9:
+            n = 12; pts = [(x0 + (120 if i % 2 == 0 else 55) * z * math.cos(i * math.pi / n + lt), y - 40 * z + (120 if i % 2 == 0 else 55) * z * math.sin(i * math.pi / n + lt)) for i in range(2 * n)]
+            d.polygon(pts, fill=YEL, outline=RED); d.text((x0, y - 40 * z), 'BAM', font=F(AB, 46 * z), fill=RED, anchor='mm')
+    elif name == 'cash':
+        n = e.get('n', 6); fall = e.get('fly')
+        for i in range(n):
+            if lt < i * 0.08: continue
+            a, b = ((i % 3) - (min(n, 3) - 1) / 2) * 230, (i // 3) * 100 - 50
+            if fall and lt > 0.7: u = (lt - 0.7); a += (i - n / 2) * 160 * u; b -= 700 * u * (0.6 + 0.12 * i)
+            R(a - 105, b - 44, a + 105, b + 44, fill=(70, 165, 100), outline=(225, 245, 225), width=5, r=8); E(a, b, 28, fill=(225, 245, 225))
+            d.text((x + a * z, y + b * z), '$', font=F(AB, 42 * z), fill=(30, 110, 60), anchor='mm')
+    elif name == 'wallet':
+        if lt > 0.2 and not e.get('empty'):
+            for i in range(4): R(-190 + i * 14, -190 + i * 26, 190 - i * 14, 0, fill=(70 + i * 12, 165, 100), outline=(225, 245, 225), width=4, r=8)
+        R(-250, -100, 250, 190, fill=(110, 66, 36), outline=(190, 130, 80), width=8, r=34); R(110, 5, 262, 88, fill=(140, 88, 50), outline=(210, 150, 95), width=6, r=22); E(160, 46, 17, fill=YEL)
+    elif name == 'bars':
+        R(-250, -210, 250, 210, fill=(26, 28, 36), outline=LT, width=12, r=10); E(0, -50, 62, fill=(225, 170, 130)); R(-105, 22, 105, 205, fill=(235, 120, 40), r=40)
+        E(-22, -56, 7, fill=BLK); E(22, -56, 7, fill=BLK); L([(-26, -14), (0, -26), (26, -14)], BLK, 6)
+        for i in range(6): L([(-200 + i * 80, -205), (-200 + i * 80, 205)], LT, 17)
+    elif name == 'field':
+        R(-420, -200, 420, 200, fill=(40, 140, 70), outline=WH, width=8, r=6)
+        for i in range(1, 12): L([(-420 + i * 70, -200), (-420 + i * 70, 200)], (220, 240, 225), 4)
+        g = ease(lt / 2.2); R(-420, -200, -420 + max(20, 840 * g), 200, fill=(245, 250, 255), r=6)
+        for i in range(26): E(-400 + (i * 137) % 800 * g, -180 + (i * 89) % 360, 7, fill=(205, 222, 240))
+    elif name == 'snow':
+        for i in range(70):
+            a = (i * 173) % 1080; b = (i * 311 + lt * (160 + (i % 5) * 60)) % 1500; r = 4 + i % 6; a += 24 * math.sin(lt * 2 + i)
+            d.ellipse([a - r, 200 + b - r, a + r, 200 + b + r], fill=(235, 242, 250))
+    elif name == 'palm':
+        for k in range(7): L([(0 + 26 * math.sin(k / 7 * 1.5), 250 - k * 60), (26 * math.sin((k + 1) / 7 * 1.5), 250 - (k + 1) * 60)], (150, 104, 62), 34)
+        for q in (-2.9, -2.4, -1.9, -1.2, -0.7, -0.2):
+            L([(26, -170), (26 + 130 * math.cos(q), -170 + 130 * math.sin(q)), (26 + 235 * math.cos(q), -120 + 160 * math.sin(q))], (46, 160, 84), 38)
+            if e.get('snow'): L([(26 + 60 * math.cos(q), -192 + 62 * math.sin(q)), (26 + 130 * math.cos(q), -192 + 130 * math.sin(q))], WH, 18)
+        if e.get('snow'): d.pieslice([x - 320 * z, y + 190 * z, x + 320 * z, y + 330 * z], 180, 360, fill=WH)
+    elif name == 'piggy':
+        E(0, 0, 170, fill=(240, 140, 165), outline=(170, 70, 100), width=7); R(-120, 120, -65, 215, fill=(240, 140, 165), r=14); R(65, 120, 120, 215, fill=(240, 140, 165), r=14)
+        R(125, -38, 215, 45, fill=(225, 115, 145), r=26); E(160, 3, 9, fill=BLK); E(190, 3, 9, fill=BLK); E(85, -60, 13, fill=BLK); PG([(20, -155), (85, -215), (100, -125)], (225, 115, 145)); R(-70, -164, 10, -148, fill=BLK, r=4)
+        b = -330 + 170 * ((lt * 1.3) % 1); E(-30, b, 46, fill=YEL, outline=(170, 120, 10), width=6); d.text((x - 30 * z, y + b * z), '$', font=F(AB, 56 * z), fill=(120, 80, 0), anchor='mm')
+    elif name == 'menu':
+        # settings path drawn as our own plain list (no console artwork copied)
+        rows = e['rows']
+        for i, (lab, st) in enumerate(rows):
+            if lt < i * e.get('step', 0.45): continue
+            yy = -60 + i * 130; last = i == len(rows) - 1
+            R(-450, yy - 54, 450, yy + 54, fill=(24, 60, 36) if last else (28, 30, 40), outline=GRN if last else (100, 105, 120), width=5, r=18)
+            d.text((x - 415 * z, y + yy * z), lab, font=F(AB, fit(d, lab, int(46 * z), 640 * z)), fill=WH, anchor='lm')
+            if st: d.text((x + 415 * z, y + yy * z), st, font=F(AB, 46 * z), fill=YEL, anchor='rm')
+    elif name == 'keeplose':
+        for j, (ttl, items, col) in enumerate((('GONE', e['lose'], RED), ('SAFE', e['keep'], GRN))):
+            if lt < j * e.get('gap', 0.5): continue
+            a = -470 + j * 480; R(a, -60, a + 460, 60 + len(e['lose']) * 110, fill=(20, 20, 28), outline=col, width=7, r=24)
+            d.text((x + (a + 230) * z, y), ttl, font=F(AB, 62 * z), fill=col, anchor='mm')
+            for i, it in enumerate(items): d.text((x + (a + 230) * z, y + (105 + i * 105) * z), it, font=F(AB, fit(d, it, int(48 * z), 420 * z)), fill=WH, anchor='mm')
+
 def draw_el(d, e, lt):
     ty = e['type']; dl = e.get('delay', 0); lt = lt - dl
     if lt < 0: return
@@ -210,6 +323,9 @@ def draw_el(d, e, lt):
         if lt >= len(rows) * e.get('step', 0.35):
             yy = y + 40 + len(rows) * 92; d.line([x0, yy - 30, x1, yy - 30], fill=(40, 40, 40), width=4)
             d.text((x0, yy + 20), e.get('tl', 'TOTAL'), font=F(AB, 48), fill=(200, 30, 30), anchor='lm'); d.text((x1, yy + 20), e['total'], font=F(AB, 60), fill=(200, 30, 30), anchor='rm')
+    elif ty == 'icon':
+        # OUR OWN DRAWINGS: simple animated pictures of the one object the reel is about (17 Dec 2026)
+        draw_icon(d, e['name'], e.get('x', W // 2), y, e.get('s', 1.0) * max(0.2, back(lt / 0.35)), lt, e)
     elif ty == 'strike':
         size = fit(d, e['s'], e.get('size', 96)); f = F(AB, size * back(lt / 0.3))
         col = C(e.get('col', 'w')); sl = lt - e.get('at', 0.6)
