@@ -1,0 +1,124 @@
+{
+ "batch": "Thursday run 17 Dec 2026 (slots Sat 19 - Tue 22 Dec)",
+ "status": "DRAFTS ONLY - not published. Publish only after Mohamed's approve in the main chat.",
+ "note": "All 10 hosted uploads md5-verified against videos/*.mp4. vidIQ has no AI-label field for Facebook: switch the AI label on by hand (see BATCH_NOTE).",
+ "drafts": [
+  {
+   "video": "060-all-8-vaults-vs-real-pay.mp4",
+   "uploadId": "2bc1aef6-e473-43b4-bc35-a2393885880b",
+   "postId": "3348837d-861a-40b7-ba96-817cf658a158",
+   "revision": "f7a55cff",
+   "slot_utc": "2026-12-19T09:00:00Z",
+   "slot_uae": "Sat 19 Dec 1:00 PM",
+   "publicationIds": {
+    "fb": "e45247c2-b505-4e2b-8319-c75deb995196"
+   }
+  },
+  {
+   "video": "061-comet-88-vs-real-911-turbo.mp4",
+   "uploadId": "f0430eea-756a-4941-aaab-f44268999a7b",
+   "postId": "c218f97d-59db-4fdc-8fe3-7d8247825c58",
+   "revision": "0e4fdbe8",
+   "slot_utc": "2026-12-19T15:00:00Z",
+   "slot_uae": "Sat 19 Dec 7:00 PM",
+   "publicationIds": {
+    "fb": "ad26ab84-c60d-4ac6-a026-9d4a393907e8"
+   }
+  },
+  {
+   "video": "068-xbox-achievement-suspension-fix.mp4",
+   "uploadId": "00910dd2-0158-454e-a444-af4008b2f5fd",
+   "postId": "ece8284d-5a0a-4fc9-be81-4a3c51042c15",
+   "revision": "2db42ab9-47d4506b",
+   "slot_utc": "2026-12-19T15:00:00Z",
+   "slot_uae": "Sat 19 Dec 7:00 PM",
+   "publicationIds": {
+    "yt": "fdf93047-eebb-42fc-899a-dae4208d45ad",
+    "tt": "fc8b70f7-d556-44d2-bfa2-44d57993336d"
+   }
+  },
+  {
+   "video": "062-atm-hour-vs-real-pay.mp4",
+   "uploadId": "4dbab5fa-58c3-4277-b01c-21f107765d28",
+   "postId": "50acb3c9-ed05-4df2-bd0c-995f4937065e",
+   "revision": "f19550a1",
+   "slot_utc": "2026-12-20T09:00:00Z",
+   "slot_uae": "Sun 20 Dec 1:00 PM",
+   "publicationIds": {
+    "fb": "f485f4aa-1577-4977-bbcb-cccc7cdbe0da"
+   }
+  },
+  {
+   "video": "063-wasted-lose-all-cash.mp4",
+   "uploadId": "c6c6ed1e-6bb9-4fcf-8053-e0ccfdaa4858",
+   "postId": "b95dc92e-9435-4ba5-b84d-e86a40fc8193",
+   "revision": "5aa66c84-9596e7fb-b18449ae",
+   "slot_utc": "2026-12-20T15:00:00Z",
+   "slot_uae": "Sun 20 Dec 7:00 PM",
+   "publicationIds": {
+    "yt": "2bd656aa-b9f6-4603-b2df-403a13663587",
+    "tt": "9c5bd70c-57e8-40ca-8347-aeac85dc0ef7",
+    "fb": "9faa7c87-1a6a-4bf9-94df-5a8a009f9fb3"
+   }
+  },
+  {
+   "video": "064-vault-vs-real-bank-robbery.mp4",
+   "uploadId": "5cff30bc-8a48-4595-ba23-634bbcf57cab",
+   "postId": "8546ed32-28d3-47b6-9e28-0b5e80b469fe",
+   "revision": "17fe2dc5",
+   "slot_utc": "2026-12-21T09:00:00Z",
+   "slot_uae": "Mon 21 Dec 1:00 PM",
+   "publicationIds": {
+    "fb": "9fbba3d7-46ed-4b83-a42f-5b88f1cce0b6"
+   }
+  },
+  {
+   "video": "065-snow-in-gta6-real-cost.mp4",
+   "uploadId": "2e24ffb6-18e0-4c97-bf04-b0d713e08779",
+   "postId": "51a5ba83-9cf2-4cdb-9601-3668dd4334cc",
+   "revision": "6823d7ce-ea5962fa-f43bdcc2",
+   "slot_utc": "2026-12-21T15:00:00Z",
+   "slot_uae": "Mon 21 Dec 7:00 PM",
+   "publicationIds": {
+    "yt": "79b105b6-f9e5-476e-9c87-47848060ddd0",
+    "tt": "2638086a-9093-46fd-9b19-47b61124708c",
+    "fb": "2ddf5870-ecd2-4195-b099-1510e025a954"
+   }
+  },
+  {
+   "video": "066-bank-40-percent-interest.mp4",
+   "uploadId": "02a4eacb-3f17-413e-ac0c-faec5df664f8",
+   "postId": "5874330c-aa51-4723-b9b4-4c96d02a9420",
+   "revision": "44c47851",
+   "slot_utc": "2026-12-22T09:00:00Z",
+   "slot_uae": "Tue 22 Dec 1:00 PM",
+   "publicationIds": {
+    "fb": "7cd2c40e-081b-4111-bb81-0fc6a6dd9cac"
+   }
+  },
+  {
+   "video": "067-demolition-derby-vs-real-pay.mp4",
+   "uploadId": "0fd79ebe-e68f-4792-95f7-6fb7c541fb65",
+   "postId": "edee0824-0967-4787-84ac-3c5f50a6f68b",
+   "revision": "be0aad9b",
+   "slot_utc": "2026-12-22T15:00:00Z",
+   "slot_uae": "Tue 22 Dec 7:00 PM",
+   "publicationIds": {
+    "fb": "a6367206-cded-434e-b415-55dca509c896"
+   }
+  },
+  {
+   "video": "069-before-tourist-trap-save-money.mp4",
+   "uploadId": "04b4b6fc-a027-4264-8f35-3aa55d20a12e",
+   "postId": "51ea1156-2d30-4777-8a12-d3e11e72dc78",
+   "revision": "5a278ed2-9b100745",
+   "slot_utc": "2026-12-22T15:00:00Z",
+   "slot_uae": "Tue 22 Dec 7:00 PM",
+   "publicationIds": {
+    "yt": "2a1c9b9f-806e-4eaf-b42d-b2e4ce885a45",
+    "tt": "cd1f3bc3-eb9c-4e33-a902-d2591017744f"
+   }
+  }
+ ],
+ "youtube_upload_plan": "4 YouTube destinations. vidIQ quota 3/day, resets 08:00 UTC: on approval day send 068, 063, 065; next day after 08:10 UTC send 069. Each carries its own publishAt."
+}

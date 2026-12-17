@@ -1,61 +1,64 @@
-# Batch note: Monday run 14 Dec 2026 (slots Wed 16 Dec 1 PM to Fri 18 Dec 7 PM UAE)
+# Batch note: Thursday run 17 Dec 2026 (slots Sat 19 Dec 1 PM to Tue 22 Dec 7 PM UAE)
 
-7 Shorts (053-059), all drafted in vidIQ, NOT published. 0 vidIQ credits spent. 0% trailer footage (all our own graphics).
-Drafts: tools/scripts/drafts_2026-12-14.json. Plan "A": Facebook 2 reels/day (6), YouTube + TikTok 1 Short/day at 7 PM (3).
-One more video than the ~6 target: the Friday YouTube help Short (055) has no own math, so it cannot also serve Facebook.
+10 videos (060-069), all drafted in vidIQ, NOT published. 0 vidIQ credits spent. 0% trailer footage.
+Drafts: tools/scripts/drafts_2026-12-17.json. Facebook 8 reels (2/day), YouTube + TikTok 4 Shorts (1/day, 7 PM).
+Two more than the ~8 target: 068 (Xbox fix) and 069 (Tourist Trap) are pure help tips, so they cannot also serve Facebook.
 
-## Goal scorecard (latest tools/data: stats 13 Dec, FB 13 Dec)
+## CHECK BEFORE PUBLISHING
+1. **068 Xbox:** if Xbox confirms the bug is fully fixed, change "a reporter got hit again" or drop the video. It is dated 14-15 Dec news.
+2. **065 snow:** if Rockstar announces snow or a Christmas event for GTA 6 before Mon 21 Dec, cancel it. Fans and one report expect something.
+3. **Facebook AI label:** vidIQ has no field for it. Switch it on by hand for all 8 reels (ALERTS 16 Dec). Captions already say "AI voiceover".
+4. **YouTube quota is 3/day:** send 068, 063, 065 on approval day, then 069 the next day after 08:10 UTC.
+
+## Goal scorecard (tools/data, stats + FB of 16 Dec)
 | Metric | Latest | Trend | Toward |
 |---|---|---|---|
-| Facebook GTA viewers per reel | 4 newest: 257, 224, 181, 138; median 213 (18 reels); ~800 plays on 9-11 Dec | stable; 2nd reel of a day gets a smaller pool | Content Monetization invite |
-| Facebook follows | first 3 ever (048 x2, 035 x1) | first sign of life | - |
-| YouTube GTA Shorts | 044-052 avg ~11 views (Game Awards 45, GTA+ 17, tip 11) | up from 0-6, below the 30 target | YPP 1,000 subs / 10M Shorts views |
+| Facebook GTA reels | 12 in the 14-day window, median 220 plays; newest: 058 = 187 (<= 10.5 h), 053 = 217 (<= 4.5 h) | reach flat, HOLD up: 058 kept 10.2 s of 15.5 s (record) | Content Monetization invite |
+| Facebook follows | 3 | flat | - |
+| YouTube GTA Shorts | avg 11.6 (15 Dec) | target 30, judged 20 Dec | 1,000 subs |
 | YouTube subs | not read since 2 Dec (6) | unknown | 1,000 |
-| TikTok | not read since 27 Nov (2,069 lifetime) | BLIND for 17 days | reach only |
-| Hidden Build (2nd channel) | YouTube 521-1,300 per Short; FB 0-16 (Page-level drop, FB paused) | YouTube growing | - |
+| TikTok | not read since 27 Nov (2,069 lifetime) | BLIND for 20 days | reach only |
 | Income | $0 | - | $1,000/month |
+Views per week by platform cannot be totalled: YouTube and TikTok were not read for the whole week.
 
-## Videos (YT = YouTube, TT = TikTok, FB = GTA6 Uncovered Page). Strongest FB reel of each day at 1 PM.
-| # | Time (UAE) | Platforms | Title / frame 1 | Hook (first line) | Len |
+## Videos (YT = YouTube, TT = TikTok, FB = GTA6 Uncovered Page)
+| # | Time (UAE) | Platforms | Title / frame 1 | Hook -> ending | Len |
 |---|---|---|---|---|---|
-| 058 | Wed 16 Dec 1:00 PM | FB | $205,000 ONE LOMBANK VAULT (IN GAME) | "GTA 6's best bank vault pays up to two hundred five thousand dollars." -> ends "3.2 years of real pay. In 30 seconds." | 15.5 s |
-| 053 | Wed 16 Dec 7:00 PM | YT, TT, FB | Buying garages in GTA 6? Wait for 20% off (save $40,000) | "Buying garages in GTA 6? Stop. You're overpaying forty grand." | 17.2 s |
-| 057 | Thu 17 Dec 1:00 PM | FB | $2,000,000 SAVINGS GOAL (IN GAME) | "GTA 6 asks you to lock away two million dollars in Family Savings." -> "$2M in, $200K back. Smart, or a waste?" | 16.3 s |
-| 054 | Thu 17 Dec 7:00 PM | YT, TT, FB | GTA 6 paper map is $0.99... shipping is $32? (get it FREE) | "Rockstar's paper GTA 6 map costs ninety nine cents." -> "32x the map. Fair, or a scam?" | 17.2 s |
-| 056 | Fri 18 Dec 1:00 PM | FB | LIBERTY CITY ship found in GTA 6 -> $3.9B One WTC | "GTA 6 fans found a ship that says Liberty City. They want it next." -> "Enough for one tower. Not a city." | 17.7 s |
-| 055 | Fri 18 Dec 7:00 PM | YT, TT | GTA 6 mission stuck? Power Play, Cartel Heist, Fully Catered FIX | "GTA 6 mission stuck? Power Play, Cartel Heist, or Fully Catered?" | 17.3 s |
-| 059 | Fri 18 Dec 7:00 PM | FB | SUMMER 2027: GTA 6 Online at the earliest (report) | "GTA 6 Online? Not before summer twenty seven, says a new report." -> "15 times longer. Worth the wait?" | 17.7 s |
+| 060 | Sat 19 Dec 1 PM | FB | $1,230,000 ALL 8 BANK VAULTS | "Rob all eight GTA 6 bank vaults..." -> "nineteen years of real pay" | 15.5 s |
+| 061 | Sat 19 Dec 7 PM | FB | $34,250 TO KEEP A COMET '88 | "GTA 6 charges you thirty four thousand dollars, to keep a car you stole." -> "2.5 years of real pay. In the game? Six months" | 17.7 s |
+| 068 | Sat 19 Dec 7 PM | YT, TT | Xbox suspended you for a GTA 6 achievement? Turn this setting off | "One GTA 6 achievement can get you suspended for two days." -> the setting to turn off | 17.5 s |
+| 062 | Sun 20 Dec 1 PM | FB | $100,000 PER HOUR, ATM JOBS | "One hour of ATM jobs in GTA 6 pays about a hundred thousand dollars." -> "a year and a half of real work. Genius, or broken?" | 15.7 s |
+| 063 | Sun 20 Dec 7 PM | YT, TT, FB | Do you lose money when you die in GTA 6? Yes, up to $20,000 (do this first) | "GTA 6 lets you carry twenty thousand dollars. Don't." -> "Deposit first. Then start trouble." | 15.1 s |
+| 064 | Mon 21 Dec 1 PM | FB | $205,000 ONE GTA 6 VAULT | "...And real life?" -> "Twenty years, for about three weeks of normal pay. Worst job ever?" | 15.2 s |
+| 065 | Mon 21 Dec 7 PM | YT, TT, FB | Is there snow in GTA 6? The Christmas clips vs the $380,000 truth | "Snow in GTA 6? Those clips look modded." -> "One football field, one foot deep? $380,000." | 17.4 s |
+| 066 | Tue 22 Dec 1 PM | FB | +40% ($5,000 SAVED, +$2,000) | "Save five thousand dollars in GTA 6, and the bank adds two thousand." -> "you'd wait eighty six years" | 15.5 s |
+| 067 | Tue 22 Dec 7 PM | FB | $6,300 ONE LEGAL WIN | "This GTA 6 job is legal..." -> "five weeks of real pay. Would you quit?" | 15.2 s |
+| 069 | Tue 22 Dec 7 PM | YT, TT | GTA 6 Tourist Trap: do you lose all your money? Save $5,000 first | "Don't start Tourist Trap in GTA 6 yet. That mission wipes your money." -> Family Savings | 16.0 s |
 
-5 hooks per video are in each script (tools/scripts/b053-b059.py). Every frame 1 = static big text in <1 s (rule 4); every ending = a ratio or number + one-word verdict (rules 8, 11).
-Pre-draft checklist: all 15.5-17.7 s (TikTok <= 18 s) | 0% trailer | every title has a number/$ | FB only own math | no "Comment X" | 2 sources for every in-game price. PASS.
+5 hooks per video are in tools/scripts/b060-b069.py. All 15.1-17.7 s, all in-game prices have 2 sources, contact sheets and final frames checked.
 
 ## Self-critique (demanding owner)
-1. **Our "correction" was half wrong.** On 7 Dec we said the Atlantic Court garage is $40,000, not $50,000. Conquest Capped (11 Dec) shows BOTH are right:
-   $50,000 list price, $40,000 after the BuckMe Gold 20% discount. FIX (done): 053 says "$50,000 list, $40,000 discounted" and turns it into a tip;
-   rate book updated. The pinned correction on 032/035/L02 should be softened (question 1).
-2. **"News of the day" cannot be news with a 30-hour gap.** The YouTube help/news slot posts things 8-10 days after they happened (patch 8 Dec, Kotaku 9 Dec).
-   Our one timely Short (Game Awards) got 45 views vs 7-17 for tips. FIX (needs yes): the 12:15 check-in may swap a 7 PM YouTube/TikTok slot for a same-day
-   news Short when something big drops (question 2).
-3. **Two Facebook reels lack an in-game price on frame 1** (056 Liberty City, 059 Online = route (b), "thing fans want"). Route (b) holds best (Key West 9.2 s)
-   but reaches less. They sit in the weaker slots (Fri 1 PM / 7 PM); judge them against 057/058, which open on a big in-game number.
+1. **We are betting 8 Facebook reels on ONE good result.** 058's record hold is one reel, read at most 10.5 h after posting. Six reels here copy its "years of pay" shape,
+   and viewers may tire of it. FIX (done): the payoffs differ (years of pay, prison years, interest years, a car, a football field of snow).
+   If 060 and 062 hold under 6 s, swap 067 for another shape before Tuesday.
+2. **Our cards looked like slides.** FIX (done): the engine now draws animated objects (vault, ATM, wallet, car crash, jail, piggy bank, snow). This also means
+   a better hold cannot be credited to the script alone.
+3. **The sources are mostly guide sites, not Rockstar.** Payouts are top-of-range numbers and the $100,000/hour is a guide's claim, not our test.
+   FIX (done): "max", "up to", "about" on screen or in the voice, and captions name the sources. We dropped the Comet resale price and a viral $30,000 jewelry claim because sources disagreed.
 
 ## The most important thing right now
-- **Biggest risk:** we are blind on TikTok (17 days) and YouTube subs. If the 12:15 check-in can read TikTok Studio once, we learn whether TikTok is worth the 3 slots.
-- **Biggest untapped opportunity:** the in-game BUCKME bank app. Players are confused by it right now (Family Savings tiers, $2M goal, 20% garage discount,
-  interest) and it is pure money math - our angle. It gives help titles for YouTube (searchable) AND in-game-price frames for Facebook from one topic.
+- **Biggest risk:** a Facebook reel going out without the AI label. Facebook is our only working GTA platform.
+- **Biggest opportunity:** "years of your own pay". If 060, 062 and 066 also hold 8 s+, it becomes the named series below.
 
-## Best new idea: "BuckMe Explained" mini-series (help + Real Cost)
-One Short per BuckMe feature: tiers ($5K / $10K / $100K / $500K / $1M / $2M), what each perk is worth in dollars (our math), and the best stop point.
-053 and 057 are episodes 1-2. Next: BuckeDry 20% off RydeMe (worth it?), BuckMe interest vs a real US savings account, "Rich as Buck" $1M = nothing.
+## Best new idea: "How long would YOU work for it?" (named series)
+Same shape every time: one GTA 6 price -> the danger -> real pay -> the answer in weeks or years. Viewers can ask for the next object in the comments.
+Next: the Tsunami Zorrusso ($87,400 registration), a full Yasmani day, the $2M savings goal, real pay in other countries (India, UAE, UK) for the same vault.
 
-## Questions for Mohamed
-1. Correction: change the pinned comment on 032/035/L02 to "Update: the Atlantic Court garage lists at $50,000 and drops to $40,000 with BuckMe Gold
-   (20% off). The real build cost is unchanged." (yes/no)
-2. May the 12:15 check-in swap one 7 PM YouTube/TikTok slot for a same-day news Short when big GTA 6 news breaks? (yes/no)
+## Question for Mohamed
+1. Can the 12:15 check-in open TikTok Studio once and read the last 7 posts? We post there daily and have not seen a number since 27 Nov. (yes/no)
 
-## Sources (on screen + captions)
-Conquest Capped GTA 6 properties (11 Dec 2026) + rob-banks guide (11 Dec); Insider Gaming Family Savings tiers (8 Dec); Player.One $2M goal (8 Dec, citing PowerPyx/MetaForge);
-FandomWire richest banks (21 Nov); TweakTown vault guide (30 Nov); BLS Usual Weekly Earnings Q3 2026 ($1,232, released 21 Oct 2026); TechRadar paper map (4 Dec);
-Rockstar Support Title Update 930.087.001 notes (8 Dec section) + GamerFuzion (8 Dec); Dexerto Liberty City ship (9 Dec); Wikipedia One World Trade Center ($3.9B, 2012 est.);
-Alinea Analytics via TweakTown (~57M copies, estimate); Kotaku via Dexerto (9 Dec) + Digital Trends (10 Dec); Wikipedia GTA V/GTA Online dates (17 Sep / 1 Oct 2013).
-Our math: 205,000/1,232 = 166 weeks = 3.2 yrs; 1.8M/40K = 45; 3.9B/79.99 = 48.8M; 19 Nov 2026 to 21 Jun 2027 = 214 days / 14 = 15.3x; $32/$0.99 = 32x.
+## Sources
+In-game: Conquest Capped rob-banks (11 Dec) + make-money-fast + beginner tips (3 Dec); timesaver.gg bank vaults; GTABase money + money-safe guides; allthings.how cash limit;
+KeenGamer ATM guide; MetaForge cars (3 Dec); GTABoss Comet '88; games.gg + Beebom + timesaver.gg Family Savings; Rare Thief Chapter 1. News: GamesRadar (15 Dec), Gaming Route citing VGC,
+applescoop (Xbox steps); GameBrief (15 Dec) + 6Cheats (snow). Real: BLS Q3 2026 (from the rate book), FBI CIUS 2019 robbery, 18 USC 2113 (Cornell), Classic.com 911 Turbo 3.3,
+FDIC 0.39% via Fortune (16 Dec) + bythemath (Nov), NWS Miami 1977 snow, snowmachinerentalmiami.com prices.

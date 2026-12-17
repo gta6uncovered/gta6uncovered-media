@@ -102,3 +102,11 @@ Use "QS-style estimate". Never "I'm a quantity surveyor", "I price buildings for
 | 057 short | Thu 17 Dec | $2M savings goal | 10% back | $2M in, $200K back; $1.8M / $40K = 45 garages. |
 | 058 short | Wed 16 Dec | Best vault vs real pay | 3.2 years | $205,000 / $1,232 per week = 166 weeks. |
 | 059 short | Fri 18 Dec | Online summer 2027 vs GTA 5 | 15x | 214 days (19 Nov 2026 to 21 Jun 2027) / 14 days (2013). |
+| 060 short | Sat 19 Dec | All 8 vaults vs real pay | 19 years | $1,230,000 (sum of 8 range tops) / $1,232 = 998 weeks = 19.2 yrs. |
+| 061 short | Sat 19 Dec | Comet '88 vs real 911 Turbo | 6 months vs 2.5 years | $34,250 registration (MetaForge, GTABoss; resale price disagrees, not used) = 27.8 weeks; $158,288 (Classic.com avg, 567 sales, 911 Turbo 3.3) = 128 weeks. |
+| 062 short | Sun 20 Dec | One ATM hour vs real pay | ~1.5 years | $100,000/h (KeenGamer, Conquest Capped) / ($1,232 / 40 h = $30.80) = 3,247 h = 81 weeks. |
+| 063 short | Sun 20 Dec | Wasted = lose $20,000 | 16 weeks | $20,000 pocket cap (GTABase, allthings.how) / $1,232 = 16.2. |
+| 064 short | Mon 21 Dec | Vault vs real bank robbery | 3.4 weeks for up to 20 years | $4,213 avg (FBI CIUS 2019) / $1,232; 18 USC 2113(a) max 20 yrs. |
+| 065 short | Mon 21 Dec | Snow on a football field | ~$380,000 | 57,600 sf / 50 sf per ton at 1 ft (supplier: 2 tons = 10x10x1 ft) = 1,152 t x $330 = $380,160, delivery extra. |
+| 066 short | Tue 22 Dec | 40% in-game interest vs real | 86 years | $2,000 on $5,000 (games.gg, Conquest Capped); ln 1.4 / ln 1.0039 (FDIC 0.39%, Nov 2026) = 86.4 yrs compound. |
+| 067 short | Tue 22 Dec | Demolition derby win vs real pay | 5 weeks | $6,300 max (GTABase, Conquest Capped) / $1,232 = 5.1 weeks. |
