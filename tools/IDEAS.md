@@ -245,8 +245,8 @@ comparable with earlier nights. (2) TikTok search cards show LIKES, profile grid
 - architecturetimmy (TikTok, earliest video shown 27 Oct 2026 = 7 weeks): 29.6K followers, 3.9M likes, 25 videos, ~46.8M plays (our sum), median 1.4M, 14 of 25 at 1.4M+.
   The Sphere 6.7M, ATLANTIS THE ROYAL DUBAI 6.2M (29 Nov, 456.6K likes, 964 comments), Raffles City Chongqing 5.6M, Guangzhou Circle 5M, Vancouver House 3.9M.
   On 15 Dec we logged it only as "63.8K in 19 h" and did not open the channel = our miss.
-- Newcomer test: lm.pencilart was a pencil-drawing page, switched to this on ~5 Dec. Palm Jumeirah 889K (7 Dec), St. Regis Chicago 335K, Marina Bay 303K, Burj Al Arab
-  232K in 4 days. But 5 others got 1-4K. So it can be copied, about half the tries fail, and copies of the Atlantis video are already up (mei.qiu24, 9 Dec).
+- Newcomer test: lm.pencilart was a pencil-drawing page, posted its first building on 6 Dec. Palm Jumeirah 889K (7 Dec), St. Regis Chicago 335K, Marina Bay 303K, Burj Al Arab
+  232K in 4 days. The Sphere 60K; 3 others got 2-4K (8 building videos in all). So it can be copied, some tries fail, and copies of the Atlantis video are already up (mei.qiu24, 9 Dec).
 - What fails at Timmy: famous but plain shapes or "how it was built". Burj Khalifa "was built in the desert" 58K, Pantheon 13K, aircraft carrier 63K, Halley VI 20K.
   What wins: a building with a HOLE, GAP, TWIST or STACK that makes you ask "why is it like that?". (Our reading of 25 titles, not proven.)
 - Structure, read frame by frame on Atlantis (64 s): no title, no building name. Sec 0 "you" spray sand to make an island -> sec 4 stack 800 rooms as a plain wall ->
@@ -270,7 +270,7 @@ comparable with earlier nights. (2) TikTok search cards show LIKES, profile grid
 - "Side panel that moves with one click, no macros": 8.6K reactions, 1.1K shares = 12.8%, 173 s, AI-translated. Small but people save it; age unknown.
 - Ours: Excel for quantity surveyors, with a paid template at the end. Higher-value viewers than any other card tonight, small audience. Free YES.
 ### O35 "Built wrong on purpose" re-checked in Chrome: 7 -> 5
-- 25 copies of the bridge story read on TikTok. Oldest ones 26 Nov. Best = 118.7K likes (Hindi/Urdu version), next 14.4K, 11.9K, 11.5K; 15 of them under 250 likes.
+- 24 copies of the bridge story read on TikTok. Oldest ones 26 Nov. Best = 118.7K likes (Hindi/Urdu version), next 14.4K, 11.9K, 11.5K; 15 of them under 250 likes.
   The story is used up. Keep "they built it crooked, on purpose" only as a hook for Capital Gate. YouTube views were not checked.
 ### Seen, not for us
 - InDrama fantasy films 369K / 25K shares and 110K / 9.4K (film uploads, rights unclear). Null Monolith money cartoons 355K likes, but uses Tom (copyright). Voltrex44 Vessel 1.8M likes (June)
