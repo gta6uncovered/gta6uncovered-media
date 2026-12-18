@@ -1,37 +1,42 @@
 # GTA6 Uncovered + Hidden Build: lessons (rewritten daily by the learning task)
 
-Today (2026-12-16): YT Hidden Build crane 1,310, yakhchal 1,216, cube 665, AC bus 635, mud towers 140, floor gaps 84 (3 h), flood 19 | FB Hidden Build
-flood 110 unique viewers in ~23 h (the 5 before: 1-16 plays) | FB GTA registration 257, garages 224, no new reel 13-15 Dec; vault + garages went out today |
-GTA YT rescue avg 11.6 (15 Dec; target 30, judged 20 Dec) | TikTok not read | vidIQ 14-18 Dec: 6 completed, 6 scheduled, 0 failed, 0 credits (5 left) |
-3 outlier cards (7, 6, 6; one ESCALATED) | found before Mohamed: YES, one, with unread views.
+Today (2026-12-18): GTA FB 058 vault 196 (best hold 64%), 053 garages 316, 057 $2M savings 1 and 054 paper map 1 (Page checked 18 Dec: no
+issues, recommendable) | 056 Liberty City posted 09:00 UTC = the test, read 6 h+ later by the evening run | HB FB flood 110 (final) |
+YouTube + TikTok not read (free-only rule) | vidIQ 15-18 Dec: 9 completed, 0 failed; 19-22 Dec: 12 drafts, none scheduled | credits 0 (5 on 16 Dec;
+renew 20 Dec) | 3 outlier cards (7, 5, 4; none escalated) | found before Mohamed: NO, nothing new.
 
 ## Doing more of
-- Hidden Build on Facebook, 1 a day with approval: the flood reel passed its test. Next = recut b005, the viewer's loss seen and said by second 3-4.
-- A verdict on one odd object ("Genius or crazy?"): still behind our best YouTube Shorts (crane 1,310, yakhchal 1,216).
-- Searching one story's exact title to spot copy waves. It found today's card after the channel searches mostly returned old channels.
+- Opening the CHANNEL behind every winner and reading its last 15 uploads: Oddly Engineered showed its building episodes at ~32K while cars vs a
+  tornado reach 500K. Per-episode reading beats channel totals.
+- Real, named Gulf buildings for Hidden Build (C1/C8, 9/10): still the strongest proof we have, and still waiting on one yes (The Opus test).
+- The "years of your own pay" GTA shape (058, 64% hold), one number per card.
 
 ## Stop doing
-- Posting Facebook reels with an AI voice and no AI label. "Our pictures are drawn" does not cover the voice (Meta, 2 Dec).
-- Explaining common physics on its own: floor gaps 84 in 3 h (early), flood 19. Dozens tell the gap story. Pick a named, strange, Gulf building.
-- Undated "best faceless niches" pages (Branzly still 1 Nov, OutlierKit July): nothing usable again.
+- Adding new 3D-build cards to the pile. Today's best find (Building Explained, 20.6M) is the SAME lane as Backyard Build (13 Dec) and Secret Build
+  (6 Dec). Proof is no longer the gap; making one is.
+- Generic "best faceless channels" searches: 2 of 3 lists today were from April and July.
+- Building episodes inside a "vs the storm" series (O33): the data says objects and vehicles, not houses.
 
 ## Test next
-- Capital Gate Short with the hook "They built it crooked. On purpose." (two sources; waits for Mohamed's yes from the 15 Dec alert).
-- One what-if reel with the free 3D skill: time one 20 s render on our CPU first; if it takes over an hour, stay with Blender/PIL.
-- Night scout: read views and dates of the "bridge 6 inches too short" Shorts. That decides whether O35 goes up or down.
+- O38 neighbour twist as a Hidden Build Short: "Your neighbour's AC drips on your car" -> the fix + AED cost (Mohamed checks the fix).
+- Night scout: open nanduverse__Ai and Riggy Vibes (vuela.ai "Regional AI Comedy") in Chrome: language, look, last 10 views. If Malayalam and
+  > 100K median, it becomes evidence for Pravasi Pappan (option A).
+- Read 056 at 6 h+: 100+ = carry on with 19-22 Dec drafts; 0-16 = keep them held.
 
 ## Biggest risk / opportunity
-- RISK: the Facebook label. Repeated unlabelled AI audio can cost a whole Page its recommendations, and Facebook is our main hope for pay.
-- RISK: new Shorts channels cool fast. Ravin docx: median ~143K a Short in November, ~10.6K since 3 Dec. Judge a format on its last 14 days.
-- RISK: income is still $0, and every card found this week is mostly Shorts reach, which pays very little. Long-form (Gulf Mega-Doc, 8/10) is still unmade.
-- OPPORTUNITY: real strange Gulf buildings. The proof video (1.4M) was about Abu Dhabi and never named the tower; we can name it and explain it.
+- RISK: the GTA Facebook Page went from ~200 plays to 1 on two reels with no penalty showing. If 056 also stays near 1, the Page is out of the test
+  pool and every GTA reel there is wasted until we learn why.
+- RISK: credits went 5 -> 0 between 16 and 18 Dec, not from this run. Under the zero-credit rule, the main chat should find which call spent them.
+- RISK: income still $0; YouTube's bar doubles for applications after 31 Jan 2027 (6 weeks). Long-form (Gulf Mega-Doc 8/10) is still unmade.
+- OPPORTUNITY: the 3D "plain thing becomes something" lane keeps producing new 20M+ channels in 2026 (Building Explained, BunkerCore, The Building
+  Box). A Gulf/engineer version with real costs is still open.
 
-## Owner's critique (16 Dec)
-- Did we find anything before Mohamed today? YES, one: "Built wrong ON PURPOSE". But it is a hook, not a business, and we could not read its views.
-- He beat us on the 3D what-if skill. It had been public since at least November and was on no list we check. Two skill lists added to the Monday radar.
-- We missed the 2 Dec Facebook label rule for 14 days; on 14 Dec our radar wrote "Facebook: no change found". Search "Meta AI label" every Monday.
-- Too many cards wait for a yes (Backyard Build, Gulf Mega-Doc, strange buildings, Storm, Never...). Today adds none: O35 rides on Capital Gate.
-- Nothing published, edited or deleted. No one messaged. 0 credits.
+## Owner's critique (18 Dec)
+- Did we find anything before Mohamed today? NO, nothing new. Building Explained is new to our logs, but its format came from Mohamed on 6 Dec
+  (now covered). Honest score: a quiet day; the hunt re-confirmed lanes instead of finding one.
+- vidIQ youtube-stats pages for the vuela.ai channels could not be found by search, so we have names without formats: the scout must open them.
+- 12 GTA drafts sit unscheduled; that is correct while 056 decides, but no one has a deadline for the decision. Needs one at the 12:15 check-in.
+- Nothing published, edited or deleted. No one messaged. 0 credits used by this run.
 
 ## Daily log
 - 2026-11-23: seed. 001-003 old style live. YT 2,754. TikTok 0. IG insights expired.
@@ -53,3 +58,4 @@ GTA YT rescue avg 11.6 (15 Dec; target 30, judged 20 Dec) | TikTok not read | vi
 - 2026-12-14: Batch 053-059 (0% trailer, 7 drafts). Parallel vidiq_video_upload calls returned uploadIds in a different order (058/059 swapped) - always match uploads by md5 of the hosted file, not by call order. YouTube descriptions refuse "<" or ">" (no "->" arrows). $50K garage was the list price, $40K the BuckMe Gold price.
 - 2026-12-14 (learning run): HB YT crane 1,309, yakhchal 1,214; HB FB still 1-16 plays (Page has no test pool). GTA YT rescue avg 11.6 (target 30). 0 failed, 9 scheduled. "Your Fixes vs the Storm" + "Never ..." found first (7/10 each); YT activity floor from 1 Feb found.
 - 2026-12-16 (learning run): HB FB flood test passed (110 viewers); HB YT crane 1,310, floor gaps 84 in 3 h. 6 completed, 6 scheduled, 0 failed. "Built wrong ON PURPOSE" found first (7/10, views unread). Facebook AI-label rule (2 Dec) found 14 days late -> alert.
+- 2026-12-18 (learning run): GTA FB 057 + 054 still 1 play (Page has no penalty: checked 18 Dec); 056 Liberty City test read tonight. 9 completed, 0 failed, 19-22 Dec = 12 drafts held. Credits 0 (renew 20 Dec). Building Explained (Feb 2026, 20.6M) = Backyard lane re-confirmed (7, not escalated); vuela.ai source added; nothing new found first.
