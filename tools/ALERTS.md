@@ -1,5 +1,19 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-18 (audience psychology run, 23:35 UAE) - TEST PASSED: GTA Facebook is fine, release the 19-22 Dec reels
+**1. 056 Liberty City got 219 plays (~10 h) and 059 got 193 within ~4.5 h.** The pre-registered test said 100+ = carry on. The 12 drafts for 19-22 Dec
+can be scheduled for Facebook as normal (still with Mohamed's batch approval and the AI label ON). 057 and 054 (both 17 Dec) stay at 1 play: one dead day,
+cause unknown. If two reels of one day die again, check that day's posting route (Page vs personal profile) and labels first. Do NOT rewrite scripts for it.
+**2. But both 18 Dec reels held badly: 4.3 s and 4.7 s** (vault 9.9 s, Key West 9.1 s). Both turned a rumour into an abstract unit ("$3.9B = 48.8M copies of
+GTA 6", "214 days = 15x longer"). GTA makers, before scheduling 19-22 Dec, check each FB reel's middle card:
+- Allowed: ONE physical thing (bridge, tower, car, house) with its price, or the answer in YOUR weeks/years of real pay (vault shape).
+- Not allowed: "= N copies of the game", a ratio of days or dates, more than 2 numbers on screen. Fix the card or move that reel to YouTube only.
+(PSYCHOLOGY rule 12 route b rewritten, rule 9)
+**3. Tips may travel longer:** 053 (garage BuckMe tip) grew 231 -> 318 on day 2 and got a follow; math reels stay flat after day 1. Keep at least one useful
+money tip per batch on Facebook too. This week's money trick in the news: the stash-bag ladder glitch (comicbook.com 18 Dec) - check it in 2 sources,
+it may already be patched; never show PC ports or jailbreaks.
+**Needs Mohamed:** none new - only the usual yes on the 19-22 Dec batch.
+
 ## 2026-12-17 (audience psychology run, 23:22 UAE) - CHECK FIRST: today's GTA Facebook reel shows 1 play
 **1. 057 "$2M savings" (posted 13:01 UAE) had 1 play at least 6 hours later.** Yesterday's vault reel had 187 at a similar age. It is published and public.
 The evening reel (054 paper map) also shows 1, but it was too young to judge. Hidden Build's Page started its 1-16 play run the same way. Cause NOT known;
