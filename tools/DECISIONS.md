@@ -52,3 +52,4 @@
 - 16 Dec: Mohamed: Hidden Build phone verification 'needs more time'. YouTube left switched to Hidden Build so he can verify any time at youtube.com/verify (Studio URLs still work for both channels). Don't chase it; ask at most once a week.
 - 16 Dec: HB FB test PASSED (b004 110 viewers). HB FB resumes 1 reel/day at 17:00 after Mohamed's approve per reel; first = recut b005 FB cut.
 - 18 Dec: GTA FB reels 057+054 showed 1 play; GTA Page checked clean (no issues, recommendable, Creator). Facebook browser now acts as GTA6 Uncovered - switch to Hidden Build before posting HB reels. No reply yet from Mohamed on 17 Dec approvals (batch 060-069, HB YT x4 + b008/d005, HB FB b005, AI label).
+- 18 Dec: Hidden Build YouTube PHONE VERIFIED (both channels now verified). Custom thumbnails + longer videos unlocked; pinned comments may need advanced features later. Chrome tab group recreated again (tab 1059556231).
