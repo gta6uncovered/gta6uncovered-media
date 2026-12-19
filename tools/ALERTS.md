@@ -1,5 +1,13 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-19 (audience psychology run, 23:22 UAE) - no reel went out today, so nothing new was learned
+**1. Neither Page posted on 19 Dec** (GTA 060-069 and Hidden Build b010/g005 still waiting for a yes). Every day without a reel is a day without a test.
+**2. Next GTA test (pre-registered):** one TIP built in the vault shape - the trick -> the danger/clock -> what it saves in YOUR weeks of real pay.
+Prediction: 8 s+ average watch AND 20%+ more plays on day 2. Candidates this week (each needs a 2nd source before it goes on frame 1): kiss to lose the cops,
+respawning drug-brick van loop (Key Lento), stash-bag ladder. Never show PC ports or jailbreaks.
+**3. Bizarre Build History pilot:** one year on the cover (e.g. "1919") is fine under rule 9; never a list of dates.
+**Needs Mohamed:** the yes on the 19-22 Dec GTA batch and today's two Hidden Build reels.
+
 ## 2026-12-19 (night discovery scout) - NEW FORMAT FOUND (8/10): "Bizarre History" true-story cards, 9 days old, ~26M plays
 **1. @bizzarehistory.tv (TikTok) posted its first video on 10 Dec. 14 videos later: 192K followers, ~26M plays, 13 of 14 above 500K** (radium girls 8.3M,
 demon core 1M in 18 h). Shell: one strange true story, cover = a face + the YEAR in gold + a 2-word glowing title, inside = flat 2D scenes, 2-line captions,
