@@ -1,5 +1,17 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-19 (night discovery scout) - NEW FORMAT FOUND (8/10): "Bizarre History" true-story cards, 9 days old, ~26M plays
+**1. @bizzarehistory.tv (TikTok) posted its first video on 10 Dec. 14 videos later: 192K followers, ~26M plays, 13 of 14 above 500K** (radium girls 8.3M,
+demon core 1M in 18 h). Shell: one strange true story, cover = a face + the YEAR in gold + a 2-word glowing title, inside = flat 2D scenes, 2-line captions,
+~65 s. A second channel (@bestanimationsw) gets 450-900K likes with the same idea. Small copies started 15-19 Dec; Facebook has almost none yet.
+- Ours: "Bizarre BUILD History" = only true engineering/construction stories + the engineer's one-line reason (Boston molasses tank 1919, Citicorp fixed in
+  secret 1978, Pisa stopped by digging...). It is the same stories as "What Went Wrong" (3 Dec) in the shell that is proven now.
+- Picture: tools/samples/bizarre_build_cover_2026-12-19.png and bizarre_build_scene_2026-12-19.png (PIL, free).
+- Why only 8: proof 10, free 8, but fit 7 (not Malayalam/Dubai) and money is YouTube/Facebook only (TikTok pays nothing in the UAE).
+**2. Business-story cartoons in English are saturated** (two thirds of 36 search results under 100 likes). Only a Malayalam version would be new (6/10).
+**3. GTA makers:** money + secret places + maps lead TikTok this week (700K-every-5-min 648K, President's bunker 180K, the map reel now 115.5K).
+**Needs Mohamed:** a yes/no on making ONE "Bizarre Build History" pilot (the 1919 syrup flood) for YouTube Shorts + Facebook, after facts are checked in 2 sources.
+
 ## 2026-12-18 (audience psychology run, 23:35 UAE) - TEST PASSED: GTA Facebook is fine, release the 19-22 Dec reels
 **1. 056 Liberty City got 219 plays (~10 h) and 059 got 193 within ~4.5 h.** The pre-registered test said 100+ = carry on. The 12 drafts for 19-22 Dec
 can be scheduled for Facebook as normal (still with Mohamed's batch approval and the AI label ON). 057 and 054 (both 17 Dec) stay at 1 play: one dead day,

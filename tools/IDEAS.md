@@ -244,3 +244,43 @@ comparable with earlier nights. (2) TikTok search cards show LIKES, profile grid
 - "5 Secrets & Easter Eggs" 502.5K likes (6 Dec); "GTA 6 is a DISASTER, refunds, part 2" 201.8K (14 Dec); "This map shows you where EVERYTHING is" 51.7K in 21 h;
   "12 hidden commands" 69K (11 Dec).
 - Next batch: one "the game says X. So why is Y there?" video, only with evidence we can show or draw.
+
+## Discovery 2026-12-19 (night scout, read-only, Browser 1: 6 TikTok searches + 3 TikTok profiles + ~16 FB reels + ~10 TikTok For You + 2 FB video searches)
+Terms. TikTok (no CAPTCHA, 6 queries): how it's built 3D animation, business story animation, Malayalam AI video, history explained animation,
+dark history animation true story, gta 6. FB video search: construction explained animation, bizarre history animation.
+Limits: (1) TikTok search cards show LIKES, profile grids show PLAYS. (2) FB reels show no date. (3) Both feeds were low-signal tonight
+(FB = Hindi songs, movie clips, food, fake "free energy" DIY; TikTok For You = lifestyle). Every card came from search -> open the channel.
+### C12 - SCORE 8/10 (ESCALATED) - "Bizarre History": strange TRUE story, year + glowing title cover, flat 2D scenes, ~60-70 s
+- @bizzarehistory.tv (TikTok "Bizarre History", bio "True stories too strange for the public."): FIRST VIDEO 10 Dec 2026 = 9 days old.
+  14 videos, 192.1K followers, 3.5M likes, ~26M plays (our sum of the grid), median ~1.25M, 13 of 14 above 500K.
+  Radium girls 8.3M (10 Dec, 1.2M likes) / funhouse dummy was a real body 3.5M / man whose muscles turned to bone 2.9M / dead pope on trial 2.2M /
+  glowing blue powder (Goiania) 1.9M / Typhoid Mary 1.3M / blue Fugates 1.3M / demon core 1M in 18 h (124K likes, 11.6K saves, 1.3K comments).
+- A second channel in the same lane: @bestanimationsw - kuru "laughing to death" 897.5K likes (5 Dec), tetanus smile 543.3K (7 Dec), dancing plague 451.1K (14 Nov).
+- Copy wave started 15-19 Dec: osoridnwcu5 re-made the radium story word for word (159 likes), mr_median brazen bull 19.5K (18 Dec), eduardos.life, vvrems,
+  dark_history98 (all < 500). Facebook video search for the same words: nothing above 27K = Facebook window still open.
+- Format read from the demon-core video (67 s): cold open on one object ("In 1946, a scientist's screwdriver") -> place -> a big-head 3D-look character ->
+  close-up of the object -> a date card ("May 21, 1946. Seven men watched.") -> the moment -> what happened after. Flat vector scenes, one new picture every
+  3-5 s, 2-line white captions with ONE gold word, a sung/music bed (comments quote "the laughing dead song"). Cover = one face, year, 2-word glowing title.
+- Ours = "Bizarre BUILD History": only true engineering/construction stories, ending with the engineer's one-line reason. List: Boston molasses tank 1919
+  (painted brown over leaks, never water-tested), Tacoma Narrows 1940, the Citicorp tower fixed in secret at night 1978, Hyatt walkway 1981, Leaning Tower of Pisa
+  (stopped leaning by digging), St. Francis dam 1928, the Kansas grain-silo / Big Dig ceiling bolts, Sampoong store 1995. Two sources for every number.
+  Overlaps our "What Went Wrong" (3 Dec, 8/10): same stories, but THIS shell (a strange hook, not "failure analysis") is what is proven at 1M+.
+- Free YES: flat 2D in PIL (prototype tools/samples/bizarre_build_cover_2026-12-19.png + _scene_), free TTS. Proof 10, free 8, fit 7 (engineering lens, not
+  Malayalam), RPM 4 (history/engineering on YouTube Shorts low, long-form ~$4-8; TikTok money not in UAE). Watch: the dark-history half (disease, death) is the
+  hook - keep ours respectful, no gore, no living people blamed.
+### C13 - SCORE 6/10 - Hindi "desi kahani" business-trick cartoons (one small trader, one clever trick)
+- learning.story63 (TikTok, ~12 days, 779 followers): "Restaurant rented, 80 kg gold stolen" 5.8K likes in 6 h; other uploads 0.5-5.8K. delta.finance1
+  "Poor vs Rich run a laundry store" 109.6K (7 Nov); deeptold café "give your coffee away free" 584K (March). The English "business story animation" lane is
+  FLOODED (two thirds of 36 results under 100 likes = saturated).
+- Ours: Malayalam version, "Gulf pravasi shop trick" stories. Free YES. Demand in Malayalam NOT proven. Keep as a Malayalam-plan option only.
+### C14 - SCORE 3/10 - realistic AI "survival / falling" clips (dopamin, FB)
+- "If you fall it's the end! Will she survive?" 698K / 2.4K comments / 4.4K shares; caption says made with XBRUSH (paid tool, sponsored). Not free, no fit.
+### Seen, not for us
+- Fake "free energy / free LPG at home" DIY reels (Rana Craft 244K, 30K shares = 12%): misleading, never. Neeraj Kumar "change this Facebook setting or you'll
+  never earn" 95.6K / 8K comments = comment bait for creators (money mechanic only). Movie-clip reuploads 69-519K (rights). 3D build lane re-checked: no new
+  channel; Spakkzz "strip of dirt becomes an airport" 54.5K = Building Box copy; thequietbuilder1 stairs building 5K in 2 days (slowing).
+- Malayalam AI on TikTok: 24 results, best 4.6K (lunalooms.ai "Ronaldo on Pearle's show") = TikTok is not where Malayalam AI lives (no India app).
+### GTA 6 hooks (TikTok search "gta 6", likes)
+- MONEY + MAPS still win: "How to make 700K every 5 minutes" 647.9K (29 Nov); "Bulletproof supercar" 270.3K (8 Dec); "I found the President's SECRET bunker" 180.2K
+  (23 Nov); "This map shows you where everything is" 115.5K (2 days; was 51.7K at 21 h on 17 Dec); "New solo money glitch $1,000,000" 43.9K in 1 day.
+- Next batch: one "secret location" reel (a bunker/vault you can draw) and one map reel with OUR own drawn map; no glitch claims we cannot check in 2 sources.
