@@ -24,3 +24,7 @@ Newest first. Status: USE = in our pipeline, TRY = worth testing, NO = not usabl
   9:16 mp4, local Kokoro voice (same family as ours), no API key. No GPU = software rendering (GL=swiftshader), slow: a reviewer (thetoolnerd, 3 Dec) took
   ~55 min for one clip and wrote ~900 lines because the sample props did not fit the topic. ~1 GB setup. skills-hub marks it "not reviewed yet": read it before running.
   NOT tested by us. Use our own characters and look, not the Zack D. Films ones. The exploded-view skill fits Hidden Build (F1 cut-open) and is worth trying too.
+
+## 20 Dec 2026 - Mohamed's 2 links
+- FB Heidii.mp4 (7.2K likes, 13.1K comments): bank-balance screenshot + "it's that simple" + #everygenpartner = paid affiliate promo. No method shown. Viral factor only: money-proof hook + comment-bait. Nothing to copy.
+- Wan 2.2 (Kumud R., already logged 16 Dec): needs a strong GPU or paid Colab -> not usable. Quantity is not our bottleneck anyway (code-drawn videos are already unlimited and free); views per video and monetization eligibility are.
