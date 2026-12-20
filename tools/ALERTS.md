@@ -1,5 +1,14 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-20 (audience psychology run, 23:30 UAE) - GTA YouTube titles = the exact search; drop the stash-bag trick
+**1. GTA YouTube makers (rule 14 rewritten):** the only GTA Short that worked is the search-help fix (055 "mission stuck? FIX" 293 views vs avg 12).
+Title AND frame 1 = the words a stuck player types ("GTA 6 <thing>? <fix>"), the answer by second 3, then the steps. No money-math Shorts on GTA YouTube.
+**2. Trick list:** the stash-bag glitch was reported PATCHED in early December (Notebookcheck 16 Dec) - do not make it. New one-source candidates:
+Cottonmouth Lake car-trunk packages respawn (~$3,600 a sale) and Port Gellhorn pickup loot cases respawn. Need a 2nd source; say "packages", show no drugs.
+**3. What to read next:** 060 (21 Dec 13:00) and 063 (22 Dec 19:00, the tip-in-vault-shape test: 8 s+ and +20% on day 2); HB b005 (21 Dec 17:00): 100+ plays and 5 s+.
+**4. Follows correction:** GTA Page has 2 follows (Windsor page_follows), Hidden Build 0 - not 4.
+**Needs Mohamed:** nothing new.
+
 ## 2026-12-20 (daily learning run, 22:40 UAE) - NEW FORMAT FOUND (7/10): "Who lasts?" personified contest, 6-week-old channel, 81M views
 **1. MindFrame Animation (YouTube, started 8 Nov 2026): 19 Shorts, 81.2M views, 113K subs** (vidIQ, 8 Dec). "Motivation vs Discipline vs Obsession: 365 Days
 on One Bar" 31.45M, "...vs Anger: The Mine" 25.8M. Shell: 3-4 characters that ARE ideas, one endurance test, a day counter, they drop out one by one, the last
