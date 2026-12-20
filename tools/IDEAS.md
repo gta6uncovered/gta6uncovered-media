@@ -170,80 +170,20 @@
   getkeyframes list: cartoon-shorts-kit, true-story-video, lumina-sfx.
 
 
-## Outliers 2026-12-18 (daily learning run, free web only; vidIQ youtube-stats figures are vidIQ's estimates, read 17-18 Dec)
-Method: ~20 searches/fetches. NEW SOURCE: vuela.ai/ai-youtube-channels (weekly list, dated 17 Dec 2026, channel age + peak views, no subs/views).
-### O38 - SCORE 7/10 (NOT escalated: same lane as Backyard Build 8/10 and Secret Build 7/10) - "How a [plain thing] becomes a [secret / useful thing]" 3D
-- Building Explained (@buildplain), joined 16 Feb 2026: 28.3K subs, 20.6M views, 83 videos (~248K avg), last 28 days +12K subs, ~320K views/day, 16 uploads.
-  Top: "What If Your Neighbor's Dog Poops in Your Yard?" 7.07M (16 Nov), "How a Balcony Becomes an Anti-Aircraft Base" 4.95M (5 Nov), "How a Hole in
-  Your Yard Becomes a Rainwater System?" 2.67M (25 Oct). Latest: "How an Old Piano Becomes a Secret Hideout" 123.7K in 8 days = cooling per video.
-- New piece for us: the NEIGHBOUR problem (7.07M). A relatable annoyance -> a build that fixes it. Ours: "Your neighbour's AC drips on your car -> ..."
-  in a Dubai villa, with Mohamed's real fix + AED cost. Fits Hidden Build; no new channel needed. Free YES (Blender/PIL). RPM low (Shorts). Fit 9, proof 8.
-### O39 - SCORE 4/10 - engineering clip compilations (YourEngineeringShorts, joined 20 Jul 2026: 31K subs, 80.3M views, 217 videos, 56.8M in 28 days)
-- Top: pipe organ out of air 20.75M, bass moments 9.49M, Gen Z welding 8.63M, Amish barn in 10 h 7.05M. Looks like other people's clips = reused content:
-  no YPP for that, and never for us. Lesson only: "machine/sound moment + one question" titles travel.
-### O40 - SCORE 5/10 - vuela.ai niches growing this week: "Regional AI Comedy" (Riggy Vibes 5 mo, 31M peak; AI story dhamaka 16 mo, 16M; nanduverse__Ai
-  6 mo, 2M) and "AI Islamic Prayer" (6 channels, 2-12 mo, peaks 1.7M-93M). Formats NOT seen (page has no titles; vidIQ pages not found). Night scout: open
-  nanduverse__Ai (name looks South Indian) and Riggy Vibes in Chrome: language, look, views of last 10. Religious AI content = sensitive; we do not make it.
-### Checked, still true / no card
-- Oddly Engineered (O33) 18 Dec: 42K subs, 30.8M views, 89 videos, +13.8M in 28 days. Vehicles vs tornado win (Corolla 509.7K, 737 293.9K); its building
-  episodes stay small (skyscraper 32.1K, house elevator 32.3K). Lesson for O33: a car or object vs the storm, not a building.
-- The Hidden Atlas (Nov 2024, 3.5M subs, +310K in 28 days, "They laughed at her... until" skits, live or AI look unknown): old, low fit.
-- OutlierKit business-documentary teardown (27 Jul) and miraflow (Apr): old lists, nothing new. Kazmi Islamic Ai (Oct 2026, 70.4M): date-titled bird
-  clips, reused look, not for us. No new Malayalam channel found by web search (only news: ManoramaMax AI kids' film "Khushi", 18 Nov).
-### Radar 2026-12-18
-- YouTube: nothing new after the 4 Dec AI-music rule; air.io timeline (updated 10 Dec) confirms 31 Jan / 1 Feb 2027 changes already in our notes.
-- Facebook: no new monetization change found in December (Creator Fast Track from March is still the newest programme).
-- Claude video skills: autoae comparison (7 Oct, Prompt World added 25 Nov) lists nothing from December. Registry: Stewdio, Picsart Media Studio, Motion
-  (same as 5 Dec), no new video/analytics connector.
-- vidIQ: 14-18 Dec 9 completed, 0 failed; 19-22 Dec = 12 DRAFTS (not scheduled; held for the 056 test). Credits now 0 (were 5 on 16 Dec; not spent by
-  this run), renew 20 Dec 18:25 UTC.
+## Outliers 2026-12-18 (condensed 20 Dec; full text in git history)
+- O38 (7, not escalated) Building Explained (@buildplain, Feb 2026, 20.6M, neighbour-dog 7.07M): "How a [plain thing] becomes a [secret thing]" = Backyard/Secret
+  Build lane. New piece: the NEIGHBOUR problem -> Hidden Build "Your neighbour's AC drips on your car" + AED fix (Mohamed checks).
+- O39 (4) YourEngineeringShorts = reused clips, never. O40 (5) vuela.ai "Regional AI Comedy" (Riggy Vibes, nanduverse__Ai) - scout to open in Chrome.
+- Oddly Engineered: vehicles vs tornado win (Corolla 509.7K), buildings stay ~32K -> objects, not houses, vs the storm.
+- Radar 18 Dec: nothing new for YouTube/Facebook money; no new video connector.
 
-
-## Discovery 2026-12-17 (night scout, read-only, Browser 1: FB Reels ~38 reels + TikTok For You 17 videos + 8 TikTok searches + 1 FB video search)
-Terms. TikTok (no CAPTCHA): bridge 6 inches too short, a building that 3D explained, money explained animation story, gta 6 explained, how was designed dubai
-3D animation, Malayalam AI animation story, crayon animation story explained, China is not playing (to date that video). FB: how it was designed 3D animation.
-Limits: (1) Facebook in Browser 1 was on a personal profile, not the Page, so FB searches stopped after one; its feed is trading/movies/Malayalam and is not
-comparable with earlier nights. (2) TikTok search cards show LIKES, profile grids show PLAYS. (3) FB reels show no date, so ages there are unknown.
-### C8 - SCORE 9/10 (ESCALATED; makes C1 of 15 Dec stronger) - "How [building] was designed": problem -> fix -> problem -> fix, until the real building appears
-- architecturetimmy (TikTok, earliest video shown 27 Oct 2026 = 7 weeks): 29.6K followers, 3.9M likes, 25 videos, ~46.8M plays (our sum), median 1.4M, 14 of 25 at 1.4M+.
-  The Sphere 6.7M, ATLANTIS THE ROYAL DUBAI 6.2M (29 Nov, 456.6K likes, 964 comments), Raffles City Chongqing 5.6M, Guangzhou Circle 5M, Vancouver House 3.9M.
-  On 15 Dec we logged it only as "63.8K in 19 h" and did not open the channel = our miss.
-- Newcomer test: lm.pencilart was a pencil-drawing page, posted its first building on 6 Dec. Palm Jumeirah 889K (7 Dec), St. Regis Chicago 335K, Marina Bay 303K, Burj Al Arab
-  232K in 4 days. The Sphere 60K; 3 others got 2-4K (8 building videos in all). So it can be copied, some tries fail, and copies of the Atlantis video are already up (mei.qiu24, 9 Dec).
-- What fails at Timmy: famous but plain shapes or "how it was built". Burj Khalifa "was built in the desert" 58K, Pantheon 13K, aircraft carrier 63K, Halley VI 20K.
-  What wins: a building with a HOLE, GAP, TWIST or STACK that makes you ask "why is it like that?". (Our reading of 25 titles, not proven.)
-- Structure, read frame by frame on Atlantis (64 s): no title, no building name. Sec 0 "you" spray sand to make an island -> sec 4 stack 800 rooms as a plain wall ->
-  sec 7 two small characters on the beach cannot see the sea -> sec 10 pull the block apart like toy bricks -> sec 14 they get their view -> sec 16 "Dubai summers are
-  hot" -> the blocks shade each other, sky gardens -> bridge -> cladding -> real building -> joke with the character at the end. A visible change every ~2-4 s,
-  2-3 word captions in the middle, calm voice speaking to "you". Viewers name the building in the comments.
-- Ours (Hidden Build), NOT done by Timmy yet: The Opus (hole in a cube), Aldar HQ (a coin standing up), Capital Gate (leans), Al Bahr Towers (panels that close), Cayan
-  Tower (twist), Dubai Frame, Museum of the Future. Own mascot, own words, own joke; never reuse his characters, script or model. Mohamed's edge = the engineer's reason.
-- Facts checked for The Opus: 93 m high (worldconstructionnetwork.com); 8-storey void, 4,300 glass units, 3-storey bridge 38 m wide, 71 m above ground, LEDs at night (theplan.it).
-  One source each: second source needed before scripting.
-- Free YES (Blender, 3 stills in ~70 s). A 60 s Short needs many modelled stages: the real cost is maker time, so start with ONE. Proof 10, free 8, fit 10, RPM 3.
-- MONEY: TikTok's creator programme does not run in the UAE (monetizednow.com, 3 Nov 2026; the site sells TikTok accounts, so check inside the app). So this format is for
-  YouTube + Facebook reach first; same models can later feed a longer video. Prototype: tools/samples/how_designed_sample_2026-12-17.png
-### C9 - SCORE 6/10 - Malayalam founder "from nothing" story
-- DhanamOnline: 36-min interview with the Dentcare founder: 26.6K reactions, 5.6K shares = 21%, 901 comments. Age unknown, real person filmed, one video only.
-- Ours: 60-90 s drawn Malayalam business stories (public facts, two sources each). Free YES. Supports the Malayalam plan; demand for a drawn version NOT proven.
-### C10 - SCORE 6/10 - "$X is INSANE for all this" price shock + feature list
-- Sergi, "China is NOT playing PT 4", 1:27, car camper: 2M likes, 17.2K comments, 456K shares (23% of likes). Reposts of the same clip date from 20 Nov. Filmed on location = not ours.
-- Steal the shell: price first, then one feature every 2-3 s. Ours: "What AED 1M really builds in Dubai", item by item from a QS. Free YES as drawings; unproven drawn.
-### C11 - SCORE 6/10 - One Excel trick, screen recording (Exenova)
-- "Side panel that moves with one click, no macros": 8.6K reactions, 1.1K shares = 12.8%, 173 s, AI-translated. Small but people save it; age unknown.
-- Ours: Excel for quantity surveyors, with a paid template at the end. Higher-value viewers than any other card tonight, small audience. Free YES.
-### O35 "Built wrong on purpose" re-checked in Chrome: 7 -> 5
-- 24 copies of the bridge story read on TikTok. Oldest ones 26 Nov. Best = 118.7K likes (Hindi/Urdu version), next 14.4K, 11.9K, 11.5K; 15 of them under 250 likes.
-  The story is used up. Keep "they built it crooked, on purpose" only as a hook for Capital Gate. YouTube views were not checked.
-### Seen, not for us
-- InDrama fantasy films 369K / 25K shares and 110K / 9.4K (film uploads, rights unclear). Null Monolith money cartoons 355K likes, but uses Tom (copyright). Voltrex44 Vessel 1.8M likes (June)
-  = same 3D lane, older. Hollow's Bar 1.4K / 10% (known). Malayalam AI series (malluaistory, ai.storyva part 32): likes not readable. Crayon search: nothing fresh.
-### GTA 6 hooks
-- MYSTERY beats TIPS, same channel (dbp246, 32.1K followers): "GTA 6 says these symbols don't mean anything. So why..." 8.6M plays (8 Dec); stone for "those still here in 2143"
-  2.4M; aliens' burnt shadows 395K. Its how-to tips the week before: mostly 11-100K, but two "stuck player" guides did well (who to let in the club 660K, 1010 post missing 558K).
-- "5 Secrets & Easter Eggs" 502.5K likes (6 Dec); "GTA 6 is a DISASTER, refunds, part 2" 201.8K (14 Dec); "This map shows you where EVERYTHING is" 51.7K in 21 h;
-  "12 hidden commands" 69K (11 Dec).
-- Next batch: one "the game says X. So why is Y there?" video, only with evidence we can show or draw.
+## Discovery 2026-12-17 night (condensed 20 Dec; full text in git history)
+- C8 (9, ESCALATED) "How [building] was designed": architecturetimmy (TikTok, 7 weeks, ~46.8M plays, Atlantis The Royal 6.2M). Problem -> fix -> ... -> real
+  building, visible change every 2-4 s, no name at start. Wins on buildings with a HOLE/GAP/TWIST/STACK. Ours: The Opus first (93 m; 8-storey void; second
+  source needed). Free YES (Blender). Prototype how_designed_sample_2026-12-17.png. TikTok pays nothing in the UAE -> YouTube + Facebook.
+- C9 (6) Malayalam founder "from nothing" stories (DhanamOnline 21% shares). C10 (6) "AED 1M really builds this" price-shock list. C11 (6) Excel for QS.
+- O35 "Built wrong on purpose" 7 -> 5 (24 copies, used up): hook for Capital Gate only.
+- GTA: MYSTERY beats tips ("the game says these symbols mean nothing. So why..." 8.6M); stuck-player guides also do well.
 
 ## Discovery 2026-12-19 (night scout, read-only, Browser 1: 6 TikTok searches + 3 TikTok profiles + ~16 FB reels + ~10 TikTok For You + 2 FB video searches)
 Terms. TikTok (no CAPTCHA, 6 queries): how it's built 3D animation, business story animation, Malayalam AI video, history explained animation,
@@ -268,19 +208,41 @@ Limits: (1) TikTok search cards show LIKES, profile grids show PLAYS. (2) FB ree
 - Free YES: flat 2D in PIL (prototype tools/samples/bizarre_build_cover_2026-12-19.png + _scene_), free TTS. Proof 10, free 8, fit 7 (engineering lens, not
   Malayalam), RPM 4 (history/engineering on YouTube Shorts low, long-form ~$4-8; TikTok money not in UAE). Watch: the dark-history half (disease, death) is the
   hook - keep ours respectful, no gore, no living people blamed.
-### C13 - SCORE 6/10 - Hindi "desi kahani" business-trick cartoons (one small trader, one clever trick)
-- learning.story63 (TikTok, ~12 days, 779 followers): "Restaurant rented, 80 kg gold stolen" 5.8K likes in 6 h; other uploads 0.5-5.8K. delta.finance1
-  "Poor vs Rich run a laundry store" 109.6K (7 Nov); deeptold café "give your coffee away free" 584K (March). The English "business story animation" lane is
-  FLOODED (two thirds of 36 results under 100 likes = saturated).
-- Ours: Malayalam version, "Gulf pravasi shop trick" stories. Free YES. Demand in Malayalam NOT proven. Keep as a Malayalam-plan option only.
-### C14 - SCORE 3/10 - realistic AI "survival / falling" clips (dopamin, FB)
-- "If you fall it's the end! Will she survive?" 698K / 2.4K comments / 4.4K shares; caption says made with XBRUSH (paid tool, sponsored). Not free, no fit.
-### Seen, not for us
-- Fake "free energy / free LPG at home" DIY reels (Rana Craft 244K, 30K shares = 12%): misleading, never. Neeraj Kumar "change this Facebook setting or you'll
-  never earn" 95.6K / 8K comments = comment bait for creators (money mechanic only). Movie-clip reuploads 69-519K (rights). 3D build lane re-checked: no new
-  channel; Spakkzz "strip of dirt becomes an airport" 54.5K = Building Box copy; thequietbuilder1 stairs building 5K in 2 days (slowing).
-- Malayalam AI on TikTok: 24 results, best 4.6K (lunalooms.ai "Ronaldo on Pearle's show") = TikTok is not where Malayalam AI lives (no India app).
-### GTA 6 hooks (TikTok search "gta 6", likes)
-- MONEY + MAPS still win: "How to make 700K every 5 minutes" 647.9K (29 Nov); "Bulletproof supercar" 270.3K (8 Dec); "I found the President's SECRET bunker" 180.2K
-  (23 Nov); "This map shows you where everything is" 115.5K (2 days; was 51.7K at 21 h on 17 Dec); "New solo money glitch $1,000,000" 43.9K in 1 day.
-- Next batch: one "secret location" reel (a bunker/vault you can draw) and one map reel with OUR own drawn map; no glitch claims we cannot check in 2 sources.
+### C13 (6) Hindi "desi kahani" business-trick cartoons (learning.story63, delta.finance1 109.6K): English lane FLOODED; Malayalam "pravasi shop trick"
+  version is a Malayalam-plan option only. C14 (3) realistic AI survival clips (paid XBRUSH) - no.
+### Seen, not for us: fake "free energy" DIY (never), creator comment-bait, movie reuploads; 3D build lane no new channel; Malayalam AI on TikTok best 4.6K.
+### GTA 6 hooks: MONEY + MAPS win ("700K every 5 minutes" 647.9K; President's secret bunker 180.2K; "this map shows everything" 115.5K). Next batch: one
+  secret-location reel we can draw + one map reel with OUR drawn map; no glitch claims without 2 sources.
+
+## Outliers 2026-12-20 (daily learning run, free web only; vidIQ youtube-stats figures are vidIQ's estimates, stored copies read 7-10 Dec)
+Method: ~22 searches/fetches. Query shape that found today's card: "vidiq youtube-stats \"Discipline vs\" shorts animation channel joined 2026".
+### O41 - SCORE 7/10 (ESCALATED) - "Who lasts?": 3-4 PERSONIFIED characters, one endurance challenge, a day counter, they drop out one by one
+- MindFrame Animation (@mindframeanim), joined 8 Nov 2026 (6 weeks): 113K subs (+16K in 7 days), 81.2M views, 19 Shorts, est. ~$1,400 ad revenue (vidIQ, 8 Dec).
+  "Motivation vs Discipline vs Obsession: 365 Days on One Bar" 31.45M (10 Nov), "...vs Anger: The Mine" 25.8M (15 Nov), "They Tried to Stop Him" 6.36M,
+  "They Laughed. He Kept Going." 3.86M (4 Dec), "Fear vs Focus vs Anger - who gets out?" 3.63M. Cooling: 5-7 Dec uploads 223-382K. Look: dark 3D-ish figures, red 🩸 tag.
+- Copy wave started: Day One Films (Sep 2026, 122K subs) made "Motivation vs Discipline vs Obsession" on 25 Nov = 56K only. The SHELL travels, the topic is used up.
+- Ours (Hidden Build, no new channel): MATERIALS as the characters in a Gulf test. "Timber vs Steel vs Concrete: who survives 50 Dubai summers?",
+  "Gypsum vs Cement board vs Glass in a flooded villa", "Copper vs PVC vs PPR pipe: 20 years of Dubai water". Each drop-out = one real engineering reason
+  (Mohamed checks it). Teaches, so it is not "motivation slop"; the counter gives the watch-to-the-end pull.
+- Free YES: ball-head figures in PIL now, Blender later (prototype tools/samples/who_lasts_sample_2026-12-20.png). Proof 9 (2 videos 25M+ from a 6-week channel),
+  free 8, fit 8 (engineering + Dubai), RPM 3 (Shorts). Risk: vidIQ figures are 12 days old; the night scout should read the channel's latest views in Chrome.
+### O42 - SCORE 6/10 - "The ENTIRE History of [country] Explained in N Minutes" long-form (StickOrbit, Mar 2026)
+- @stick_orbit: 15.3K subs, 6.18M views, 17 long videos (~363K avg; vidIQ 7 Dec). Japan 1.96M, Afghanistan 1.14M, Israel 759K, India 509K; others 2-42K = hit or miss.
+- Title shape for Gulf Mega-Doc (8/10, 8 Dec): "The ENTIRE History of Dubai Explained in 15 Minutes". Same lane as Codist "Every Type of X" (4 Dec) = not new.
+  Avoid war/politics countries.
+### O43 - SCORE 4/10 - Hindi "vegetable village" AI cartoons (gen.pro, 13 Dec): Aloo Ki Toons 1.82M with 5K subs, 7 of 7 qualifying videos on 7 channels.
+  Same lane as C13 desi kahani (6) and the Malayalam vegetable dramas (4, 5 Dec). Paid AI video, low fit. No action.
+### Checked, no card
+- vuela.ai list for week of 17 Dec = same 30 channels as 18 Dec (subs blank). Branzly list unchanged since 1 Nov (Explainer Chris, Ryoga already O7/O11).
+- Viral Fact (Arabic, Feb 2026, 709K subs, 74M) and Stickseer (Family Guy clips) = reused clips, never. Engineering Secrets (2023) old. Aliens Uncovered = O37.
+- No new Malayalam faceless channel found by web search (news only: ManoramaMax "Khushi", Milan's Malayalam-films-as-anime).
+### Radar 2026-12-20
+- META: Facebook's Partner Monetization Policies say pages "sharing mass-produced content at a high-volume level may be ineligible or lose their eligibility to
+  monetize" (creatorpolicylog, checked 13-17 Dec; Meta's date not confirmed). Legit.ng (11 Dec): invitation-based access, one merged programme. -> keep each reel
+  distinct (own script, own drawing); never post near-copies across our two Pages. Into ALERTS.
+- YouTube: nothing new after 4 Dec AI-music rule (air.io timeline updated 10 Dec). YPP bar still doubles 1 Feb 2027.
+- Claude video skills (getkeyframes, updated 16 Dec): explainer-video (doorlessai, 3D explainers in 132 styles, MIT, 6 Dec) is new to us; cartoon-shorts-kit and
+  true-story-video already noted. Action: test explainer-video for a Hidden Build still before buying anything.
+- Registry: Stewdio, Picsart Media Studio, Motion Creative Analytics (same as before); no new free video/analytics connector.
+- vidIQ (free list): 16-18 Dec 9 completed; 20 Dec 3 YouTube Shorts went out (Xbox suspension, lose money when you die, snow); 21-23 Dec 9 scheduled (TikTok 3,
+  FB 6); 0 failed. Credits 0 (renew 20 Dec 18:25 UTC; this run used 0).

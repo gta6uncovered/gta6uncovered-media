@@ -1,5 +1,19 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-20 (daily learning run, 22:40 UAE) - NEW FORMAT FOUND (7/10): "Who lasts?" personified contest, 6-week-old channel, 81M views
+**1. MindFrame Animation (YouTube, started 8 Nov 2026): 19 Shorts, 81.2M views, 113K subs** (vidIQ, 8 Dec). "Motivation vs Discipline vs Obsession: 365 Days
+on One Bar" 31.45M, "...vs Anger: The Mine" 25.8M. Shell: 3-4 characters that ARE ideas, one endurance test, a day counter, they drop out one by one, the last
+one standing wins. Its newest uploads cool to 223-382K and a copy (Day One Films) got 56K = the motivation topic is used up, the SHELL is not.
+- Ours, inside Hidden Build (no new channel): building MATERIALS as the characters. "Timber vs Steel vs Concrete: who survives 50 Dubai summers?" Each drop-out =
+  one true engineering reason that Mohamed checks. Picture: tools/samples/who_lasts_sample_2026-12-20.png (PIL, free).
+- Why only 7: proof 9, free 8, fit 8, but money is low (Shorts) and the numbers are 12 days old: the night scout should read its latest views in Chrome.
+**2. Facebook money rule to respect:** Meta's Partner Monetization Policies say pages "sharing mass-produced content at a high-volume level may be ineligible"
+(creatorpolicylog, checked 13-17 Dec; Meta's own date not confirmed). Our two Pages post 2 reels a day from one engine: keep every reel its own script and
+drawing, AI label ON, never near-copies across Pages.
+**3. Numbers today:** 0 failed posts; 3 GTA YouTube Shorts went out 20 Dec; 9 posts scheduled 21-23 Dec; GTA YouTube judge (stats 20 Dec): only the "mission
+stuck? FIX" Short works (293 views vs avg 12) -> YouTube/TikTok = search-help fixes only, needs Mohamed's yes.
+**Needs Mohamed:** a yes/no on ONE "Who lasts?" Hidden Build pilot (Timber vs Steel vs Concrete in Dubai sun), after he checks the engineering order.
+
 ## 2026-12-19 (audience psychology run, 23:22 UAE) - no reel went out today, so nothing new was learned
 **1. Neither Page posted on 19 Dec** (GTA 060-069 and Hidden Build b010/g005 still waiting for a yes). Every day without a reel is a day without a test.
 **2. Next GTA test (pre-registered):** one TIP built in the vault shape - the trick -> the danger/clock -> what it saves in YOUR weeks of real pay.
