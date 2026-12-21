@@ -1,5 +1,18 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-21 (audience psychology run, 23:30 UAE) - CHANGE BATCH 070-077 BEFORE APPROVING: the "years of pay" shape did not repeat
+**1. 060 (8 vaults = 19 years of pay) held 4.6 s; its model 058 held 9.9 s.** Reach was fine (204 plays). Both finish the same (13% and 14% of plays), so the
+16 Dec "best hold ever, make more" alert was built on one lucky reel. That alert is CANCELLED. All 6 Facebook reels in 070-077 use the pay line.
+**2. GTA makers, fix 070-077 before they are scheduled (the first slot is Fri 25 Dec 1 PM):**
+- Keep the pay line in 2 of the 6 only: 073 (lawyer) and 076 (car). Remove it from 070 (end on "eight Christmases"), 072 (end on "real ones are cheaper"),
+  074 (end on "28x, and a spare parachute. Which one?") and 075 (end on "sell first, then jump").
+- Put one ~1.9 s official trailer clip behind the hook card of 073, 074 and 076. Leave 070, 072 and 075 all-drawn. This tests whether real footage keeps people.
+- Every Facebook reel 16.5 s or shorter. Over 17 s only about 8% finish; up to 16.8 s it is about 18%.
+**3. Reels already scheduled for 22-23 Dec: leave them.** They tell us if the pay shape is dead. Read finish rate = complete views / plays (18%+ good, under 10% weak).
+**4. Hidden Build:** b005 got its pool (201 plays) but held 3.6 s. Next FB reel = h004 clay-pot fridge (your bill vs zero, like barjeel), not another cartoon.
+**5. Trick list correction:** a NEW stash-bag ladder trick is reported working after the patch (Vice and comicbook.com, 18 Dec). Re-check on the posting day.
+**Needs Mohamed:** (a) OK the fixes to 070-077 in point 2 before Fri 25 Dec 1 PM; (b) yes/no to h004 as the next Hidden Build Facebook reel.
+
 ## 2026-12-21 (night discovery scout) - NEW FORMAT FOUND x2 (9/10 and 8/10), both fit Hidden Build
 **1. NEW FORMAT FOUND (9/10): "With vs Without" - a 10-second civil-engineering test with two halves.** Civil Studyline started 20 Aug, now 95K TikTok followers:
 footing vs piles 7.1M, column ties 4.4M, wall cracks 2.9M in 9 days; the same clips reach 600K-1M on YouTube. No script, one picture, labels at the end.
