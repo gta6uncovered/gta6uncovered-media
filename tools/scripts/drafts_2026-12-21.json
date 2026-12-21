@@ -1,0 +1,99 @@
+{
+ "batch": "Monday run 21 Dec 2026 (slots Fri 25 - Sun 27 Dec, because 21-24 Dec are full)",
+ "status": "DRAFTS, NOT PUBLISHED. Waiting for approval in the main chat.",
+ "note": "All 8 hosted uploads md5-verified. vidIQ has no AI-label field for Facebook: switch it on by hand. Next batch (Thu 24 Dec) must start Mon 28 Dec.",
+ "drafts": [
+  {
+   "video": "070-chain-vs-8-christmases.mp4",
+   "uploadId": "6920525c-de9c-4e7a-8eee-b7d8aa34c9d4",
+   "postId": "57e7dccb-6939-4a56-9e8e-3ac04c7f5e4d",
+   "revision": "62c16be2",
+   "slot_utc": "2026-12-25T09:00:00Z",
+   "slot_uae": "Fri 25 Dec 1:00 PM",
+   "publicationIds": {
+    "fb": "2b2b5958-6ed9-475d-8827-a7b6a9fc6a6f"
+   }
+  },
+  {
+   "video": "076-stolen-car-vanish-register.mp4",
+   "uploadId": "355c9a56-1660-4ecf-a85e-26efb56faf63",
+   "postId": "3283466f-2f49-4d90-b61a-12946d73ef8d",
+   "revision": "2a7f5267",
+   "slot_utc": "2026-12-25T15:00:00Z",
+   "slot_uae": "Fri 25 Dec 7:00 PM",
+   "publicationIds": {
+    "fb": "6913da89-23ae-4299-bc61-8150c3c9dfa1"
+   }
+  },
+  {
+   "video": "071-unwanted-attention-stuck-fix.mp4",
+   "uploadId": "378cc9a2-2763-4a47-8b2d-b66cb1e7a909",
+   "postId": "51377580-58d5-4d63-bb71-f93f7a149fd4",
+   "revision": "05cf565f-a4125d79",
+   "slot_utc": "2026-12-25T15:00:00Z",
+   "slot_uae": "Fri 25 Dec 7:00 PM",
+   "publicationIds": {
+    "yt": "b3259cf3-0510-4f00-9dfe-cb2a991cc6b6",
+    "tt": "791b1014-792b-4aa0-8f6b-48fd8499cf7d"
+   }
+  },
+  {
+   "video": "073-lawyer-bill-vs-real.mp4",
+   "uploadId": "fb0b1362-d384-494a-85be-0bc5ae7c0448",
+   "postId": "753503d8-ccf9-4b69-8f67-3ffee426b76e",
+   "revision": "91397a9d",
+   "slot_utc": "2026-12-26T09:00:00Z",
+   "slot_uae": "Sat 26 Dec 1:00 PM",
+   "publicationIds": {
+    "fb": "64f3f803-d886-418f-bde2-fa439cc1beef"
+   }
+  },
+  {
+   "video": "075-when-to-sell-dacitycoin.mp4",
+   "uploadId": "fa83b2aa-7bbb-4a68-9279-f3c14cda1f4f",
+   "postId": "852a63a9-0809-4268-9648-2b3bfaac2895",
+   "revision": "4c5f3bb0-a112fa25-f2b60d96",
+   "slot_utc": "2026-12-26T15:00:00Z",
+   "slot_uae": "Sat 26 Dec 7:00 PM",
+   "publicationIds": {
+    "yt": "77a43c50-7431-4dde-b339-a908b8c9603b",
+    "tt": "ca4c9458-18db-4193-81a0-9cb0086db86a",
+    "fb": "15663991-b51d-4181-b418-fd1cf527c79c"
+   }
+  },
+  {
+   "video": "072-gold-teeth-vs-real.mp4",
+   "uploadId": "6ef3c59b-860f-46ef-8fa3-eda0e8b490a5",
+   "postId": "938f9919-450e-40b2-8bbd-0010373ce41d",
+   "revision": "04503432",
+   "slot_utc": "2026-12-27T09:00:00Z",
+   "slot_uae": "Sun 27 Dec 1:00 PM",
+   "publicationIds": {
+    "fb": "f72d2980-365d-4dd8-b08c-ae08332ad947"
+   }
+  },
+  {
+   "video": "074-parachute-vs-real-rig.mp4",
+   "uploadId": "2f07e6f3-ab09-42d9-a3b3-c6ab73c6eb29",
+   "postId": "e1f1eeb9-d9a7-4ee5-96ea-639395e539bd",
+   "revision": "4975d8a3",
+   "slot_utc": "2026-12-27T15:00:00Z",
+   "slot_uae": "Sun 27 Dec 7:00 PM",
+   "publicationIds": {
+    "fb": "9ce8881e-82fb-4cc6-96d7-426bad522271"
+   }
+  },
+  {
+   "video": "077-raul-not-calling-fix.mp4",
+   "uploadId": "d21be85f-90cd-4159-b393-2e2a428232aa",
+   "postId": "cc403b4d-839b-44e5-8684-7ed4a0b425da",
+   "revision": "2b9bf499-6b547ee6",
+   "slot_utc": "2026-12-27T15:00:00Z",
+   "slot_uae": "Sun 27 Dec 7:00 PM",
+   "publicationIds": {
+    "yt": "04f1216b-4a35-4be6-bb03-858dc01f21f9",
+    "tt": "16d2176d-a567-480f-b35c-3dced2e2770e"
+   }
+  }
+ ]
+}

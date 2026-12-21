@@ -110,3 +110,9 @@ Use "QS-style estimate". Never "I'm a quantity surveyor", "I price buildings for
 | 065 short | Mon 21 Dec | Snow on a football field | ~$380,000 | 57,600 sf / 50 sf per ton at 1 ft (supplier: 2 tons = 10x10x1 ft) = 1,152 t x $330 = $380,160, delivery extra. |
 | 066 short | Tue 22 Dec | 40% in-game interest vs real | 86 years | $2,000 on $5,000 (games.gg, Conquest Capped); ln 1.4 / ln 1.0039 (FDIC 0.39%, Nov 2026) = 86.4 yrs compound. |
 | 067 short | Tue 22 Dec | Demolition derby win vs real pay | 5 weeks | $6,300 max (GTABase, Conquest Capped) / $1,232 = 5.1 weeks. |
+| 070 short | Fri 25 Dec | $8,400 body chain vs Christmas | 8 Christmases | $8,400 (The Tab, PakGamersHub) / $1,011 planned gifts per adult (Gallup Nov 2026) = 8.3; / $1,232 = 6.8 weeks. |
+| 072 short | Sun 27 Dec | $22,000 gold + diamond teeth | 18 weeks | 8 teeth (assumption) x $2,235 (Luxe Grillz, 14K VVS) = $17,880; $22,000 / $1,232 = 17.9 weeks. |
+| 073 short | Sat 26 Dec | The lawyer's two bills | 3.5 years | $75,000 + $150,000 (GTABOOM, TheClick) = $225,000 / $1,232 = 183 weeks. |
+| 074 short | Sun 27 Dec | $300 parachute vs a real rig | 28x | $8,433 cheapest new complete rig (ChutingStar via ThePricer, Oct 2026) / $300; = 6.8 weeks of pay. |
+| 075 short | Sat 26 Dec | DacityCoin, sell at the landing | 20 weeks | 5,000 coins x $5.05 = $25,250 (VICE, GTABOOM) / $1,232 = 20.5 weeks; elevator $22,350. |
+| 076 short | Fri 25 Dec | Car registration, top fee | 1.5 years | $100,000 (The Tab, MeowDB) / $1,232 = 81 weeks. |

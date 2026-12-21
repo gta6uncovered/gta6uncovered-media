@@ -163,3 +163,7 @@ Updated daily 23:17 UAE by the Audience Psychology agent (trig_01E8FtcqHibH4wL5w
   The footer switches to "our own graphics". Preview prints "trailer share"; keep it <= 1/3 (aim ~25%).
 - New cards: receipt (title, rows [(label, value)], total) for fee/bill breakdowns; plan (wft, hft, px, label) draws a room to scale.
 - Every in-game price needs 2 sources (garage $50K vs $40K error, 7 Dec).
+
+## Engine additions (21 Dec 2026)
+- New icons: chain, gifts, grill, gavel, chute, coinchart, disguise, phone, poof (see scripts b070-b077).
+- SAY = {'word': 'respelling'} in a script (or the default in engine.py voice mode) changes only the voice; captions keep the real word.
