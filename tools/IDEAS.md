@@ -185,34 +185,12 @@
 - O35 "Built wrong on purpose" 7 -> 5 (24 copies, used up): hook for Capital Gate only.
 - GTA: MYSTERY beats tips ("the game says these symbols mean nothing. So why..." 8.6M); stuck-player guides also do well.
 
-## Discovery 2026-12-19 (night scout, read-only, Browser 1: 6 TikTok searches + 3 TikTok profiles + ~16 FB reels + ~10 TikTok For You + 2 FB video searches)
-Terms. TikTok (no CAPTCHA, 6 queries): how it's built 3D animation, business story animation, Malayalam AI video, history explained animation,
-dark history animation true story, gta 6. FB video search: construction explained animation, bizarre history animation.
-Limits: (1) TikTok search cards show LIKES, profile grids show PLAYS. (2) FB reels show no date. (3) Both feeds were low-signal tonight
-(FB = Hindi songs, movie clips, food, fake "free energy" DIY; TikTok For You = lifestyle). Every card came from search -> open the channel.
-### C12 - SCORE 8/10 (ESCALATED) - "Bizarre History": strange TRUE story, year + glowing title cover, flat 2D scenes, ~60-70 s
-- @bizzarehistory.tv (TikTok "Bizarre History", bio "True stories too strange for the public."): FIRST VIDEO 10 Dec 2026 = 9 days old.
-  14 videos, 192.1K followers, 3.5M likes, ~26M plays (our sum of the grid), median ~1.25M, 13 of 14 above 500K.
-  Radium girls 8.3M (10 Dec, 1.2M likes) / funhouse dummy was a real body 3.5M / man whose muscles turned to bone 2.9M / dead pope on trial 2.2M /
-  glowing blue powder (Goiania) 1.9M / Typhoid Mary 1.3M / blue Fugates 1.3M / demon core 1M in 18 h (124K likes, 11.6K saves, 1.3K comments).
-- A second channel in the same lane: @bestanimationsw - kuru "laughing to death" 897.5K likes (5 Dec), tetanus smile 543.3K (7 Dec), dancing plague 451.1K (14 Nov).
-- Copy wave started 15-19 Dec: osoridnwcu5 re-made the radium story word for word (159 likes), mr_median brazen bull 19.5K (18 Dec), eduardos.life, vvrems,
-  dark_history98 (all < 500). Facebook video search for the same words: nothing above 27K = Facebook window still open.
-- Format read from the demon-core video (67 s): cold open on one object ("In 1946, a scientist's screwdriver") -> place -> a big-head 3D-look character ->
-  close-up of the object -> a date card ("May 21, 1946. Seven men watched.") -> the moment -> what happened after. Flat vector scenes, one new picture every
-  3-5 s, 2-line white captions with ONE gold word, a sung/music bed (comments quote "the laughing dead song"). Cover = one face, year, 2-word glowing title.
-- Ours = "Bizarre BUILD History": only true engineering/construction stories, ending with the engineer's one-line reason. List: Boston molasses tank 1919
-  (painted brown over leaks, never water-tested), Tacoma Narrows 1940, the Citicorp tower fixed in secret at night 1978, Hyatt walkway 1981, Leaning Tower of Pisa
-  (stopped leaning by digging), St. Francis dam 1928, the Kansas grain-silo / Big Dig ceiling bolts, Sampoong store 1995. Two sources for every number.
-  Overlaps our "What Went Wrong" (3 Dec, 8/10): same stories, but THIS shell (a strange hook, not "failure analysis") is what is proven at 1M+.
-- Free YES: flat 2D in PIL (prototype tools/samples/bizarre_build_cover_2026-12-19.png + _scene_), free TTS. Proof 10, free 8, fit 7 (engineering lens, not
-  Malayalam), RPM 4 (history/engineering on YouTube Shorts low, long-form ~$4-8; TikTok money not in UAE). Watch: the dark-history half (disease, death) is the
-  hook - keep ours respectful, no gore, no living people blamed.
-### C13 (6) Hindi "desi kahani" business-trick cartoons (learning.story63, delta.finance1 109.6K): English lane FLOODED; Malayalam "pravasi shop trick"
-  version is a Malayalam-plan option only. C14 (3) realistic AI survival clips (paid XBRUSH) - no.
-### Seen, not for us: fake "free energy" DIY (never), creator comment-bait, movie reuploads; 3D build lane no new channel; Malayalam AI on TikTok best 4.6K.
-### GTA 6 hooks: MONEY + MAPS win ("700K every 5 minutes" 647.9K; President's secret bunker 180.2K; "this map shows everything" 115.5K). Next batch: one
-  secret-location reel we can draw + one map reel with OUR drawn map; no glitch claims without 2 sources.
+## Discovery 2026-12-19 (condensed 21 Dec; full text in git history)
+- C12 8/10 ESCALATED "Bizarre History" (@bizzarehistory.tv, first video 10 Dec, 192K followers, ~26M plays; radium girls 8.3M): strange TRUE story, year + 2-word glowing
+  title cover, flat 2D scenes, 2-line captions with one gold word, ~65 s. Ours = "Bizarre BUILD History" (Boston molasses 1919, Tacoma 1940, Citicorp 1978, Hyatt 1981,
+  Pisa, St. Francis dam 1928, Sampoong 1995). Two sources per number, respectful, no gore. Prototypes: bizarre_build_*_2026-12-19.png.
+- C13 (6) Hindi "desi kahani" business-trick cartoons: English FLOODED; Malayalam version only. C14 (3) paid realistic AI survival clips: no.
+- GTA: MONEY + MAPS win (700K every 5 min 647.9K; President's bunker 180.2K; map 115.5K).
 
 ## Outliers 2026-12-20 (daily learning run, free web only; vidIQ youtube-stats figures are vidIQ's estimates, stored copies read 7-10 Dec)
 Method: ~22 searches/fetches. Query shape that found today's card: "vidiq youtube-stats \"Discipline vs\" shorts animation channel joined 2026".
@@ -246,3 +224,40 @@ Method: ~22 searches/fetches. Query shape that found today's card: "vidiq youtub
 - Registry: Stewdio, Picsart Media Studio, Motion Creative Analytics (same as before); no new free video/analytics connector.
 - vidIQ (free list): 16-18 Dec 9 completed; 20 Dec 3 YouTube Shorts went out (Xbox suspension, lose money when you die, snow); 21-23 Dec 9 scheduled (TikTok 3,
   FB 6); 0 failed. Credits 0 (renew 20 Dec 18:25 UTC; this run used 0).
+
+## Discovery 2026-12-21 (night scout, read-only, Browser 2: ~65 FB reels, 5 TikTok searches, 5 TikTok + 2 YouTube channels, ~9 TikTok For You, 4 FB searches)
+Terms. TikTok: yellow head psychology animation story, mr smirk animation, construction mistake animation explained, dark history cartoon, gta 6 secret.
+FB: with vs without foundation construction, mr smirk animation, ReCode Mind psychology animation, malayalam animation story AI. No CAPTCHA.
+Limits: TikTok search shows LIKES, profiles show PLAYS. FB feed shows no dates and reshuffles, so some reels were read as numbers + caption only ("not watched").
+### C15 - SCORE 9/10 (ESCALATED) - "With vs Without": 10 s two-halves civil-engineering test, one idea, labels only at the end
+- @civilstudyline (TikTok): first video 20 Aug 2026, 95.1K followers. Weak soil, footing vs piles 7.1M (4 Oct; 80.3K likes, 9.9K saves) / column with vs without ties 4.4M /
+  walls crack next to columns 2.9M in 9 days / precast 2.5M / tree roots 1.2M / vibration 672K. Newest uploads 9K-173K = hit or miss, floor is not zero.
+- Same clips on YouTube (4.82K subs): walls crack 1M, lintels 775K, retaining wall drainage 657K, 3 foundations 609K. Travels to both platforms.
+- Format (read from the 7.1M video, 10.2 s): two buildings side by side in a soil cutaway, same load, one cracks; red and green labels appear only near the end. No talking
+  captions; sound not checked. AI-generated images, AI label ON. Hook = the picture itself + "Same column. Same load."
+- Facebook (search): copies exist, best 33.5K reactions (Engineering School, 9 Oct) and 23.4K / 1.2K shares (Civil Engineering, 24 Nov). Open, but not empty.
+- Free YES: PIL now, Blender later. Prototypes with_vs_without_sample_2026-12-21.png + with_vs_without_motion_2026-12-21.mp4 (beach sand vs washed sand).
+- Proof 9, free 9, fit 10 (his own job; Gulf topics nobody shows: beach sand, summer curing, AC condensate, tanking below the water table), RPM 3-4 (Shorts low).
+  Our edge: engineer-checked. Cheapest format we have to make: no script, no voice, 10 s.
+### C16 - SCORE 8/10 (ESCALATED) - "The clock + the meter": villain wrongs YOU, a stopwatch and a 0-10 gauge climb, ending "Tomorrow: A or B?"
+- Mr. Smirk: YouTube @MeowTape 167K subs, 8 Shorts, ~26M views (8M / 4.1M / 3.6M / 3.2M / 2.6M / 2M / 1.7M / 788K). TikTok @mr_.smirk: first video 16 Dec, 86.8K followers,
+  newest 763.9K plays in ~4 h. YouTube start date not read.
+- Copy wave in under 5 days: ~15 accounts (Team Rick Prime 24.1K followers, 87K likes on one; interrogationstation 419.5K / 222.8K / 217.6K plays; German + Russian versions).
+- Format (85 s): "Your dog just..." -> you strap him in -> method shown step by step, HUD top left = clock (MINUTE 1 ... HOUR 9), top right = PAIN 0-10 with faces -> cutaway of how it
+  works -> comic halftone drawing, 1-3 word captions, key word yellow -> last 4 s two objects "A / B" for tomorrow (comments pick = daily return).
+- DO NOT copy: the subject is torture and the character is theirs. Take only the HUD + second person + A/B ending. Ours: "Mr Shortcut" the contractor. "He used beach sand in
+  YOUR villa": YEAR 1 ... YEAR 12, DAMAGE 0-10, then "Tomorrow: A) no waterproofing  B) no curing?". Prototype clock_meter_sample_2026-12-21.png (own character).
+- Proof 10, free 7 (needs ~15 drawings an episode), fit 8, RPM 3-4. Risk: copies may burn the look in 2-3 weeks; the HUD works in our own style anyway.
+### C17 - SCORE 6/10 - ReCode Mind (Facebook): solid yellow round head, coloured figure on BLACK white-line background, 22-38 s moral fable
+- Scorpion's venom 40.1K / 7.2K shares (18%) in 5 days; Overjustification effect 108.9K / 6.9K (18 Nov); Ten blind men 34.8K / 1.6K (2 Dec); others 1.4K-14.3K. Shown 7 times in ~65 reels.
+- Free YES (black background = cheap drawing). Same family as Pravasi feelings (3 Dec, 7/10): use this LOOK there, with Malayalam proverbs. Not a new channel.
+### C18 - SCORE 5/10 - AI quote / life-rule cards: Shift Your Limit "Hard Truth About Human Nature" 280K / 49K (17.5%), MindVault 195K / 20K, PsychSora "4 things NEVER do to
+  your parents" 49K / 10K (20%). Not watched. Huge shares, but generic and close to Meta's mass-produced rule. Lesson: "things you must never do to X" = share bait for site topics.
+### C19 - SCORE 4/10 - AI animal / object spectacle: Black vs White Ninja pole jump 2.6M / 46K, frying pan dance 2.6M / 63K, budgie on a leaf 743K / 62K, 50 parrots 695K, rainforest
+  bird 308K / 18K. Needs paid video AI for quality, zero fit.
+### C20 - SCORE 5/10 - "Oddly built" 3D how-to (@dannysdiaryvault, since 6 Nov): balcony that holds a tank 2.3M (196.5K likes), then mostly 1-64K. One hit, not repeatable yet.
+### Real footage, not for us: Doctor Haw red milk 716K (not watched), Kang Zack wood trick 837K / 28K, TWCDesign toothpick dispenser 970K / 29K, Edinburgh 1.2M, Dubai montage 430K,
+  Un millon de IDEAS (AI inventions) 597K / 47K (7.9%). Malayalam AI on FB still small (best 6K). Funnel seen: Scalio Xt "Comment YOUTUBE" = 771 comments on 1.4K likes.
+### GTA 6 hooks (TikTok likes): "Mysterious Meteorite Has a Dark Secret" 161.9K in 1 day; "Why buy cars when these 17 containers..." 122.5K in 2 days; secret island 48.2K;
+  "5 SECRET Under..." map 379.9K and $2,000,000 watch in an abandoned yacht 389.1K (both early Dec); return to the pig farm 265.5K. Next: one drawn "17 containers" map reel, one
+  meteorite mystery reel. Two sources each before scripting.

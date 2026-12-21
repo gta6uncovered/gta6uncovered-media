@@ -1,5 +1,17 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-21 (night discovery scout) - NEW FORMAT FOUND x2 (9/10 and 8/10), both fit Hidden Build
+**1. NEW FORMAT FOUND (9/10): "With vs Without" - a 10-second civil-engineering test with two halves.** Civil Studyline started 20 Aug, now 95K TikTok followers:
+footing vs piles 7.1M, column ties 4.4M, wall cracks 2.9M in 9 days; the same clips reach 600K-1M on YouTube. No script, one picture, labels at the end.
+- It is Mohamed's own job, and it is the cheapest format we have. Ours uses Gulf topics: beach sand, summer curing, AC condensate, basements below the water table.
+- Show him: tools/samples/with_vs_without_sample_2026-12-21.png and the 10 s clip with_vs_without_motion_2026-12-21.mp4 (free, our own drawing).
+**2. NEW FORMAT FOUND (8/10): "the clock + the meter".** Mr. Smirk (YouTube @MeowTape): 8 Shorts, ~26M views, 167K subs; on TikTok since 16 Dec; ~15 copycats already.
+- Its subject is torture: we do NOT copy that or the character. We take a year counter + a DAMAGE 0-10 gauge + "Tomorrow: A or B?" ending.
+- Ours: "Mr Shortcut used beach sand in YOUR villa". Picture: tools/samples/clock_meter_sample_2026-12-21.png.
+**3. GTA makers:** meteorite mystery 161.9K likes in 1 day; "why buy cars when these 17 containers..." 122.5K in 2 days. Two sources before scripting.
+**4. CHECK BEFORE ANY FACEBOOK POST:** Browser 2 is active as the HIDDEN BUILD Page tonight, not GTA6 Uncovered. The scout did not switch it.
+**Needs Mohamed:** (a) yes/no on 3 "With vs Without" pilots for Hidden Build; (b) check the beach-sand engineering (the 20-year and 12-year counters are illustrative).
+
 ## 2026-12-20 (audience psychology run, 23:30 UAE) - GTA YouTube titles = the exact search; drop the stash-bag trick
 **1. GTA YouTube makers (rule 14 rewritten):** the only GTA Short that worked is the search-help fix (055 "mission stuck? FIX" 293 views vs avg 12).
 Title AND frame 1 = the words a stuck player types ("GTA 6 <thing>? <fix>"), the answer by second 3, then the steps. No money-math Shorts on GTA YouTube.
