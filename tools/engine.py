@@ -31,7 +31,9 @@ def back(t):
 if MODE == 'voice':
     from kokoro_onnx import Kokoro
     k = Kokoro(os.environ.get('KK', '/tmp/kk') + '/kokoro-v1.0.onnx', os.environ.get('KK', '/tmp/kk') + '/voices-v1.0.bin'); dur = {}
+    SAY = {'DacityCoin': 'duh-city coin', 'Yasmani': 'Yozmani', **getattr(sc, 'SAY', {})}  # spoken respelling only; captions keep the real word
     for key, txt in LINES:
+        for w_, r_ in SAY.items(): txt = txt.replace(w_, r_)
         a, sr = k.create(txt, voice='am_fenrir', speed=SPEED, lang='en-us')
         sf.write(f'{OUT}/vo_{key}.wav', a, sr); dur[key] = len(a) / sr
     json.dump(dur, open(OUT + '/vo_durations.json', 'w')); print(dur, sum(dur.values())); sys.exit()
@@ -237,6 +239,92 @@ def draw_icon(d, name, x, y, z, lt, e):
             a = -470 + j * 480; R(a, -60, a + 460, 60 + len(e['lose']) * 110, fill=(20, 20, 28), outline=col, width=7, r=24)
             d.text((x + (a + 230) * z, y), ttl, font=F(AB, 62 * z), fill=col, anchor='mm')
             for i, it in enumerate(items): d.text((x + (a + 230) * z, y + (105 + i * 105) * z), it, font=F(AB, fit(d, it, int(48 * z), 420 * z)), fill=WH, anchor='mm')
+    elif name == 'chain':
+        # gold chain with blinking gems (21 Dec 2026)
+        n = 21; g = ease(lt / 0.6)
+        for i in range(n):
+            q = math.pi * (0.06 + 0.88 * i / (n - 1)); a, b = 300 * math.cos(q), -170 + 330 * math.sin(q) * g
+            E(a, b, 27, fill=YEL, outline=(150, 105, 10), width=6)
+            if int(lt * 6 + i * 1.7) % 3 == 0: star(d, x + a * z, y + b * z, 26 * z, WH)
+        PG([(0, 160), (62, 226), (0, 330), (-62, 226)], (120, 220, 250), outline=WH); L([(-62, 226), (62, 226)], WH, 5); L([(0, 160), (0, 330)], WH, 4)
+    elif name == 'gifts':
+        cols = [(225, 50, 60), (45, 160, 85), (60, 120, 225), (240, 150, 40)]
+        for i in range(e.get('n', 8)):
+            if lt < i * 0.14: continue
+            a, b = -330 + (i % 4) * 220, -120 + (i // 4) * 230; h = 14 * abs(math.sin(lt * 4 + i))
+            R(a - 88, b - 60 - h, a + 88, b + 90 - h, fill=cols[i % 4], outline=WH, width=5, r=10); R(a - 14, b - 60 - h, a + 14, b + 90 - h, fill=YEL, r=2)
+            R(a - 98, b - 78 - h, a + 98, b - 38 - h, fill=cols[i % 4], outline=WH, width=5, r=8); E(a - 28, b - 98 - h, 24, outline=YEL, width=9); E(a + 28, b - 98 - h, 24, outline=YEL, width=9)
+    elif name == 'grill':
+        op = 1 + 0.05 * math.sin(lt * 5)
+        d.ellipse([x - 380 * z, y - 215 * z * op, x + 380 * z, y + 215 * z * op], fill=(190, 60, 75), outline=(120, 25, 40), width=8)
+        d.ellipse([x - 320 * z, y - 150 * z * op, x + 320 * z, y + 150 * z * op], fill=(45, 8, 14))
+        for r in (0, 1):
+            for i in range(4):
+                a = -205 + i * 137; hh = 118 if i in (1, 2) else 98; t0, b0 = (-hh - 4, -4) if r == 0 else (6, hh + 2)
+                R(a - 64, t0, a + 64, b0, fill=YEL, outline=(150, 105, 10), width=5, r=20)
+                for k in range(3):
+                    if int(lt * 7 + i * 2 + k + r) % 3 == 0: star(d, x + (a - 34 + k * 34) * z, y + (t0 + b0) / 2 * z, 22 * z, WH)
+                    else: E(a - 34 + k * 34, (t0 + b0) / 2, 11, fill=(190, 235, 250))
+    elif name == 'gavel':
+        u = (lt * 1.1) % 1; ang = 0.75 - 0.75 * (ease(u / 0.35) if u < 0.5 else 1 - ease((u - 0.5) / 0.5)); ca, sa = math.cos(ang), math.sin(ang)
+        T = lambda pts: [(200 + (a - 200) * ca - (b - 60) * sa, 60 + (a - 200) * sa + (b - 60) * ca) for a, b in pts]
+        L(T([(270, 60), (-120, 60)]), (150, 95, 50), 40)
+        PG(T([(-215, -60), (-65, -60), (-65, 165), (-215, 165)]), (120, 70, 35), outline=(215, 160, 100))
+        for q in (-62, 125): PG(T([(-228, q), (-52, q), (-52, q + 42), (-228, q + 42)]), YEL, outline=BLK)
+        R(-300, 210, 20, 270, fill=(90, 50, 25), outline=(215, 160, 100), width=6)
+        if 0.3 < u < 0.55:
+            for q in (-2.7, -2.2, -0.95, -0.45): L([(-135 + 170 * math.cos(q), 170 + 120 * math.sin(q)), (-135 + 245 * math.cos(q), 170 + 180 * math.sin(q))], YEL, 11)
+    elif name == 'chute':
+        sw = 40 * math.sin(lt * 2.2); c = e.get('cols', [(230, 60, 60), (245, 245, 250)])
+        for i in range(6): L([(-300 + i * 120, -90), (sw, 190)], (225, 225, 235), 5)
+        for i in range(6): d.pieslice([x - 330 * z, y - 330 * z, x + 330 * z, y + 150 * z], 180 + i * 30, 210 + i * 30, fill=c[i % len(c)], outline=BLK, width=3)
+        E(sw, 205, 34, fill=(225, 170, 130)); R(sw - 40, 238, sw + 40, 340, fill=(40, 60, 110), r=18); L([(sw - 20, 335), (sw - 36, 410)], (30, 30, 40), 24); L([(sw + 20, 335), (sw + 36, 410)], (30, 30, 40), 24)
+        L([(sw - 30, 255), (sw - 70, 180)], (40, 60, 110), 20); L([(sw + 30, 255), (sw + 70, 180)], (40, 60, 110), 20)
+    elif name == 'coinchart':
+        # DacityCoin price path (points = our redraw of the published sale values), optional crash
+        R(-450, -270, 450, 270, fill=(16, 20, 30), outline=LT, width=6, r=20)
+        for i in range(1, 5): L([(-430, -270 + i * 108), (430, -270 + i * 108)], (45, 52, 70), 3)
+        pts = [(-410, 130), (-250, 20), (-120, 40), (40, -120), (170, -165)] + ([(250, -160), (300, 235), (410, 235)] if e.get('crash') else [])
+        g = ease(lt / e.get('dur', 1.2)) * (len(pts) - 1); k = int(g); f = g - k; path = pts[:k + 1]
+        if k < len(pts) - 1: path = path + [(pts[k][0] + (pts[k + 1][0] - pts[k][0]) * f, pts[k][1] + (pts[k + 1][1] - pts[k][1]) * f)]
+        up = path[:5]; dn = path[5 - 1:] if len(path) > 5 else []
+        if len(up) > 1: L(up, GRN, 18)
+        if len(dn) > 1: L(dn, RED, 20)
+        E(path[-1][0], path[-1][1], 24 + 5 * math.sin(lt * 9), fill=RED if dn else GRN, outline=WH, width=5)
+        for (a, b, tx, cc, mn) in e.get('labels', []):
+            if g >= mn: d.text((x + a * z, y + b * z), tx, font=F(AB, 50 * z), fill=C(cc), anchor='mm', stroke_width=6, stroke_fill=BLK)
+    elif name == 'disguise':
+        ph = e.get('phase'); on = (int(lt * 1.25) % 2 == 0) if ph is None else ph
+        E(0, 20, 175, fill=(225, 170, 130), outline=(120, 80, 55), width=6); L([(-55, 118), (0, 132), (55, 118)], (120, 60, 50), 12); PG([(0, 20), (22, 78), (-14, 78)], (200, 145, 108))
+        hc = (215, 60, 60) if on else (60, 120, 220)
+        if on: d.pieslice([x - 190 * z, y - 235 * z, x + 190 * z, y + 95 * z], 180, 360, fill=hc, outline=BLK, width=4); R(-40, -84, 285, -48, fill=hc, outline=BLK, width=4, r=16)
+        else: R(-130, -265, 130, -90, fill=hc, outline=BLK, width=4, r=40); R(-265, -112, 265, -70, fill=hc, outline=BLK, width=4, r=20); R(-130, -135, 130, -108, fill=YEL, r=2)
+        for a in (-72, 72):
+            if on: R(a - 58, -30, a + 58, 38, fill=(20, 20, 26), outline=LT, width=5, r=16)
+            else: E(a, 6, 50, fill=(70, 140, 90), outline=YEL, width=9)
+        L([(-16, 0), (16, 0)], LT if on else YEL, 10)
+    elif name == 'phone':
+        ring = e.get('ring'); sh = 12 * math.sin(lt * 45) if ring and (lt % 1) < 0.6 else 0; x += sh * z
+        R(-165, -300, 165, 300, fill=(22, 24, 32), outline=LT, width=9, r=44); R(-138, -262, 138, 262, fill=(20, 70, 50) if ring else (30, 34, 48), r=26)
+        E(0, -120, 74, fill=(90, 100, 125)); E(0, -140, 28, fill=LT); d.pieslice([x - 48 * z, y - 112 * z, x + 48 * z, y - 30 * z], 180, 360, fill=LT)
+        d.text((x, y + 5 * z), e.get('who', 'RAUL'), font=F(AB, 66 * z), fill=WH, anchor='mm')
+        d.text((x, y + 75 * z), 'CALLING' if ring else e.get('msg', 'NO CALLS'), font=F(AB, 40 * z), fill=GRN if ring else RED, anchor='mm')
+        for a, c in ((-68, RED), (68, GRN)): E(a, 175, 44, fill=c if ring else (70, 74, 88))
+        if ring:
+            for k in (1, 2):
+                for s0, s1 in ((-40, 40), (140, 220)): d.arc([x - (190 + 50 * k) * z, y - (190 + 50 * k) * z, x + (190 + 50 * k) * z, y + (190 + 50 * k) * z], s0, s1, fill=GRN, width=10)
+    elif name == 'poof':
+        at = e.get('at', 1.3)
+        if lt < at: draw_icon(d, 'car', x, y, z, lt, e)
+        else:
+            u = clamp((lt - at) / 0.5)
+            if u < 0.6: E(0, 0, 190 * (1 - u), fill=(235, 238, 245))
+            for i in range(11):
+                q = i * 2 * math.pi / 11; rr = (60 + 230 * ease(u)); E(1.25 * rr * math.cos(q), 0.55 * rr * math.sin(q), 74 * (1 - 0.75 * u), fill=(215, 220, 230))
+            if u >= 0.6:
+                for i in range(14):
+                    if i % 2 == 0: L([(-340 + i * 50, 145), (-300 + i * 50, 145)], GRY, 8)
+                d.text((x, y), 'GONE', font=F(AB, 150 * z), fill=RED, anchor='mm', stroke_width=8, stroke_fill=BLK)
 
 def draw_el(d, e, lt):
     ty = e['type']; dl = e.get('delay', 0); lt = lt - dl
