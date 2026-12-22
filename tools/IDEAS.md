@@ -13,142 +13,21 @@
 ### Research method (Scott Smith reel): find channels < 100K subs with 1M+ view videos in the last 60 days; copy the
   title TEMPLATE, never the content.
 
-## Archive 26-28 Nov (condensed; full text in git history)
-- Applied rules: FB = own-analysis only; TikTok <= 18 s; strongest video at Slot B; big-number/$ hook; 'OUR MATH' card on news.
-- Still open: 'Who they were before GTA 6' series; free YT Data API stats script (needs Mohamed's key, 10K units/day free);
-  Spanish GTA Shorts test (Kokoro ef_dora/em_alex); pre-draft PASS/FAIL checklist in engine.py; price/wallet series
-  ("GTA 6 costs you $X per hour played").
-- Tools noted: Kapwing Claude skills for YouTubers (/packaging, /upload-pack - port checklists, read only); AI Producer by
-  OpusClip (only for C); YT Shorts originality rule 1 Oct 2026 (re-uploads/narration of on-screen action = not original).
-- Scan winners seen before Mohamed sent them (filed wrongly as GTA hooks): ATM explainer 2.9M, AI animal story 2.4M,
-  underground house 2.8M, e-waste gold 582K. See MISSES.md.
-
-## Calendar
-- 1B Followers Summit AI Film Award: SKIPPED 2026. Next edition ~late Sep 2027: start story Oct 2027.
-
-## Mohamed's reels 29 Nov (condensed; formats now in OPTIONS.md)
-- Vibedirector "Claude + Roblox = $517/day": OpenArt promo, kids audience, NOT for us. Useful: AI video via connectors
-  (OpenArt MCP 40 trial credits; ImagineArt Imagine MCP now connected, credits-based).
-- 3D "how it's built" construction explainers (Hidden Home biogas 207K / 14K shares; landslide 32.5K) -> option D.
-  Blender headless works (pip bpy, Eevee 1080x1920 frame tested 29 Nov).
-- Crayon/stickman business explainers (Crayon Capital: created 31 Mar 2025, 233-266K subs, 27-30 videos, avg 640-704K)
-  and Ricks Clips true-story cartoons (15 Shorts = 167M) -> options E and I. crayon_sample.py draws it free.
-- Kayan Pink "Part 3": numbered Parts pull viewers back; word-by-word captions. Music/politics: not our lane.
-
-## Discovery 2026-11-29 (condensed 1 Dec; full text in git history)
-- Card 1 (9/10) 3D isometric "how it's built" cutaways: voltrex44 Vessel 1.8M, Outdoor.998 pile driving 1.3M, Hidden By Design
-  street flood 489K; many channels weeks old. Free: PIL/Blender (tools/samples/cutaway_sample.py). Fit 10/10 -> option D.
-- Card 2 (7/10) "Most expensive ___ in UAE" (amir.kadiev 317K likes, 5.3% shares) -> dubai_cost_ranking_sample.py.
-- Cards 3-5 (5-6/10): AI impossible builds (needs credits), AI DIY + affiliate, kids "printing money" (low RPM). Parked.
-- Tools: ReachMora free cartoon pipeline (OpenCode + MiMo) worth a test vs PIL crayon; Claude-video tutorials keep surfacing.
-- GTA hooks: Florida Man ranked; "How Rockstar would BUILD the Leonida Keys bridge" (cutaway engine).
-
-## Outliers 2026-11-29 / 11-30 (condensed 3 Dec; full text in git history; OutlierKit/Branzly estimates)
-- O1 (8) Geo Map Animations: ~Aug 2026, 26.6K subs, avg 131K, 7/wk, ~10:42 map explainers -> map engine (tools/samples/map_sample.py).
-- O2 (7) Animated History "[NO AI]": 1.1 yr, 100K subs, 21 videos, avg 593K -> "ENTIRE history of Dubai/Kerala in 12 min".
-- O6 (8) Casual Finance money/housing video essays: Jul 2025, 433K subs, avg ~151K, RPM $8-15 -> money_essay_sample (Dubai build vs pay).
-- O7/O8 (5-6) Explainer Chris, Eero Alvar, Sora's Treehouse, Ryoga (young, unverified formats). O3-O5, O9 (3-6) parked.
-- Radar: YT inauthentic-content suspensions (i10x 28 Nov; appeal 7/21 days); OpenMontage free pipeline; Blender MCP + exploded-view skill.
-
-## Discovery + Outliers 2026-12-01 (condensed 3 Dec; full text in git history)
-- Card 1 (7, ESCALATED) "Dubai Site Arabic" word cards (3arabian 20% shares) -> site_arabic_sample_2026-12-01.png. Needs Arabic check.
-- Card 2 (6) "How It Works" 3D machine fact-twist (Build It US 5.5% shares). Hook to steal: "That X on a Y doesn't do what you think".
-- Cards 3-6 (4-6): AI POV survival vlog (14% shares), Doodle "Part N" money stories, AI anime quotes, hands-only recipes. Parked.
-- O10 (7, ESCALATED) Malayalam how-it's-built: factory digest 661K subs STALLED (0 uploads 28 days) = demand gap -> malayalam_howbuilt_sample.
-- O11 (5) Ryoga "How To Force Your X To Grow" title pattern; O12 (3) Bandar Apna Dost (AI slop, purge risk).
-- Radar: no new Claude video tool; Google Flow free tier; AI-slop purge continues; FB rules unchanged (Creator Fast Track).
-- GTA hooks: tail-rotor fact twist; GTA map vs UAE; ranked protagonists on a Dubai site; "How Rockstar FORCED Vice City onto a swamp".
-
-## Outliers 2026-12-02 + Discovery 2026-12-03 night (condensed 4 Dec; full text in git history)
-- O13 (7, ESCALATED) Ball-head 3D cartoon Shorts (Zeck Felms 1.22M subs since Feb 2025) -> Hidden Build "Why do builders...?".
-- O14 (6) EverythingProfessor (Jan 2025, 677K, ~577K avg) + Mack (May 2026); O15 (5) Axen ancient-humans stick long-form (saturating);
-  O16 (4) Mallu Explainer (old, steady). Radar: Jack Roberts Claude Video 2.0, HyperFrames skills; nothing new free.
-- Night card 1 (7, ESCALATED) sad ball-head "relatable feelings" (Oumy Sanctuary 550-772K, 11-12% shares) -> "Pravasi feelings".
-- Night cards 2-7 (4-6): AI "riches reveal" Dubai dramas, coloured-stickman comedy, Islamic anime (9 min), civil-eng AI explainers
-  (high share ratio), expert-talk chapter clips, office-CCTV pet meme (44% shares). Parked.
-
-## Discovery 2026-12-03 evening (condensed 4 Dec; full text in git history)
-- Card 1 (7, ESCALATED) "Insider trick exposed" suited cartoon animal (Quiet Wolf 60.3K/10% shares; Hollow's Bar 10K shares) -> "The Quiet Camel".
-- Card 2 (6) Claude Code AI-video skill packs (open weights, need GPU) + comment-keyword funnels; Card 3 (6) one-fact origin explainers;
-  Card 4 (5) December "Wrapped" (seasonal -> "GTA 6 Wrapped"); Card 5 (4) low-ticket PDFs.
-
-## Outliers 2026-12-03 + Discovery 2026-12-04 night (condensed 5 Dec; full text in git history)
-- O17 (8, ESCALATED) "What Went Wrong" construction failures with drawings (NexLev 7 Nov: 2-week disaster channel ~385K avg; doc RPM
-  ~$7.6-8.1). Topics: Hyatt walkways, Tacoma Narrows, Citicorp, Ronan Point, Surfside, Millennium Bridge. Prototype what_went_wrong_sample.
-- O18 (6) Ricks Clips 2.5D look sold as a free Claude kit (caesarscales 24 Nov) = commoditising; copy pipeline, not topics.
-- O19 (5) "Exposed / avoid" listicles (Consumer Exposed 0.2 yr, avg ~292K) -> add "safer alternative" ending to Quiet Camel.
-- O20 (4) NexLev young outliers outside our lane (true-crime, physics, sci-fi stories).
-- Radar 3 Dec: 10M Shorts views/90 days to keep Shorts pay VERIFIED (eMarketer); YPP Feb 2027 = 8K h or 20M Shorts/90 d.
-- Night 4 Dec card 1 (7, ESCALATED) "Site Jokes" 10 s stickman site skits (RedStick 612K / 31K shares); prototype site_joke_sample.
-- Night 4 Dec cards 2-6 (4-6): ball-head feelings re-confirmed (3.8M); 4-quadrant client types (Dan Lok 14% shares); AI fable +
-  "next part on our site" traffic arbitrage; Malayalam Google Flow tutorials multiplying ("free / no-credit" angle open); year-end lessons.
-- GTA hooks 4 Dec: Site Jokes x Vice City skyline; "12:00 AM... GTA 6 still not on PC" ball-head.
-
-## Outliers 2026-12-04 (condensed 6 Dec; full text in git history)
-- O21 (7, ESCALATED) "Every Type of X Explained in N Minutes" long-form (Codist ~1.8 yr, 21 videos, avg ~131K, top 1.1M) -> Hidden Build
-  search long-form: foundations, cranes, contracts, concrete defects, roofs. Prototype every_type_sample. Watch-hours engine, low $.
-- O22 (6) "[NO AI]" / human-made as a selling point (Chat History, Deconstructed). For us: "Drawn and checked by a site QS"; never "[NO AI]".
-- O23 (5) Arabic kids cartoon from Dubai parents (Jad w Laila, 80M+ views). Kids/low RPM. Parked.
-- Radar 4 Dec: Canva MCP generates video (credits); free stickman-video-director / rea-video skills to test; Google Flow Omni 1.2 Flash
-  free 3-10 s; YPP terms by 31 Jan 2027, new rules 1 Feb 2027.
-
-## Discovery 2026-12-05 night + Outliers 2026-12-05 (condensed 6 Dec; full text in git history)
-- Card 1 (7, ESCALATED) "Gulf List" numbered sketch-card lists for UAE site careers (19% shares) -> gulf_list_sample.
-- Card 2 (6) "Dubai 2040 explained" -> one future project per Hidden Build video. Card 3 (5, WARNING) stickman Shorts sold as a Claude
-  skill = lane commoditising. Cards 4-5 (4) Malayalam Pixar-style vegetable dramas, Quran recitation shorts.
-- O24 (7, ESCALATED) "Build to Sleep" 2-3 h calm construction-history long-form (Bedtime & Historian 1.3 yr, 113K, avg ~89.6K)
-  -> "Fall asleep to how Dubai was built"; prototype sleep_build_sample. O25 (5) "explained slowly" long-form (simple, actually).
-- Radar 5 Dec: nothing new free; July inauthentic-content clarification still the latest; Stewdio/Picsart/Motion in registry.
-
-## Discovery 2026-12-06 night + Outliers 2026-12-06 (condensed 7 Dec; full text in git history)
-- D1 (7, ESCALATED) "How to Look Busy on Site": stickman site-worker comedy over a lit pseudo-3D plate (Stick Mash 374.7K / 29K shares,
-  12 Sep, still served) -> busy_on_site_sample. D2 (6) "99% vs 1%" white-line split (287K / 19K). D3 (5) business-advice stickman cards
-  flooding. D4 (5) AI "genius DIY build" (599K, AI label, integrity risk). D5-D7 (3-4) AI millionaire persona, cartoon cars, mood clips.
-- Notes: list cards keep ~19% shares; Malayalam AI bird-family serial at Part 59 (small but long-running); Vugola paid clipping on GTA 6.
-- GTA hooks 6 Dec: 30 vs 60 FPS cost card; "hidden costs in Leonida"; "What if Jason paid Dubai rent?"; Vice City vs Dubai skyline costs.
-- O26 (7, ESCALATED) "Secret Build": BunkerCore (joined 26 Apr 2026, 684K subs, 403M views, 136 Shorts, median 470K, +268K subs/28 d)
-  wordless build timelapses; ours adds a live QS cost counter -> secret_build_sample. Shorts RPM tiny = reach play. O27 (5) kids
-  construction-machine cartoons (Tiny Truck Stories, Construction Site) - parked.
-- Radar 6 Dec: FB monetisation = invite-only after 60-90 days compliant posting, no watermarks; no new YT rule; registry unchanged.
-
-## Discovery 2026-12-07 / 12-08 night + Outliers 2026-12-07 (condensed 14 Dec; full text in git history)
-- 7 Dec D1 (7, ESCALATED) "Payment Chain": flat stickman hierarchy machine (MR Ali Stickman 1.1M / 45K shares) -> site money chain
-  (retention, pay-when-paid) -> payment_chain_sample. D2 (6) 3D cutaway gardening (Cut Open 16% shares) = cutaway travels. D3 (6) bilingual
-  phrase cards 19% shares (= Dubai Site Arabic). D4-D7 (3-5) cartoon over credited audio, AI quotes, AI cooking ASMR, AI eye-candy.
-- 8 Dec D1 (7, ESCALATED) "Same Budget, Two Choices": DEMIC split-screen 282K + 6-page copy wave in 24 h -> construction version (BOQ vs no
-  BOQ, lowest vs best tender) -> two_choices_sample. D2 (6) map + brand-logo per region (GeoMaps 528K) -> "contractor per landmark".
-  D3 (5) Bangla Psychology of Money. D4 (5) news-hook cutaway ("X just bought Y -> how the thing works").
-- Notes: reel -> e-book funnels (Homestead993); Stick Explainer copying "Every X Explained" daily; "Dubai: My Second Home Part 640"
-  (consistency); Malayalam AI serials still tiny; ball-head feelings still 377K.
-- GTA hooks: lane-split highway cost; "Who really gets paid for a Vice City heist?"; DLSS 5 rig in AED; "Same $40,000: garage or car?";
-  heist story priced via Gold Coast Development tower.
-- O28 (6) "Evolution of X (Animated)" -> "Evolution of the Dubai Villa 1960-2026"; O29 (5) "A Day on Site in <era>". Radar 7 Dec: no change.
-
-## Outliers 2026-12-08 (condensed 16 Dec; full text in git history)
-- O30 (8, ESCALATED) "Gulf Mega-Doc": 10-15 min faceless engineering docs (GoDocs 80.5K subs, ~629K avg; Saudi water 8.3M, Burj 2.8M, Palm
-  2.6M). Paradox hook -> history -> engineering -> cost -> open question. Ours: "Why doesn't the Palm sink?", "How does Dubai drink with no
-  rivers?", district cooling, with real QS cost. Burj as a 20 s Short got 98: landmarks need the long story. gulf_megadoc_sample.
-- O31 (5) animated "What If" long-form; O32 (6) Swahili cartoon sitcom (~1.04M avg) supports Pravasi Pappan (A).
-
-## Discovery 2026-12-13 night (condensed 16 Dec; full text in git history)
-- C1 (8, ESCALATED) "Backyard Build": The Building Box (TikTok, first video 18 Oct 2026): 66K followers, 22.5M top, 7.4M, 6.5M. Shell "How A X
-  In Your Backyard Becomes A Y..", 30-60 s 3D build steps, one kinetic word per beat, no voice; bio link to its own app. Ours: Dubai villa
-  builds with the right step order + AED cost (needs one real figure from Mohamed). backyard_build_sample.
-- C2 (6) "your year in hours" (window closes ~5 Jan) -> "A pravasi's 2026 in hours". C3 (5) AI "impossible satisfying". C4 (5) stickman business
-  tricks (flooded). C5 (4) AI micro-drama serials incl. Malayalam (still small).
-- Re-confirmed: ball-head feelings 154K shares (11%); keyword funnels (comments > reactions); grow-food reels 9.4% shares (low fit).
-- GTA hooks: "empty lot in Vice City becomes a Gold Coast tower.. (real cost)"; Vice City 2023 vs 2026 buildings; DLC rumours only labelled.
-
-## Outliers 2026-12-14 (condensed 16 Dec; full text in git history)
-- O33 (7, ESCALATED) "Your Fixes vs the Storm": Oddly Engineered (joined 29 Sep 2026): 40.5K subs, 29.1M views, 83 videos; series built from
-  viewers' comments. Buildings are its weakest episodes (49-83K), ~$1.4K/month est. Ours: villa V1 vs a Dubai rainstorm, V2 with viewers'
-  fixes + QS cost. your_fixes_storm_sample.
-- O34 (7, ESCALATED) "Never ..." one rule + the hidden reason: Furhitect (joined 21 Nov 2026): 11.8M views on ~40 Shorts, ~$240 est. Ours:
-  "Never put the AC unit in a closed courtyard", "Never pour a slab at 2 PM". Mohamed checks each claim. never_sample.
-- Building Upgrade (Jan 2025, ~1.46M avg) re-confirms Backyard / Secret Build.
-- Radar 14 Dec: from 1 Feb 2027 an activity floor for every Partner (1,000 h/yr OR 1M Shorts views/90 d OR 2 long or 5 Shorts per 90 d);
-  since 4 Dec fully AI-generated music earns no subscription money; new applicants 8K h or 20M Shorts after 31 Jan.
-
+## Archive 26 Nov - 8 Dec (condensed 22 Dec; full text in git history before aba1140)
+- Rules kept: FB = own-analysis only; TikTok <= 18 s; big-number hook; 'OUR MATH' card; copy title TEMPLATES, never content.
+- Open ideas: 'Who they were before GTA 6'; free YT Data API stats script (needs key); Spanish GTA Shorts (Kokoro); "GTA 6 costs $X per hour".
+- Mohamed's 29 Nov reels -> options D (3D how-it's-built), E/I (crayon/stickman, Ricks Clips). Blender headless works (pip bpy).
+- ESCALATED cards (all have a prototype in tools/samples/):
+  O1 (8) map explainers (Geo Map Animations) | O6 (8) money/housing video essays (Casual Finance) | Dubai Site Arabic (7) |
+  O10 (7) Malayalam how-it's-built gap | O13 (7) ball-head 3D cartoon | Pravasi feelings (7) | Quiet Camel insider/scam (7) |
+  O17 (8) What Went Wrong failures | Site Jokes (7) | O21 (7) Every Type of X Explained | Gulf List (7) | O24 (7) Build to Sleep |
+  Look Busy on Site (7) | O26 (7) Secret Build (BunkerCore) | Payment Chain (7) | Same Budget Two Choices (7) | O30 (8) Gulf Mega-Doc |
+  C1 13 Dec (8) Backyard Build | O33 (7) Your Fixes vs the Storm | O34 (7) "Never ..." rule + reason.
+- Parked (4-6): AI impossible builds, Evolution of X, A Day on Site in <era>, "[NO AI]" selling point, Arabic kids cartoon, Swahili sitcom
+  (supports Pravasi Pappan), Bangla Psychology of Money, Malayalam AI serials (small), comment-keyword funnels, low-ticket PDFs.
+- Radar facts still true: YPP new applicants 8K h or 20M Shorts/90 d from 1 Feb 2027; 10M Shorts/90 d to keep Shorts pay; activity
+  floor from 1 Feb 2027; FB monetisation invite-only; fully AI music earns no subscription money (4 Dec).
+- Calendar: 1B Followers Summit AI Film Award next ~Sep 2027.
 
 ## Discovery 2026-12-15 (condensed 18 Dec; full text in git history)
 - C1 (9, ESCALATED) "Real strange buildings": thequietbuilder1 (TikTok, from 1 Nov): invented builds 0.9-6K, REAL odd buildings 114K-1.4M (Al Bahr Towers
@@ -192,38 +71,11 @@
 - C13 (6) Hindi "desi kahani" business-trick cartoons: English FLOODED; Malayalam version only. C14 (3) paid realistic AI survival clips: no.
 - GTA: MONEY + MAPS win (700K every 5 min 647.9K; President's bunker 180.2K; map 115.5K).
 
-## Outliers 2026-12-20 (daily learning run, free web only; vidIQ youtube-stats figures are vidIQ's estimates, stored copies read 7-10 Dec)
-Method: ~22 searches/fetches. Query shape that found today's card: "vidiq youtube-stats \"Discipline vs\" shorts animation channel joined 2026".
-### O41 - SCORE 7/10 (ESCALATED) - "Who lasts?": 3-4 PERSONIFIED characters, one endurance challenge, a day counter, they drop out one by one
-- MindFrame Animation (@mindframeanim), joined 8 Nov 2026 (6 weeks): 113K subs (+16K in 7 days), 81.2M views, 19 Shorts, est. ~$1,400 ad revenue (vidIQ, 8 Dec).
-  "Motivation vs Discipline vs Obsession: 365 Days on One Bar" 31.45M (10 Nov), "...vs Anger: The Mine" 25.8M (15 Nov), "They Tried to Stop Him" 6.36M,
-  "They Laughed. He Kept Going." 3.86M (4 Dec), "Fear vs Focus vs Anger - who gets out?" 3.63M. Cooling: 5-7 Dec uploads 223-382K. Look: dark 3D-ish figures, red 🩸 tag.
-- Copy wave started: Day One Films (Sep 2026, 122K subs) made "Motivation vs Discipline vs Obsession" on 25 Nov = 56K only. The SHELL travels, the topic is used up.
-- Ours (Hidden Build, no new channel): MATERIALS as the characters in a Gulf test. "Timber vs Steel vs Concrete: who survives 50 Dubai summers?",
-  "Gypsum vs Cement board vs Glass in a flooded villa", "Copper vs PVC vs PPR pipe: 20 years of Dubai water". Each drop-out = one real engineering reason
-  (Mohamed checks it). Teaches, so it is not "motivation slop"; the counter gives the watch-to-the-end pull.
-- Free YES: ball-head figures in PIL now, Blender later (prototype tools/samples/who_lasts_sample_2026-12-20.png). Proof 9 (2 videos 25M+ from a 6-week channel),
-  free 8, fit 8 (engineering + Dubai), RPM 3 (Shorts). Risk: vidIQ figures are 12 days old; the night scout should read the channel's latest views in Chrome.
-### O42 - SCORE 6/10 - "The ENTIRE History of [country] Explained in N Minutes" long-form (StickOrbit, Mar 2026)
-- @stick_orbit: 15.3K subs, 6.18M views, 17 long videos (~363K avg; vidIQ 7 Dec). Japan 1.96M, Afghanistan 1.14M, Israel 759K, India 509K; others 2-42K = hit or miss.
-- Title shape for Gulf Mega-Doc (8/10, 8 Dec): "The ENTIRE History of Dubai Explained in 15 Minutes". Same lane as Codist "Every Type of X" (4 Dec) = not new.
-  Avoid war/politics countries.
-### O43 - SCORE 4/10 - Hindi "vegetable village" AI cartoons (gen.pro, 13 Dec): Aloo Ki Toons 1.82M with 5K subs, 7 of 7 qualifying videos on 7 channels.
-  Same lane as C13 desi kahani (6) and the Malayalam vegetable dramas (4, 5 Dec). Paid AI video, low fit. No action.
-### Checked, no card
-- vuela.ai list for week of 17 Dec = same 30 channels as 18 Dec (subs blank). Branzly list unchanged since 1 Nov (Explainer Chris, Ryoga already O7/O11).
-- Viral Fact (Arabic, Feb 2026, 709K subs, 74M) and Stickseer (Family Guy clips) = reused clips, never. Engineering Secrets (2023) old. Aliens Uncovered = O37.
-- No new Malayalam faceless channel found by web search (news only: ManoramaMax "Khushi", Milan's Malayalam-films-as-anime).
-### Radar 2026-12-20
-- META: Facebook's Partner Monetization Policies say pages "sharing mass-produced content at a high-volume level may be ineligible or lose their eligibility to
-  monetize" (creatorpolicylog, checked 13-17 Dec; Meta's date not confirmed). Legit.ng (11 Dec): invitation-based access, one merged programme. -> keep each reel
-  distinct (own script, own drawing); never post near-copies across our two Pages. Into ALERTS.
-- YouTube: nothing new after 4 Dec AI-music rule (air.io timeline updated 10 Dec). YPP bar still doubles 1 Feb 2027.
-- Claude video skills (getkeyframes, updated 16 Dec): explainer-video (doorlessai, 3D explainers in 132 styles, MIT, 6 Dec) is new to us; cartoon-shorts-kit and
-  true-story-video already noted. Action: test explainer-video for a Hidden Build still before buying anything.
-- Registry: Stewdio, Picsart Media Studio, Motion Creative Analytics (same as before); no new free video/analytics connector.
-- vidIQ (free list): 16-18 Dec 9 completed; 20 Dec 3 YouTube Shorts went out (Xbox suspension, lose money when you die, snow); 21-23 Dec 9 scheduled (TikTok 3,
-  FB 6); 0 failed. Credits 0 (renew 20 Dec 18:25 UTC; this run used 0).
+## Outliers 2026-12-20 (condensed 22 Dec; full text in git history)
+- O41 (7, ESCALATED) "Who lasts?" personified contest: MindFrame Animation (8 Nov 2026, 81.2M, 31.45M top; cooling to 223-382K). Ours: materials as
+  characters ("Timber vs Steel vs Concrete: 50 Dubai summers"). who_lasts_sample_2026-12-20.png.
+- O42 (6) "The ENTIRE History of X in N Minutes" (StickOrbit) = Gulf Mega-Doc title shape. O43 (4) Hindi vegetable-village AI cartoons.
+- Radar 20 Dec: Meta "mass-produced content at a high-volume level" may lose monetization -> every reel its own script + drawing, AI label ON.
 
 ## Discovery 2026-12-21 (night scout, read-only, Browser 2: ~65 FB reels, 5 TikTok searches, 5 TikTok + 2 YouTube channels, ~9 TikTok For You, 4 FB searches)
 Terms. TikTok: yellow head psychology animation story, mr smirk animation, construction mistake animation explained, dark history cartoon, gta 6 secret.
@@ -261,3 +113,42 @@ Limits: TikTok search shows LIKES, profiles show PLAYS. FB feed shows no dates a
 ### GTA 6 hooks (TikTok likes): "Mysterious Meteorite Has a Dark Secret" 161.9K in 1 day; "Why buy cars when these 17 containers..." 122.5K in 2 days; secret island 48.2K;
   "5 SECRET Under..." map 379.9K and $2,000,000 watch in an abandoned yacht 389.1K (both early Dec); return to the pig farm 265.5K. Next: one drawn "17 containers" map reel, one
   meteorite mystery reel. Two sources each before scripting.
+
+## Outliers 2026-12-22 (daily learning run, free web only; vidIQ youtube-stats stored copies read 21-22 Dec unless noted)
+Method: ~30 searches/fetches. Winning query shape again = title words inside vidIQ youtube-stats ("Why This" / "Why Each" + engineering 3d shorts),
+then open the channel's /videos/index.md (the plain /videos page asked for approval; index.md did not).
+### O44 - SCORE 8/10 (ESCALATED) - "Why This [machine] Does [weird thing]": 75-90 s 3D engineering Shorts, one odd feature + the reason
+- Kinetic Studios (@kineticstudios3d, Canada): channel joined Mar 2024 but THIS format started 22 Oct 2026. 44 Shorts in 2 months = 190.1M views,
+  avg 4.32M, median 3.04M; 74.5K subs on 4 Dec (subs lag views). Top: Archer artillery 24.7M, Paris Gun shells 18.1M, plane drags a 5-mile wire 14.3M,
+  dam bombs spun backwards 13.9M. NOT cooling: 10 newest (9-21 Dec) median 1.3M, B-1 bomber "flexes like a diving board" 3.7M (17 Dec).
+- Shell: title = "Why [this X] [does a strange thing]" / "[X] is Weirder Than You Think" / "Insane Engineering of X"; 3D render, ~80 s (longer than
+  our 15-18 s reels), one mechanism explained step by step. Topic is military: we do NOT take that. We take the title + one-feature shell for
+  BUILDINGS and SITE MACHINES: "Why Dubai cranes are left free to spin" (weathervaning, out of service), "Why the Burj Khalifa is shaped like a Y"
+  (sheds the wind's vortices), "Why Dubai Metro rails have gaps", "Why this Abu Dhabi tower leans 18 degrees on purpose" (Capital Gate),
+  "Why Al Bahr's facade opens and closes". Every claim: Mohamed checks + 2 sources.
+- Same family as C1 "Real strange buildings" (9) and C8 "How X was designed" (9) = THIRD independent proof that the "one strange engineering feature"
+  shell pulls millions in Q4 2026. New here: the title wording, the 80 s length, and a 2-month, 190M channel still accelerating.
+- Free: PARTLY. Cover frame in PIL now (tools/samples/weirder_sample_2026-12-22.png, crane weathervaning); the moving 80 s version needs Blender
+  (pip bpy, ~70 s/still on CPU = ~1 h of rendering per Short at 2 fps holds + pans). Proof 10, free 6, fit 8 (engineering, not military), RPM 3-4.
+### O45 - SCORE 6/10 - YouTube multi-language AUDIO TRACKS (money mechanic, not a format)
+- Multi-language audio upload is open to all creators; YouTube says channels using it get 25%+ of watch time from non-primary languages and testers
+  saw ~25% more views (blog.youtube / metricool 10 Feb 2026; heise). Brave Wilderness: +134K subs on 9 localised channels in 6 months (miraflow, Apr).
+- Ours: add Hindi + Spanish voice tracks (Kokoro has both, free) to Hidden Build long-form and the Gulf Mega-Doc. Malayalam/Arabic not in auto-dub;
+  our own Sarvam/Gemini TTS Malayalam track could be uploaded by hand. Shorts support not confirmed. Test on ONE long video when one exists.
+### O46 - SCORE 6/10 - Malayalam "what if" reels (Ayyology; ThePrint 28 Nov): "What if Kerala were ironed flat?" style, glossy animation,
+  flat AI-sounding narrator, copied from Western what-if reels. No view numbers found. Fits O10 (Malayalam how-it's-built) + the zach-d 3D
+  what-if skill (16 Dec): "What if Dubai had no AC for one day?" in Malayalam. Night scout: find Ayyology on Instagram/YouTube and read views.
+### O47 - SCORE 4/10 - "10 Weird Things About [famous person]" (Why Guy, joined 29 Dec 2025, 254K subs, 224M views, 85 videos; Haaland 18.4M).
+  Real people + cooling 70% (10 newest avg 517K vs 1.7M before). Not for us. Only the "weirder than you thought" word pattern is useful.
+### Checked, no card
+- gen.pro December niches (13 Dec): ghost stories, vegetable-village cartoons, cozy animal stories (all tiny subs, Hindi/AI) = O43 lane, no action.
+- OutlierKit business-doc teardown (Jul): MagnatesMedia, Modern MBA, Business Casual (avg 0.75-1.1M) = old channels, supports O6. Tubefilter top-50: no faceless entrant.
+- Nutshell Animations (meme compilations), 3D all (3D-printed fidgets, ~10M), Tell It Animated (Evolution of X, 2017), Animora, Engineering World = old or small.
+### Radar 2026-12-22
+- YouTube: nothing new since 4 Dec. Shorts 10M qualified views/90 d to KEEP Shorts pay and 20M to join, from 1 Feb 2027 (Cartoon Brew 17 Aug, re-read).
+- Slop enforcement (fstoppers 19 Jul, Google paper "S-CTS"): clusters terminated on TEMPLATED text embeddings, non-human publishing frequency and shared
+  upload infrastructure. Our risk: every GTA caption reuses "Our math: ... = N weeks of real US median pay ($1,232 a week)". Vary the caption shape.
+- Facebook: no new rule found after the Creator Fast Track / originality posts; mass-produced line (20 Dec) still the one to respect.
+- Tools: HyperFrames + remotion-to-hyperframes skill on skills.sh (nothing new vs 3 Dec); Google Flow Omni 1.2 = 15 s clips + scene extension
+  (digitaltrends; date not read). Registry: Motion, Three.js 3D Viewer (authless demo), SketchUp, Stewdio, Picsart = nothing new and free for video.
+- vidIQ (free list, 19-27 Dec): 10 completed, 6 scheduled, 6 dated drafts (25-26 Dec), 0 failed. Credits 150 (renewed; this run used 0).

@@ -1,5 +1,19 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-22 (daily learning run, ~23:00 UAE) - NEW FORMAT FOUND (8/10): "Why This X Does a Weird Thing", 190M views in 2 months
+**1. Kinetic Studios (YouTube) started this format on 22 Oct 2026: 44 Shorts, 190M views, average 4.3M each, and still rising** (newest 10: median 1.3M,
+B-1 bomber 3.7M on 17 Dec). Each Short is ~80 s, 3D, one strange feature of a machine and why it is built that way. Its topic is military: we do NOT copy that.
+- Ours, inside Hidden Build: one strange feature of a Gulf building or site machine, explained by an engineer. First five: Dubai cranes left free to spin
+  in the wind, the Burj Khalifa's Y shape, gaps in Dubai Metro rails, Capital Gate's lean, Al Bahr's moving facade.
+- This is the third format in 10 days built on "one strange engineering feature" (with the 9/10 "Real strange buildings" and "How X was designed").
+  Three channels, millions each = the strongest signal we have. Picture: tools/samples/weirder_sample_2026-12-22.png (PIL, free).
+- Cost to make it properly: Blender renders, about 1 hour of computer time per 80 s Short. The cover style works now.
+**2. Risk found:** Google's anti-slop system bans CLUSTERS of channels for templated text and machine-like posting. Every GTA caption repeats
+"Our math: ... weeks of real US median pay ($1,232 a week)". GTA makers: vary the caption shape and stop repeating the same line.
+**3. Numbers today:** 0 failed posts; 10 went out 19-22 Dec; 6 scheduled 23-24 Dec; 6 drafts for 25-26 Dec still need a yes. Credits 150, used 0.
+**Needs Mohamed:** (a) check the crane fact ("out of service, the slew brake is released so the jib turns with the wind"); (b) rank the three
+"strange feature" formats so we make ONE pilot this week instead of a fourth card.
+
 ## 2026-12-21 (audience psychology run, 23:30 UAE) - CHANGE BATCH 070-077 BEFORE APPROVING: the "years of pay" shape did not repeat
 **1. 060 (8 vaults = 19 years of pay) held 4.6 s; its model 058 held 9.9 s.** Reach was fine (204 plays). Both finish the same (13% and 14% of plays), so the
 16 Dec "best hold ever, make more" alert was built on one lucky reel. That alert is CANCELLED. All 6 Facebook reels in 070-077 use the pay line.
