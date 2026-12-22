@@ -7,7 +7,7 @@ LINES = [('hook', 'Your best stolen car in GTA 6 can vanish, the moment you relo
  ('danger', 'To keep it, you must register it. And the top one costs a hundred thousand dollars.'),
  ('math', "That's a year and a half of real pay."),
  ('end', "But your first one is free, in Chapter 2. Don't waste it on a cheap car.")]
-SHOTS = {'hook': [('@r', 0)], 'danger': [('@k', 0)], 'math': [('@b', 0)], 'end': [('@g', 0)]}
+SHOTS = {'hook': [('t1', 70.3), ('@r', 0)], 'danger': [('@k', 0)], 'math': [('@b', 0)], 'end': [('@g', 0)]}
 CARDS = {'hook': [{'type': 'text', 's': 'YOUR CAR CAN VANISH', 'y': 400, 'size': 115, 'col': 'y', 'pop': False},
           {'type': 'text', 's': 'GTA 6: NOT REGISTERED = NOT YOURS', 'y': 515, 'size': 60, 'col': 'w', 'pop': False},
           {'type': 'icon', 'name': 'poof', 'y': 860, 's': 1.15, 'at': 1.7}],

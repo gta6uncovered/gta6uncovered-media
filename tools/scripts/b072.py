@@ -6,7 +6,7 @@ TAG = 'REAL COST'
 LINES = [('hook', 'The most expensive thing you can wear in GTA 6? Gold teeth. Twenty two thousand dollars.'),
  ('real', 'In real life, one gold tooth with top diamonds is about twenty two hundred.'),
  ('math', 'Eight of them? Under eighteen thousand. The game charges you more.'),
- ('end', "That's eighteen weeks of real pay. For a smile.")]
+ ('end', "So the real ones are cheaper. Would you pay?")]
 SHOTS = {'hook': [('@k', 0)], 'real': [('@b', 0)], 'math': [('@r', 0)], 'end': [('@g', 0)]}
 CARDS = {'hook': [{'type': 'text', 's': '$22,000', 'y': 410, 'size': 230, 'col': 'g', 'pop': False},
           {'type': 'text', 's': 'GOLD + DIAMOND TEETH (IN GAME)', 'y': 575, 'size': 66, 'col': 'w', 'pop': False},
@@ -17,8 +17,8 @@ CARDS = {'hook': [{'type': 'text', 's': '$22,000', 'y': 410, 'size': 230, 'col':
  'math': [{'type': 'formula', 'q': '8 TEETH', 'r': '$2,235', 'c': '$17,880', 'y': 480, 'step': 0.5},
           {'type': 'text', 's': 'GTA 6 CHARGES $22,000', 'y': 960, 'size': 76, 'col': 'r', 'delay': 1.9},
           {'type': 'icon', 'name': 'grill', 'y': 1180, 's': 0.6, 'delay': 1.9}],
- 'end': [{'type': 'text', 's': '18 WEEKS', 'y': 430, 'size': 220, 'col': 'y'},
-         {'type': 'text', 's': 'OF REAL PAY ($1,232/WEEK)', 'y': 600, 'size': 68, 'col': 'w', 'delay': 0.4},
+ 'end': [{'type': 'text', 's': 'REAL = CHEAPER', 'y': 430, 'size': 130, 'col': 'y'},
+         {'type': 'text', 's': 'WOULD YOU PAY $22,000?', 'y': 600, 'size': 68, 'col': 'w', 'delay': 0.4},
          {'type': 'icon', 'name': 'grill', 'y': 940, 's': 1.1}]}
 IMPACTS = [('hook', 0.3), ('end', 0.15)]
 TICKS = []

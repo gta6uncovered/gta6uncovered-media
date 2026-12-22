@@ -7,7 +7,7 @@ LINES = [('hook', 'The lawyer in GTA 6 charges you seventy five thousand dollars
  ('danger', 'Then he wants another hundred and fifty thousand.'),
  ('real', "In a real criminal case, if you can't pay, the court gives you a lawyer. That rule came from Florida."),
  ('end', "In the game? That's three and a half years of real pay.")]
-SHOTS = {'hook': [('@k', 0)], 'danger': [('@r', 0)], 'real': [('@b', 0)], 'end': [('@g', 0)]}
+SHOTS = {'hook': [('t2', 50.3), ('@k', 0)], 'danger': [('@r', 0)], 'real': [('@b', 0)], 'end': [('@g', 0)]}
 CARDS = {'hook': [{'type': 'text', 's': '$75,000', 'y': 410, 'size': 230, 'col': 'g', 'pop': False},
           {'type': 'text', 's': 'LAWYER BILL (IN GAME)', 'y': 575, 'size': 78, 'col': 'w', 'pop': False},
           {'type': 'icon', 'name': 'gavel', 'y': 930, 's': 1.15}],
