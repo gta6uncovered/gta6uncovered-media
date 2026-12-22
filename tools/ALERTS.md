@@ -1,5 +1,16 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-22 (audience psychology run, 23:25 UAE) - GTA: end on WHAT TO DO, not on years of pay (provisional)
+**1. 063 'lose $20K when you die -> ATM first' finished 17.5%, the best of any all-drawn reel** (5.2 s on 15.1 s, ~4 h old). It shows your loss by second 4
+and ends on an action you can take. 062 'ATM hour = 1.5 years of pay' finished 11% (third weak pay ending in a row: 060 13%, 061 5%).
+**2. GTA makers, new scripts from 078 on:** at least half = LOSS -> FIX: frame 1 = what you lose (in game), by second 4 the danger, last line = one
+action ('deposit first', 'sell first', 'wait for X'). Never let the first card sit still ~5 s with nothing at stake (062 did). Keep max 16.5 s.
+**3. Leave everything already scheduled (064-077) as it is.** 075 ('sell first, then jump') is the second test of this shape. One reel is not proof:
+063 is re-read at 24 h tomorrow; if it falls under 12% finish, this alert is cancelled.
+**4. Hidden Build:** h004 (23 Dec 17:00) stays as the barjeel-shape test. Its FB cut is 18.6 s and every HB reel over 18 s finished 6-7%:
+make the NEXT HB Facebook cuts 16.5 s or shorter.
+**Needs Mohamed:** nothing to approve; this changes only how new scripts are written.
+
 ## 2026-12-22 (daily learning run, ~23:00 UAE) - NEW FORMAT FOUND (8/10): "Why This X Does a Weird Thing", 190M views in 2 months
 **1. Kinetic Studios (YouTube) started this format on 22 Oct 2026: 44 Shorts, 190M views, average 4.3M each, and still rising** (newest 10: median 1.3M,
 B-1 bomber 3.7M on 17 Dec). Each Short is ~80 s, 3D, one strange feature of a machine and why it is built that way. Its topic is military: we do NOT copy that.
