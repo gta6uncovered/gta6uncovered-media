@@ -1,5 +1,16 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+
+## 2026-12-23 (night scout, ~21:45 UAE) - NEW FORMAT FOUND (7/10 x2): spotlight-stickman "Psychology" reels + 9-min "Where did your name come from?"
+**1. Stickman "Psychology" reels under spotlights get 10-15% shares** (Zenith Decodes 191K / 20K shares; Stickman Discovers 270.6K / 40K). Dark stage, two white
+stickmen, one feeling explained. Ours = "Pravasi Psychology" (Gulf expat feelings, English + one Malayalam line). FREE with our stickman code.
+Picture: tools/samples/spotlight_psych_sample_2026-12-23.png. Risk: many copy pages already; newest copies get almost nothing, so only do it with a real expat angle.
+**2. A 9-minute stickman history video on Facebook got 101.7K reactions and 9.3K shares in 3 days** (Zenn, "Where Did Your Last Name Come From?", 19 Dec).
+Ours = "Where did your HOUSE NAME (tharavadu name) come from?" then Gulf family names. Long-form pays more on FB. FREE (PIL + Kokoro).
+Cover: tools/samples/name_origin_longform_sample_2026-12-23.png. Needs 2 sources per fact + Mohamed's check of the Malayalam.
+**3. Warning:** our "Why the Burj Khalifa is shaped like a Y" idea (22 Dec) is already being posted by small Hindi/AI pages this week. Post ours soon or pick a less obvious feature.
+**Needs Mohamed:** (a) is the "house name" history something you can check from Kerala sources/family? (b) which ONE of the two to pilot.
+
 ## 2026-12-22 (audience psychology run, 23:25 UAE) - GTA: end on WHAT TO DO, not on years of pay (provisional)
 **1. 063 'lose $20K when you die -> ATM first' finished 17.5%, the best of any all-drawn reel** (5.2 s on 15.1 s, ~4 h old). It shows your loss by second 4
 and ends on an action you can take. 062 'ATM hour = 1.5 years of pay' finished 11% (third weak pay ending in a row: 060 13%, 061 5%).

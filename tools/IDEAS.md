@@ -152,3 +152,60 @@ then open the channel's /videos/index.md (the plain /videos page asked for appro
 - Tools: HyperFrames + remotion-to-hyperframes skill on skills.sh (nothing new vs 3 Dec); Google Flow Omni 1.2 = 15 s clips + scene extension
   (digitaltrends; date not read). Registry: Motion, Three.js 3D Viewer (authless demo), SketchUp, Stewdio, Picsart = nothing new and free for video.
 - vidIQ (free list, 19-27 Dec): 10 completed, 6 scheduled, 6 dated drafts (25-26 Dec), 0 failed. Credits 150 (renewed; this run used 0).
+
+## Discovery 2026-12-23 (night scout, ~20 min, READ-ONLY, Chrome device 2b9644b4; FB acting as the Hidden Build Page, Malayalam UI)
+Terms used (8): TikTok - "how it's built animation", "cartoon true story", "money explained animation", "malayalam ai video" (4 TikTok searches, no CAPTCHA);
+Facebook video search - "psychology explained stickman", "satisfying build animation", "history explained animation", "Dubai construction explained", "GTA 6".
+Feeds: facebook.com/reel ~28 reels read (caption + reactions/comments/shares). TikTok For You feed NOT read tonight (time spent on search + channel checks).
+Note: TikTok search tiles show LIKES (heart), not plays.
+
+### D1 - SCORE 7/10 (ESCALATED) - "Psychology" stickman under spotlights (dark stage, 2 stickmen, one feeling explained)
+- Proof (FB, read 23 Dec): Zenith Decodes "What Happens If Friendship Survives Everything | Psychology Explained" 191K / 7.7K comments / 20K shares (10.5%);
+  Stickman Discovers (19 Nov, 1:01, comment *SOLUTION* keyword funnel) 270.6K / 40K shares (14.8%); Stickman Wisdom "Why overthinkers notice everything" 77.8K / 10K (12.9%);
+  Minimal Stick 72.6K / 8.7K. Same feed: Mind Secrets friendship quote reel 693K / 65K shares (9.4%).
+- Format: black stage, warm spotlight cones, white stickmen, tiny "PSYCHOLOGY" label + 2-line white/orange headline, glowing thread/heart props, calm AI voice, 30-60 s.
+- WARNING: lane is crowding fast (Stickman Wisdom, Minimal Stick, Pathlight, Stickman Explain, Stickman Digest; newest copies get 4-50 reactions). Proof is the SHARE rate, not volume.
+- Free: YES (PIL/our stickman engine + Kokoro voice). RPM: low-mid (psychology, FB). Fit: "Pravasi Psychology" = feelings of Gulf expats (calls home, going back, friendships
+  that survive 10 years abroad), English + one Malayalam line. Overlaps our 3 Dec "Pravasi feelings" card (ball-head) -> this is the cheaper stickman version.
+- Prototype: tools/samples/spotlight_psych_sample_2026-12-23.png (spotlight_psych_sample.py).
+- Score: proof 9 x free 9 x RPM 4 x fit 7 -> 7.
+
+### D2 - SCORE 7/10 (ESCALATED) - 9-minute Facebook long-form stickman doodle explainer: "Where Did Your Last Name Come From?"
+- Proof: Zenn (FB) 8:54 video, posted 19 Dec: 101.7K reactions / 3.8K comments / 9.3K shares in 3 days. Same page 28 Nov "a king from the year 800 sits in your family tree": 38.9K / 4.7K shares.
+  Copy wave starting (Simply Explained, My Italian Last Name, RootsOnPrint "tell me your last name in the comments" 6.1K) = topic is hot, comment-bait built in.
+- Format: black frame, simple stickman doodle on parchment-coloured scenes, two-colour title, subtitle captions, calm narration. Long-form = FB in-stream ads pay more than reels.
+- Free: YES (PIL frames + Kokoro; ~9 min = many frames but all code). Fit: strong - "Where did your HOUSE NAME (tharavadu name) come from?" for Malayalis, then Gulf family names
+  (Al ..., bin ...). Every claim needs 2 sources; Mohamed checks Malayalam. Same family as Ink Explainer (2 Dec) but with a PERSONAL hook.
+- Prototype: tools/samples/name_origin_longform_sample_2026-12-23.png (16:9 cover).
+- Score: proof 7 x free 8 x RPM 7 x fit 8 -> 7.
+
+### D3 - SCORE 5/10 - AI 3D-cartoon "True Story Of [person]" (Pixar-look AI clips)
+- TikTok: Plip "True Story Of Anthony Broadwater" 795.3K likes (Mar), Hoopssaga dolphins-protect-lifeguard 641.6K (Jul), tempesty hippo Humphrey 449.9K (Sep), Sector Beta 297.6K (9 Nov).
+  Mature lane (months old), needs paid AI video, often real people. Free: NO. Fit low. Skip.
+
+### D4 - SCORE 5/10 - AI-labelled human "chef" persona + cookbook sale (money mechanic)
+- FB Chef Kaito - Japanese Cooking (AI content label): French toast reel 1.6M / 19.2K comments / 167K shares (10.4%); caption "Get my COOKBOOK here".
+  Money = AI persona -> digital product. Free: NO (needs AI human video). Fit low. Logged as a money mechanic only (like Alt Ordo PDF, 6 Dec).
+
+### D5 - SCORE 5/10 - Timely sky-event alert reel
+- FB Curious Orbit "Christmas Supermoon alert!" 220K / 38K shares (17%). Shares come from the date. Free: partly (PIL night-sky card). Fit low; idea: date-driven Dubai alerts
+  (UAE weather/holiday/sky dates) could borrow the share mechanic. No action.
+
+### D6 - SCORE 4/10 - Animal fun-fact talking reel ("If you train a crow you might get rich")
+- FB MellowBert 299K / 12K shares (4%). Niche off-fit. No action.
+
+### Checked, nothing new / lane notes
+- "how it's built animation" (TikTok): all known lanes - VOLTREX 1.8M (Jun), architecturetimmy Atlantis 457K, The Building Box 359-365K, Mildly Elsewhere 325K, 3D SPECTRA
+  "Dubai 300 m tower in the sea" 100K, thequietbuilder1 stairs building 9K (6 d). New small: "how god built it" / TONY ANIMATION animal-anatomy builds (6.1K followers, 15.9K top) = watch only.
+- "money explained animation": saturated; new entrants get 12-400 likes (Two Minds, Stickwise, Kai). Old winners Null Monolith 355K (May), Mr. Freeman 577K.
+- "malayalam ai video" (TikTok): tiny (TikTok is banned in India). Malayalam AI must stay on FB/YouTube.
+- FB "satisfying build animation": Build Creep tin-can-to-car 21.2K / 1.6K shares (7.5%, 15 Dec) - small. 
+- FB "Dubai construction explained": COPIES OF OUR O44 IDEA ALREADY LIVE - Techverse Singh (Hindi) "Why Burj Khalifa doesn't fall in storms - Y shape" (1 day), Engineering Marvels "Why Palm Island
+  doesn't wash away" (15 Dec, AI), Dubai Explained page (1 day). All tiny so far, but the Burj Y-shape topic is being taken: publish ours soon or pick a less obvious feature.
+- Same Pay Stickman (FB) "Same morning, different habits" 8.4K / 724 shares (8.6%) = our 8 Dec "Same Budget, Two Choices" lane, small.
+- Feed: mostly quote/blessing reels (Anything goes On 73.8K / 8.3K shares; Wanderful in Nature 126K / 14K and 64.5K / 10K) = faith/quote lane, off-fit.
+
+### GTA 6 hooks (separate list)
+- FB "GTA 6" search was low-signal again (Spanish page Miletto GTA 6, 1 reaction each): "GTA 6: the giant KRAKEN living under the sea (Leviathan)", "GTA 6 mentions Franklin, Michael and Trevor
+  (secret podcast)", "Will GTA 6 be Game of the Year?". Rumour hooks only: use as "what's REAL vs rumour" angle, never state as fact.
+- Found in Dubai search: MegaBuild Motion used a "GTA 6 (Grand Theft Auto Six Song)" track on a Burj build reel = GTA-themed audio is being used as a trend sound on non-GTA reels.
