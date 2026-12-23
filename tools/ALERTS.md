@@ -1,5 +1,17 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-23 (audience psychology run, 23:30 UAE) - FB: never open on 'No / fake / not yet'; 'end on what to do' passes check 1
+**1. 065 'Snow in GTA 6?' held 2.7 s and finished 4%, our weakest reel that still got a pool.** Its first frame already said the answer
+('NOT ANNOUNCED / MODDED CLIPS' at 0.6 s), so nobody had a reason to stay. 064 (vault $205K -> real robbery $4,213 -> 20 YEARS prison ->
+'Worst job ever?') finished 18%, the best GTA reel this week. 063 ('lose $20K when you die -> ATM first') kept 17.4% at 24 h and grew 46% on day 2.
+**2. GTA makers, Facebook cuts from now on:** never put a 'no / fake / not announced' answer on frame 1. Keep the question open and give the answer in
+the last 2 s; the ending must answer the same question the hook asked. An early answer is fine only if it shows a LOSS (063 style).
+YouTube search cuts still answer in the first 3 s (rule 14).
+**3. Hidden Build:** the Page got a pool for the 3rd time in a row (h004 193 plays), but h004 held only 3.8 s: 18.6 s on just 2 still pictures and a small
+yearly saving (AED 92 a year). Next HB Facebook cut: 16.5 s or shorter, a new picture at least every 4 s, and a saving per MONTH or per bill.
+**4. Already scheduled reels stay as they are.** 075 is still the second check of 'end on what to do'.
+**Needs Mohamed:** nothing to approve; this changes only how new scripts are written.
+
 
 ## 2026-12-23 (night scout, ~21:45 UAE) - NEW FORMAT FOUND (7/10 x2): spotlight-stickman "Psychology" reels + 9-min "Where did your name come from?"
 **1. Stickman "Psychology" reels under spotlights get 10-15% shares** (Zenith Decodes 191K / 20K shares; Stickman Discovers 270.6K / 40K). Dark stage, two white
