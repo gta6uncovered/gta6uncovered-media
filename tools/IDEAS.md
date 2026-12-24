@@ -114,44 +114,12 @@ Limits: TikTok search shows LIKES, profiles show PLAYS. FB feed shows no dates a
   "5 SECRET Under..." map 379.9K and $2,000,000 watch in an abandoned yacht 389.1K (both early Dec); return to the pig farm 265.5K. Next: one drawn "17 containers" map reel, one
   meteorite mystery reel. Two sources each before scripting.
 
-## Outliers 2026-12-22 (daily learning run, free web only; vidIQ youtube-stats stored copies read 21-22 Dec unless noted)
-Method: ~30 searches/fetches. Winning query shape again = title words inside vidIQ youtube-stats ("Why This" / "Why Each" + engineering 3d shorts),
-then open the channel's /videos/index.md (the plain /videos page asked for approval; index.md did not).
-### O44 - SCORE 8/10 (ESCALATED) - "Why This [machine] Does [weird thing]": 75-90 s 3D engineering Shorts, one odd feature + the reason
-- Kinetic Studios (@kineticstudios3d, Canada): channel joined Mar 2024 but THIS format started 22 Oct 2026. 44 Shorts in 2 months = 190.1M views,
-  avg 4.32M, median 3.04M; 74.5K subs on 4 Dec (subs lag views). Top: Archer artillery 24.7M, Paris Gun shells 18.1M, plane drags a 5-mile wire 14.3M,
-  dam bombs spun backwards 13.9M. NOT cooling: 10 newest (9-21 Dec) median 1.3M, B-1 bomber "flexes like a diving board" 3.7M (17 Dec).
-- Shell: title = "Why [this X] [does a strange thing]" / "[X] is Weirder Than You Think" / "Insane Engineering of X"; 3D render, ~80 s (longer than
-  our 15-18 s reels), one mechanism explained step by step. Topic is military: we do NOT take that. We take the title + one-feature shell for
-  BUILDINGS and SITE MACHINES: "Why Dubai cranes are left free to spin" (weathervaning, out of service), "Why the Burj Khalifa is shaped like a Y"
-  (sheds the wind's vortices), "Why Dubai Metro rails have gaps", "Why this Abu Dhabi tower leans 18 degrees on purpose" (Capital Gate),
-  "Why Al Bahr's facade opens and closes". Every claim: Mohamed checks + 2 sources.
-- Same family as C1 "Real strange buildings" (9) and C8 "How X was designed" (9) = THIRD independent proof that the "one strange engineering feature"
-  shell pulls millions in Q4 2026. New here: the title wording, the 80 s length, and a 2-month, 190M channel still accelerating.
-- Free: PARTLY. Cover frame in PIL now (tools/samples/weirder_sample_2026-12-22.png, crane weathervaning); the moving 80 s version needs Blender
-  (pip bpy, ~70 s/still on CPU = ~1 h of rendering per Short at 2 fps holds + pans). Proof 10, free 6, fit 8 (engineering, not military), RPM 3-4.
-### O45 - SCORE 6/10 - YouTube multi-language AUDIO TRACKS (money mechanic, not a format)
-- Multi-language audio upload is open to all creators; YouTube says channels using it get 25%+ of watch time from non-primary languages and testers
-  saw ~25% more views (blog.youtube / metricool 10 Feb 2026; heise). Brave Wilderness: +134K subs on 9 localised channels in 6 months (miraflow, Apr).
-- Ours: add Hindi + Spanish voice tracks (Kokoro has both, free) to Hidden Build long-form and the Gulf Mega-Doc. Malayalam/Arabic not in auto-dub;
-  our own Sarvam/Gemini TTS Malayalam track could be uploaded by hand. Shorts support not confirmed. Test on ONE long video when one exists.
-### O46 - SCORE 6/10 - Malayalam "what if" reels (Ayyology; ThePrint 28 Nov): "What if Kerala were ironed flat?" style, glossy animation,
-  flat AI-sounding narrator, copied from Western what-if reels. No view numbers found. Fits O10 (Malayalam how-it's-built) + the zach-d 3D
-  what-if skill (16 Dec): "What if Dubai had no AC for one day?" in Malayalam. Night scout: find Ayyology on Instagram/YouTube and read views.
-### O47 - SCORE 4/10 - "10 Weird Things About [famous person]" (Why Guy, joined 29 Dec 2025, 254K subs, 224M views, 85 videos; Haaland 18.4M).
-  Real people + cooling 70% (10 newest avg 517K vs 1.7M before). Not for us. Only the "weirder than you thought" word pattern is useful.
-### Checked, no card
-- gen.pro December niches (13 Dec): ghost stories, vegetable-village cartoons, cozy animal stories (all tiny subs, Hindi/AI) = O43 lane, no action.
-- OutlierKit business-doc teardown (Jul): MagnatesMedia, Modern MBA, Business Casual (avg 0.75-1.1M) = old channels, supports O6. Tubefilter top-50: no faceless entrant.
-- Nutshell Animations (meme compilations), 3D all (3D-printed fidgets, ~10M), Tell It Animated (Evolution of X, 2017), Animora, Engineering World = old or small.
-### Radar 2026-12-22
-- YouTube: nothing new since 4 Dec. Shorts 10M qualified views/90 d to KEEP Shorts pay and 20M to join, from 1 Feb 2027 (Cartoon Brew 17 Aug, re-read).
-- Slop enforcement (fstoppers 19 Jul, Google paper "S-CTS"): clusters terminated on TEMPLATED text embeddings, non-human publishing frequency and shared
-  upload infrastructure. Our risk: every GTA caption reuses "Our math: ... = N weeks of real US median pay ($1,232 a week)". Vary the caption shape.
-- Facebook: no new rule found after the Creator Fast Track / originality posts; mass-produced line (20 Dec) still the one to respect.
-- Tools: HyperFrames + remotion-to-hyperframes skill on skills.sh (nothing new vs 3 Dec); Google Flow Omni 1.2 = 15 s clips + scene extension
-  (digitaltrends; date not read). Registry: Motion, Three.js 3D Viewer (authless demo), SketchUp, Stewdio, Picsart = nothing new and free for video.
-- vidIQ (free list, 19-27 Dec): 10 completed, 6 scheduled, 6 dated drafts (25-26 Dec), 0 failed. Credits 150 (renewed; this run used 0).
+## Outliers 2026-12-22 (condensed 24 Dec; full text in git history)
+- O44 (8, ESCALATED) "Why This [machine] Does [weird thing]": Kinetic Studios (format since 22 Oct, 44 Shorts, 190.1M, newest median 1.3M). Ours = buildings/site
+  machines: "Why Dubai cranes are left free to spin", Capital Gate lean, Al Bahr facade. weirder_sample_2026-12-22.png. Burj Y-shape already copied by small pages (23 Dec).
+- O45 (6) YouTube multi-language audio tracks (25%+ watch time from other languages): add Hindi + Spanish Kokoro tracks to the first HB long video.
+- O46 (6) Malayalam "what if" reels (Ayyology, no numbers yet). O47 (4) "10 Weird Things About [person]" (Why Guy, cooling 70%).
+- Radar 22 Dec: Shorts 10M/90 d to keep pay, 20M to join from 1 Feb 2027; slop clusters on TEMPLATED captions -> vary caption shape.
 
 ## Discovery 2026-12-23 (night scout, ~20 min, READ-ONLY, Chrome device 2b9644b4; FB acting as the Hidden Build Page, Malayalam UI)
 Terms used (8): TikTok - "how it's built animation", "cartoon true story", "money explained animation", "malayalam ai video" (4 TikTok searches, no CAPTCHA);
@@ -209,3 +177,40 @@ Note: TikTok search tiles show LIKES (heart), not plays.
 - FB "GTA 6" search was low-signal again (Spanish page Miletto GTA 6, 1 reaction each): "GTA 6: the giant KRAKEN living under the sea (Leviathan)", "GTA 6 mentions Franklin, Michael and Trevor
   (secret podcast)", "Will GTA 6 be Game of the Year?". Rumour hooks only: use as "what's REAL vs rumour" angle, never state as fact.
 - Found in Dubai search: MegaBuild Motion used a "GTA 6 (Grand Theft Auto Six Song)" track on a Burj build reel = GTA-themed audio is being used as a trend sound on non-GTA reels.
+
+## Outliers 2026-12-24 (daily learning run, free web only, ~20 searches/fetches; YouTube watch pages rate-limited twice, not read)
+Method: vuela.ai weekly list (week of 21 Dec) -> postigniter channel page; vidIQ youtube-stats title-shell searches ("What Happens If", "Genius", "What's Inside",
+"But It Gets", "Dubai explained"); OutlierKit channel pages; aituber case study.
+### O48 - SCORE 6/10 - Cozy "village life" Ghibli-look AI Shorts (Cozy Village Tales, @cozyvillagetales90)
+- Since Aug 2026 (4 months): 417K subs (+2.7% in 7 d), 217.8M views, 36 videos = ~6M per video. Titles: "90s Indian Village Life - Fresh Grape Harvest",
+  "Cozy Rainy Day & Homemade Chicken & Rice", "A Terrible Storm Hit Their Little Okra Farm". ~2.3 uploads/week, last upload 31 days ago, recent views falling.
+- Format: painted village family, cooking/farming/rain, ASMR sound, no voice, #ghiblistyle. Not in any of our logs before today (O43 = tiny Hindi copies only).
+- Ours?: "90s KERALA village life" nostalgia for Gulf Malayalis (monsoon, tharavadu, toddy shop, first Gulf letter) = strong emotional fit, no language barrier (no voice).
+- Free: NO for motion (needs AI image-to-video; Google Vids Omni 1.2 Flash = only 3 x 15 s free a month). "Ghibli style" = copied-style + mass-produced risk;
+  Shorts RPM very low ($0.05-0.25). Proof 10 x free 3 x RPM 3 x fit 7 -> 6. Not escalated. Watch: if FB Pravasi Pappan is chosen, this is its B-roll mood.
+### O49 - SCORE 6/10 - "What If You Had Every [group]'s Best [power]?" long-form what-ifs (IF Animations, @ifanimationverse, Turkey)
+- Old channel (2020), 7.35K subs, but the format started 24 Nov 2026: "Every Animal's Best Superpower" 1.16M, "Evolved 10,000 Years Every Time You Slept" 861K,
+  "Body Adapted to Everything" 344K, "Every Prehistoric Creature's Best Superpower" 341K, all inside 4 weeks = views 100x subs.
+- Same lane as zach-d-films 3D what-if (Mohamed 16 Dec) and Helix2 skeleton "What If You Were Raised By X?" (238K subs, 119M, 54 Shorts, vendor case study May 2026).
+- Ours: "What if you lived in Dubai with no AC for 30 days?" / "What if every Dubai tower lost power at once?" (engineering consequences, Mohamed checks).
+  Free: PARTLY (PIL/Blender stills + Kokoro, many scenes). Proof 7 x free 6 x RPM 6 x fit 6 -> 6.
+### O50 - SCORE 6/10 - "Decoder" Shorts: "[X] colours/types explained: what each one MEANS" (Inside Machines-TK, joined 27 Aug 2026)
+- 15.2K subs, 17.4M views in ~4 months; 3D cutaway car/bike Shorts. Pure "how X works" uploads get 1.5K-15K; the two DIAGNOSIS titles won:
+  "Exhaust Smoke Colors Explained: What Black, Blue, White & Gray Smoke Mean" 762.6K, "Best Chain Sprocket Size for Your Bike?" 744.9K (read 9 Dec).
+- Lesson: the viewer's OWN problem ("what does MY smoke mean?") beats curiosity, same as our only YouTube winner (GTA "mission stuck? FIX", 378 vs 1-56).
+- Ours (Hidden Build, YouTube search Shorts): "Wall cracks explained: what hairline, diagonal, stair-step and horizontal cracks mean" (crack-width bands per
+  BRE Digest 251: Mohamed checks), "AC water dripping: what clear/brown/rusty water means", "Hollow tile sound: what it means". Free YES (PIL 4-panel grid).
+  Overlaps C15 (civilstudyline wall cracks 2.9M) and O21 (Every Type of X) -> not a new lane, a new TITLE shell. Proof 6 x free 9 x RPM 5 x fit 9 -> 6.
+### Checked, no card
+- vuela 21 Dec list: BeHealthy New (7 mo, 120.8M peak, health AI), AI baby / AI cat / AI fruit ASMR / Desi skits = known AI-slop lanes, off-fit.
+- Explainer 103% "How Every [famous group] Died" (0.9 yr, avg 173.7K, one 1.6M hit) = real people + morbid, no. The Paint Explainer (3.3 yrs, avg 1.9M,
+  "Every Level of Hell Explained in 12 Minutes") = old; supports O21. Explains 101 money essays (2024, stopped Jan 2026) = supports O6.
+- Rohit Milan (Kerala) anime remakes of Malayalam film scenes (Instagram, Jul) = copyrighted films, no. Engineering Secrets (2023, inactive), 3D Maker Noob = old.
+### Radar 2026-12-24 (last 7 days)
+- YouTube: no new rule since 10 Dec (AIR timeline): accept new YPP terms by 31 Jan 2027; 1 Feb 2027 = 8K h or 20M Shorts/90 d to join, 10M/90 d to keep Shorts pay,
+  activity minimum. Facebook: nothing new after Creator Fast Track (Mar) / originality posts; mass-produced line (20 Dec) still the one to respect.
+- Free AI video: Google Vids on Omni 1.2 Flash (blog.google 5 Nov): 3 free 15 s clips a month for any Google account, reference images for consistent
+  characters = enough for ONE test clip, not a series. vidIQ generate_video now lists Gemini Omni Flash / Veo 3.1 / Kling 4.5 = paid credits, not for us (0-credit rule).
+- Claude video skills: HyperFrames (heygen) skill pages multiplying (claudemarketplaces, mcpmarket, skills.sh) - nothing new vs 3 Dec. Registry (video generation,
+  animation, analytics): Stewdio, Picsart Media Studio, Motion Creative Analytics = nothing new and free.
+- vidIQ free list (20-31 Dec): 19 completed, 9 scheduled, 6 dated drafts, 0 failed. Credits 170 (150 renewable + 20 add-on); this run used 0.
