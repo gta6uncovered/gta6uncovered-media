@@ -13,7 +13,7 @@ credits 170 (this run 0) | 3 outlier cards (6, 6, 6), none escalated | found bef
 ## Stop doing
 - Answering the hook on frame 1 in FB reels (065 "NOT ANNOUNCED" at 0.6 s = 2.7 s hold). Keep the question open, answer in the last 2 s.
 - HB FB cuts over 16.5 s or on 2 still pictures (h004 18.6 s, 6%). New picture every <= 4 s.
-- Reading the vuela weekly list only for its labelled niches: its #1 "Other" channel (Cozy Village Tales, 200M) was never opened. Open the top 3 every week.
+- Reading the vuela weekly list only by its niche labels: its #1 "Other" channel (Cozy Village Tales, 200M+) entered our logs only today. Open the top 3 every week.
 - Scouting new "strange engineering feature" cards. Three 8-9/10 proofs exist; the bottleneck is ONE pilot, not a fourth card.
 
 ## Test next
@@ -29,8 +29,8 @@ credits 170 (this run 0) | 3 outlier cards (6, 6, 6), none escalated | found bef
 - OPPORTUNITY: practical Gulf-home diagnosis Shorts (cracks, AC drips, hollow tiles) = Mohamed's real expertise + proven YouTube search intent.
 
 ## Owner's critique (24 Dec)
-- Did we find anything before Mohamed today? YES, but small: Cozy Village Tales (4 months, 217.8M) was in the vuela list we read on 18 Dec and we never
-  opened it - a near-miss caused by trusting a list's niche labels. No new link from Mohamed to check; his 16 Dec what-if lane re-surfaced (now covered).
+- Did we find anything before Mohamed today? YES, but small: Cozy Village Tales (4 months, 217.8M) is #1 on the vuela list we have used since 18 Dec,
+  yet it entered our logs only today (we read that list by its niche labels; not checked if it was listed earlier). No new link from Mohamed to check; his 16 Dec what-if lane re-surfaced (now covered).
 - Honest score: no card reached 7 today. Better to report a quiet day than to inflate a 6 into an alert.
 - YouTube watch pages were rate-limited twice (one Claude-3D-shorts case-study video unread). Nothing published, edited or deleted. No one messaged. 0 credits.
 
