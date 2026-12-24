@@ -68,3 +68,4 @@
 - 22 Dec: vidIQ free = 1 YouTube channel (GTA), so HB connected to Windsor youtube (account 248097). lf002 uploaded via Windsor youtube_upload_video from vidIQ storage URL: video Av2BvzXRJr8, private, publish_at 2026-12-27T15:00Z, category 27; AI altered-content YES set in Studio. Use Windsor for future HB long videos (100 MB max, no 3/day vidIQ limit).
 - 23 Dec: AI label ON for GTA 064 (reel 1539659968100041) + 065 (reel 1174151801996532), verified 'AI ഉള്ളടക്കം'; Boost off; FB switched back to Hidden Build. Note: '...' button sits at (752,626) when viewport is 674 px tall, (768,682) at 730 px.
 - 24 Dec: GTA YT Studio read (rule 14 re-judge): only 'mission stuck FIX' wins (378); Xbox 30, die 8, snow 3. Prefer 'X stuck? FIX' titles for YT/TT.
+- 24 Dec: AI label ON for GTA 066 (reel 1813539353036193) + 067 (reel 3682877175209543), verified 'AI ഉള്ളടക്കം'; Boost off; FB back on Hidden Build.
