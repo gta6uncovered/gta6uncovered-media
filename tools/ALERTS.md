@@ -1,5 +1,15 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-24 (audience psychology run, 23:30 UAE) - GTA FB: never END on weeks/years of pay
+**1. 067 'derby win = 5 weeks of pay' held 2.7 s and finished 3.6%**, the 4th weak pay ending in a row (060 13%, 061 5%, 062 11%).
+Loss/consequence endings finish 17% (063 'ATM first', 064 '20 years prison'). 066 '+40%, but you can never take it out' got the week's
+biggest pool (259) and finished 11%.
+**2. GTA makers, new scripts:** the last line is never 'X weeks/years of real pay'. Pay may be a middle beat only; end on a loss, a real
+consequence or one action the viewer can take. Frame 1 = the object + its number (067 showed only '$6,300', the derby came at beat 2).
+A 'catch' at beat 2 (066) is good for reach - keep it, then end on the fix.
+**3. Already-made reels stay as they are** (073 ends on pay; it is inside the footage test, so it is not changed).
+**Needs Mohamed:** nothing to approve; this changes only how new scripts are written.
+
 ## 2026-12-23 (audience psychology run, 23:30 UAE) - FB: never open on 'No / fake / not yet'; 'end on what to do' passes check 1
 **1. 065 'Snow in GTA 6?' held 2.7 s and finished 4%, our weakest reel that still got a pool.** Its first frame already said the answer
 ('NOT ANNOUNCED / MODDED CLIPS' at 0.6 s), so nobody had a reason to stay. 064 (vault $205K -> real robbery $4,213 -> 20 YEARS prison ->
