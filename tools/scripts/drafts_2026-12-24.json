@@ -1,0 +1,13 @@
+{
+ "batch": "Thursday run 24 Dec 2026 (slots Mon 28 - Tue 29 Dec; Sat 26 / Sun 27 already full with 073-077)",
+ "status": "DRAFTS, NOT PUBLISHED. Waiting for approval in the main chat.",
+ "note": "0 vidIQ credits. All drawn, 0% trailer. TikTok = runbook standing choices (public, comments on, music confirmed, AI label). YouTube = private + publishAt (YouTube makes it public at that time); containsSyntheticMedia NOT set (drawn cards, no AI images; rule 20 Dec). FB AI label by hand after posting. Next run (Mon 28 Dec) starts Wed 30 Dec.",
+ "drafts": [
+  {"video": "078-cops-remember-car-respray.mp4", "uploadId": "f616cce1-8072-4938-b3f4-50ddf6c94392", "postId": "c3796b03-afaf-43d0-8f23-eaed03b31704", "revision": "c77fcaa7", "slot_utc": "2026-12-28T09:00:00Z", "slot_uae": "Mon 28 Dec 1:00 PM", "publicationIds": {"fb": "1db33c2c-8a29-4498-ac7d-8ad208239e78"}},
+  {"video": "079-busted-vs-real-florida-felony.mp4", "uploadId": "69dce12a-0e41-457b-bba6-67273f9493db", "postId": "caebb0df-80d6-4168-8ba7-ae103777f1b7", "revision": "969dea2d", "slot_utc": "2026-12-28T15:00:00Z", "slot_uae": "Mon 28 Dec 7:00 PM", "publicationIds": {"fb": "0f7cb926-d4ff-4051-8777-d0630b56db2b"}},
+  {"video": "083-cops-keep-finding-you-heat-fix.mp4", "uploadId": "126f334e-2b87-4807-9085-c3ba29744be0", "postId": "df25433d-0a64-4d97-a90f-18799aff42bc", "revision": "7f824368-f173750d", "slot_utc": "2026-12-28T15:00:00Z", "slot_uae": "Mon 28 Dec 7:00 PM", "publicationIds": {"yt": "14187af3-fc4c-483c-9f3b-54bc85dea11b", "tt": "49138f67-6cca-4016-ad17-66cfa23091f6"}},
+  {"video": "081-free-repair-save-reload.mp4", "uploadId": "2cb705dc-8fc5-42ff-a3b1-ca6c01d0c65c", "postId": "af08950a-6974-4401-9c04-8f7b39b3f512", "revision": "610df702", "slot_utc": "2026-12-29T09:00:00Z", "slot_uae": "Tue 29 Dec 1:00 PM", "publicationIds": {"fb": "5413d225-9d75-4eb9-af53-a0a0812ce31e"}},
+  {"video": "080-register-cheap-car-loss.mp4", "uploadId": "39d069e7-75b8-45f0-afe6-2b8a6d44d2b8", "postId": "17725ccf-af24-4b97-886c-1b921e051376", "revision": "eec0fbe5", "slot_utc": "2026-12-29T15:00:00Z", "slot_uae": "Tue 29 Dec 7:00 PM", "publicationIds": {"fb": "a0ade507-6af7-4fa0-ba80-6cd411e5ea0d"}},
+  {"video": "082-practice-on-the-safe-fix.mp4", "uploadId": "b0f4649e-aae0-4fc7-aa36-a74f97e3e884", "postId": "6965de1e-15ee-4992-bfdb-f90c118723bf", "revision": "4db8bb44-64705121", "slot_utc": "2026-12-29T15:00:00Z", "slot_uae": "Tue 29 Dec 7:00 PM", "publicationIds": {"yt": "b72a86e3-afe4-44e0-bb29-bf73357e6a5c", "tt": "c97a7b3d-243b-44dc-b523-c7d748e41560"}}
+ ]
+}
