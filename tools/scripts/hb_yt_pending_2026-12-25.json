@@ -1,0 +1,5 @@
+{"note":"Windsor free = 1 YouTube upload/day (resets 08:00 UTC). b014 uploaded 25 Dec (MefdQHY4_XI, publish 2026-12-29T05:00Z). Upload one per day via Windsor youtube_upload_video account 248097, private + publish_at, category 27, made_for_kids false; title/desc from hiddenbuild/out/<id>.md. After processing set Studio altered content: d007/h007 YES, b015 NO.",
+"pending":[
+{"id":"d007","upload_on":"2026-12-26","publish_at":"2026-12-29T13:00:00Z","vidiq_uploadId":"81bae741-edcc-4634-bec1-6294bfdd71aa","altered":"YES"},
+{"id":"b015","upload_on":"2026-12-27","publish_at":"2026-12-30T05:00:00Z","vidiq_uploadId":"57baf21e-76ef-48a3-8e38-04cc1543bd8b","altered":"NO"},
+{"id":"h007","upload_on":"2026-12-28","publish_at":"2026-12-30T13:00:00Z","vidiq_uploadId":"23de27f6-dfa5-4444-ba3d-3977093c91f2","altered":"YES"}]}
