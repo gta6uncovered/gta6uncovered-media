@@ -1,5 +1,16 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+
+## 2026-12-25 (night scout, ~21:45 UAE) - NEW FORMAT FOUND (7/10): money "conveyor" reels still exploding - do the CONSTRUCTION payment chain
+**1. A sepia office reel where cash rides a conveyor belt down from "Business" to "Job" got 1.7M reactions and 132K shares** (FB Redmagic Ln, read 25 Dec).
+The same night, stickman money comparisons kept winning: Rise With Stickman "both save vs one spends" 175.8K in 5 days; Money Tales "poor vs rich after payday" 89.5K with 15.6% shares.
+This is the lane of our 7 Dec "Payment Chain" and 8 Dec "Same Budget, Two Choices" cards, 3 weeks later and still growing.
+**2. Ours:** "Where your AED 100 goes" - Client -> Main contractor -> Subcontractor -> You (site), the bundle shrinks at every desk. FREE with PIL.
+Picture: tools/samples/sepia_conveyor_sample_2026-12-25.png. All numbers are placeholders: Mohamed sets the real split.
+**3. Also seen:** "3D explainer" page now posts the Palm sand + Burj Y-shape topics (1-2 reactions so far) - pick less obvious Dubai features.
+GTA 6 TikTok: "How to rob [banks/stores] in GTA 6" series 258.6K in 6 days; "best loot spot you don't know" 132.7K in 14 h.
+**Needs Mohamed:** yes/no on making the construction payment-chain reel, and the real percentages for each level.
+
 ## 2026-12-24 (audience psychology run, 23:30 UAE) - GTA FB: never END on weeks/years of pay
 **1. 067 'derby win = 5 weeks of pay' held 2.7 s and finished 3.6%**, the 4th weak pay ending in a row (060 13%, 061 5%, 062 11%).
 Loss/consequence endings finish 17% (063 'ATM first', 064 '20 years prison'). 066 '+40%, but you can never take it out' got the week's

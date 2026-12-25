@@ -214,3 +214,58 @@ Method: vuela.ai weekly list (week of 21 Dec) -> postigniter channel page; vidIQ
 - Claude video skills: HyperFrames (heygen) skill pages multiplying (claudemarketplaces, mcpmarket, skills.sh) - nothing new vs 3 Dec. Registry (video generation,
   animation, analytics): Stewdio, Picsart Media Studio, Motion Creative Analytics = nothing new and free.
 - vidIQ free list (20-31 Dec): 19 completed, 9 scheduled, 6 dated drafts, 0 failed. Credits 170 (150 renewable + 20 add-on); this run used 0.
+
+## Discovery 2026-12-25 (night scout, ~20 min, READ-ONLY, Chrome device 2b9644b4; FB acting as the Hidden Build Page, Malayalam UI)
+Terms used (9): TikTok - "how it works animation", "business story animation", "crayon animation story", "gta 6" (4 TikTok searches, no CAPTCHA);
+Facebook video search - "construction explained animation", "stickman explained", "Dubai explained animation", "money explained", "history explained animation".
+Feeds: facebook.com/reel ~30 reels read (caption + reactions/comments/shares); TikTok For You ~18 videos (low-signal: luxury, cooking, ads, one of our own GTA posts).
+Channels opened: @accidental.engineer, @8bit_science (TikTok).
+
+### D1 - SCORE 7/10 (ESCALATED, re-confirms 7 Dec "Payment Chain" + 8 Dec "Same Budget, Two Choices") - money "who gets what" comparison reels, NEW sepia office-conveyor look
+- Proof (read 25 Dec): FB Redmagic Ln sepia AI-3D "Business / Job" tiered office with a cash conveyor belt: 1.7M reactions / 13.9K comments / 132K shares (7.8%), Reels feed.
+  FB stickman money comparisons, same night: Rise With Stickman "They Both Save Vs One Saves, One Spend" 175.8K / 9.9K shares in 5 days (20 Dec);
+  Money Tales "Poor vs rich after payday" 89.5K / 14K shares (15.6%, 13 Dec); Stick Man "He paid people to lie down in the mud so his shoes stayed clean" 377.7K (15 Dec);
+  Stickman X Flect "FLECT laughed at STICK for solar panels... karma" 682.6K (18 Nov). TikTok "business story animation": saturated, old winners only (DeepTold 584K Mar, Delta Finance 126K Nov).
+- Format: one money idea shown as a machine or two paths; 15-30 s; no voice or calm AI voice; one-word labels ("Business", "Job"); sad/emotional music.
+- Free: YES (PIL; sepia look = flat shapes + grain + vignette). RPM: mid (money/finance on FB). Fit: strong - the CONSTRUCTION payment chain
+  (Client -> Main contractor -> Subcontractor -> Site worker; where AED 100 goes; retention, margin, deductions) is Mohamed's QS job. Lane still exploding 3 weeks after our cards.
+- Prototype: tools/samples/sepia_conveyor_sample_2026-12-25.png (sepia_conveyor_sample.py). All figures are placeholders for Mohamed.
+- Score: proof 10 x free 8 x RPM 5 x fit 8 -> 7.
+
+### D2 - SCORE 6/10 - "How [ordinary thing] Becomes [crazy thing]" 3D AI builds (Accidental Engineer, TikTok @accidental.engineer) - NEW CHANNEL, known lane
+- 11.5K followers, 1.7M likes; posting since ~mid-Nov 2026, almost daily. "How Your Car Becomes a Tornado-Proof Truck" 2.8M plays (17 Nov, 231.5K likes), 27 Nov 483.5K,
+  "Treadmill makes your house zombie proof" 180.4K (4 Dec), "Border through your living room" 168.6K (6 Dec); latest (14-19 Dec) only 6.5K-40K = cooling. Bio: "Start dumb, break it, fix it".
+- Same lane as Hidden Home / Mildly Elsewhere / Hidden By Design (Hidden By Design "Where does the water go when your street floods?" 497.4K, 26 Oct). Our Hidden Build lane already covers it.
+- Free: PARTLY. Proof 7 x free 5 x RPM 5 x fit 7 -> 6. Not escalated.
+
+### D3 - SCORE 6/10 - Year-end nostalgia text reels (date-driven shares)
+- FB Anything goes On "This year is almost over" 65.1K / 18K shares (27.6%); Joey Kidney "christmas doesn't feel like christmas" 139K / 19K shares (13.7%).
+- Idea for 29-31 Dec only: "Your Nth New Year away from home" Pravasi text reel (PIL text over a calm Dubai/Kerala picture). Free: YES. One-off, seasonal. Not escalated.
+
+### D4 - SCORE 5/10 - 3D body "health hack" reels (Neuro Explainer)
+- FB Neuro Explainer "A tiny spot between your big toe and second toe... acupuncture" (ice cube, 27 s, 3 Dec): 1.3M / 9.6K comments / 108K shares (8.3%).
+- Realistic AI 3D anatomy; health claims = misinformation risk; off-fit. Free: NO. Skip.
+
+### D5 - SCORE 5/10 - 8-bit pixel-art "How X Works" explainers (@8bit_science, @8bitmechanic)
+- 8bitscience: 6.2K followers, 67.4K likes, "How Sun Screen Work" 46.6K likes (8 Dec), posting every 1-3 days. Small proof, but 100% PIL-drawable (pixel art is the cheapest style we can make).
+  Watch: if a pixel-art explainer passes 500K, test "8-bit How a Dubai tower is built". Not escalated.
+
+### D6 - SCORE 4/10 - flat 2D cartoon couple on a real-photo background (Burn Out Tape)
+- FB 255K / 25K shares (9.8%), "Absolute cleanliness doesn't really exist". Romance/relationship humour, off-fit.
+
+### Checked, nothing new / lane notes
+- DUBAI COPY WAVE GROWING: FB page "3D explainer" (AI) posted "Dubai built a giant island out of loose sand... why hasn't the ocean washed it away?" (24 Dec) and
+  "Why is the Burj Khalifa shaped like a Y?" (25 Dec) - both our O44 topics, 1-2 reactions so far. Hindi CrazyRaj "Why do Mumbai-Dubai ships make a U-turn?" (22 Dec).
+  Dubai Explained page: hand-drawn "7 Emirates and their rulers" 52.1K / 3.2K (Sep), newer posts 25-177. => If we do Dubai engineering, pick less obvious features than Palm/Burj.
+- "construction explained animation" (FB): old/known (Construction Explained bridge 27.8K, Building Explained glass facade 20.5K, Wonder engineers piles 33K).
+- "history explained animation" (FB): Geo Planet map 464.8K / 55K (Jul, known lane); Sticky Verse Nation cave-man cartoon 143.2K (15 Dec, Hindi); new stickman-history pages get 2-14 reactions.
+- "crayon animation story" (TikTok): French AI episodic "LE CRAYON MAGIQUE" (tenflix_ia, Ep 1-3 since 20 Nov) and tinyplanetlab "What your mom did the night before kindergarten" (Top liked, 22 Oct). Counts did not load; watch only.
+- TikTok For You: our own GTA6 Uncovered "Xbox suspended you for a GTA 6 achievement?" post appeared (3 likes at read time).
+
+### GTA 6 hooks (separate list) - TikTok "gta 6", read 25 Dec (likes, not plays)
+- Munoo "How To Rob Banks In GTA 6" 258.6K in 6 days; "How To Rob Stores" 71.6K in 1 day; "How To Rob Places" 18.9K in 15 h = a "How to rob X" SERIES is working right now.
+- nahv "THE BEST LOOT SPOT YOU DON'T KNOW ABOUT IN GTA 6!" 132.7K in 14 h (fastest of the night).
+- Lukster "HOW TO MAKE 700K EVERY 5 MINUTES IN GTA 6" 679.4K (29 Nov, money glitch/tip).
+- Jiyko "fastest new motorcycle, over 300 MPH (bookmark this for the location)" 76.4K in 2 days = location + "bookmark this" save-bait.
+- JayWayy "Stealth Gameplay is Underrated in GTA 6" 36.5K in 1 day; Hudak "Do NOT Go To This Warehouse In GTA 6!" 26.6K (9 Dec); Tommy GTA "Part 6: 16 Secret Cars" 10.9K (5 d).
+- For us: "How to rob [place] in GTA 6 - and what the same robbery gets you in real life" fits the 063/064 loss-ending rule (end on the consequence, not on pay).
