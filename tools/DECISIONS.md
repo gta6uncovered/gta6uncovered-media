@@ -69,3 +69,4 @@
 - 23 Dec: AI label ON for GTA 064 (reel 1539659968100041) + 065 (reel 1174151801996532), verified 'AI ഉള്ളടക്കം'; Boost off; FB switched back to Hidden Build. Note: '...' button sits at (752,626) when viewport is 674 px tall, (768,682) at 730 px.
 - 24 Dec: GTA YT Studio read (rule 14 re-judge): only 'mission stuck FIX' wins (378); Xbox 30, die 8, snow 3. Prefer 'X stuck? FIX' titles for YT/TT.
 - 24 Dec: AI label ON for GTA 066 (reel 1813539353036193) + 067 (reel 3682877175209543), verified 'AI ഉള്ളടക്കം'; Boost off; FB back on Hidden Build.
+- 25 Dec: AI label ON for GTA 070 (reel 1197194559908989) + 076 (reel 1196076212964094), verified 'AI ഉള്ളടക്കം'; Boost off; FB back on Hidden Build. Tip: the '...' click can toggle the menu shut; if 'Edit reel' is missing, click once more.
