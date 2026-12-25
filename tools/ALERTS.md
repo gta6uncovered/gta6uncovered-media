@@ -1,6 +1,17 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
 
+## 2026-12-25 (audience psychology run, 23:25 UAE) - Hidden Build FB cuts still too long; GTA: end on a real-life object of the day
+**1. Hidden Build: all 4 scheduled FB cuts (b014 26 Dec, d007 27, b015 28, h007 29) are 18.4-19.4 s.** The 23 Dec alert said 16.5 s or shorter:
+every HB reel over 18 s has finished only 6-7%. They stay as approved (the data will show it), but **the HB maker must cut every NEW FB version to
+16.5 s or less** (drop one line, never speed the voice up) with a new picture at least every 4 s.
+**2. GTA: both reels today finished 15%+** (070 '$8,400 chain = 8 CHRISTMASES' 15.6%; 076 'your car can vanish -> first one free' 15.1%),
+vs 4-13% for pay endings. New option for GTA makers: when the calendar gives a real thing everyone is living through (New Year fireworks,
+January rent, a holiday), end on 'X = N of that real thing'. Next date: New Year's Eve (31 Dec / 1 Jan).
+**3. The 19:00 UAE slot is fine** (076 finished 15.1%); no schedule change.
+**Needs Mohamed:** nothing required. Optional: if you want b015 (AC filter, best benefit of the 4) to have a fair test, ask the HB maker to re-cut its FB
+version to 16.5 s before 28 Dec 17:00 and replace the scheduled reel.
+
 ## 2026-12-25 (night scout, ~21:45 UAE) - NEW FORMAT FOUND (7/10): money "conveyor" reels still exploding - do the CONSTRUCTION payment chain
 **1. A sepia office reel where cash rides a conveyor belt down from "Business" to "Job" got 1.7M reactions and 132K shares** (FB Redmagic Ln, read 25 Dec).
 The same night, stickman money comparisons kept winning: Rise With Stickman "both save vs one spends" 175.8K in 5 days; Money Tales "poor vs rich after payday" 89.5K with 15.6% shares.
