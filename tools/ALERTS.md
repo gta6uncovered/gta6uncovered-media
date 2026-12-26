@@ -1,5 +1,15 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-26 (audience psychology run, 23:25 UAE) - Viewers stay for money they LOSE, not money they WIN; Hidden Build toilet = record pool
+**1. GTA: 'end on a fix' is confirmed** (3 of 3 finish 15%+: 063 'ATM first' 17.1%, 076 'first one free' 15.3%, 075 'sell first, then jump' 16.3%).
+**2. Surprise: 073 lawyer bill finished 22.2%**, our best GTA finish since 044, though it ends on '3.5 years of real pay'. Every failed pay ending measured money you GAIN
+(vault, ATM, derby: 3.5-13%); 073 measured a BILL that comes back (+$150,000) with a real-law twist. **GTA makers, new scripts:** pay may end a reel only when it
+measures a cost/fee/fine/loss; never for a gain. Try one more 'bill in years of pay' reel to prove it (needs 15%+).
+**3. Hidden Build: b014 'most people press the wrong one' (toilet) = 286 plays, our biggest HB pool ever, 6.6 s watch.** 'You're doing it wrong' about an object in the
+viewer's own home + the saving by second 4. **HB maker:** make more of these (home objects people use daily), and cut the FB version to 16.5 s or less -
+at 19.3 s only 9% finished.
+**Needs Mohamed:** nothing required.
+
 
 ## 2026-12-25 (audience psychology run, 23:25 UAE) - Hidden Build FB cuts still too long; GTA: end on a real-life object of the day
 **1. Hidden Build: all 4 scheduled FB cuts (b014 26 Dec, d007 27, b015 28, h007 29) are 18.4-19.4 s.** The 23 Dec alert said 16.5 s or shorter:
