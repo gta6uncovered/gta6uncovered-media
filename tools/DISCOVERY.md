@@ -27,6 +27,8 @@ C. OUTLIER CHANNEL HUNT (learning run, free): WebFetch public OutlierKit / Socia
    no views here, so the night scout confirms views in Chrome before any score above 7.
    Added 18 Dec: vuela.ai/ai-youtube-channels (weekly, dated, channel ages + peak views; AI-made niches only, no titles) - use it to pick channels to open.
    "Who they copied" beats "best niches" lists.
+   Added 26 Dec: gen.pro/blog "top trending faceless niches <month>" (dated, small-channel 100K screens) and everygen.ai blog (named channels + 7-day views).
+   Generic "fastest growing faceless" searches now return only known channels: skip them; open vuela top names in Chrome instead.
 D. SCORE + ESCALATE. Each format card gets a score (views proof x can-make-free x RPM x fit). Score >= 7/10 -> ALERTS.md top
    + a free PROTOTYPE frame/clip made within 24 h (like tools/samples/crayon_sample.py) -> shown in the next 12:15 check-in.
 E. SCOREBOARD tools/MISSES.md: every link Mohamed sends is checked against our logs: "seen before him?" yes/no.
