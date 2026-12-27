@@ -1,5 +1,14 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-27 (night scout, ~21:45 UAE) - NEW FORMAT FOUND (7/10): "He laughed at his trick... then karma" stickman reels -> do it with REAL site habits
+**1. A 2-stickman reel where one laughs at his friend's upside-down umbrella in the desert (it catches water) got 2.8M reactions and 69K shares** (FB L Stick Pakeer,
+a new page: 485K followers, 210M plays on its top reel). Same night: "paid people to lie in the mud" 405K; "build your own ladder" 295K with 10% shares.
+**Warning:** on TikTok the umbrella story is already copied by 10+ accounts, so a plain copy is late. **2. Ours:** "Site Karma" - the odd habit is a real site practice,
+the karma is physics, the last line teaches it (e.g. "He laughed at him for watering the concrete... in 48°C sun, bare fresh concrete cracks"). FREE with PIL.
+Picture: tools/samples/karma_trick_sample_2026-12-27.png. **3. Also seen:** "Next year 2027 you will be in X" template wave (320K) until ~1 Jan; "In this town" blocky 3D
+Shorts are flooding TikTok with kits for sale (kids, low pay: skip). GTA 6 TikTok: "this hidden house hides $70,000 of loot", "broke into every mansion, the best ones".
+**Needs Mohamed:** yes/no on a "Site Karma" test reel, and check the engineering line (or give 3 real site habits people laugh at).
+
 ## 2026-12-26 (audience psychology run, 23:25 UAE) - Viewers stay for money they LOSE, not money they WIN; Hidden Build toilet = record pool
 **1. GTA: 'end on a fix' is confirmed** (3 of 3 finish 15%+: 063 'ATM first' 17.1%, 076 'first one free' 15.3%, 075 'sell first, then jump' 16.3%).
 **2. Surprise: 073 lawyer bill finished 22.2%**, our best GTA finish since 044, though it ends on '3.5 years of real pay'. Every failed pay ending measured money you GAIN

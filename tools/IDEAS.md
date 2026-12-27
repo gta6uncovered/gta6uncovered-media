@@ -247,3 +247,48 @@ branzly (1 Nov), taletok (11 Oct), outlierkit channel pages, vidIQ youtube-stats
 - Free AI video: no new free tier found (Google Vids Omni 1.2 Flash 3 x 15 s/month still the only free route). Registry (video generation, animation, analytics,
   remotion, motion graphics): Motion, Stewdio, Moda, Picsart = nothing new and free.
 - vidIQ free list (20 Dec-5 Jan): 27 completed, 9 scheduled (to 29 Dec), 0 failed. Credits 170 (150 renewable + 20 add-on); this run used 0.
+
+## Discovery 2026-12-27 (night scout, ~20 min, READ-ONLY, Chrome device 2b9644b4; FB acting as the Hidden Build Page, Malayalam UI)
+Read: ~27 FB Reels (feed), 1 FB page (L Stick Pakeer reels tab), 5 TikTok video searches (no CAPTCHA; 1 over the max of 4, noted), 1 FB video search.
+Terms used tonight: "stickman karma" (TT), "how it's built 3d animation" (TT), "in this town 3d" + "in this town" (TT, follow-up), "gta 6" (TT), "malayalam ai video" (FB).
+Not run (time): money explained, Dubai, satisfying build, AI story series; TikTok For You not read. Counts are FB reactions / comments / shares; reel ages not readable in the feed.
+
+### D7 - SCORE 7/10 - "He laughed at his trick... then karma" 2-stickman reels -> "Site Karma" (ESCALATED, prototype made)
+- FB L Stick Pakeer "He laughed at his friend's upside-down umbrella - but karma hits differently" (desert, the umbrella collects water from a tap): 2.8M / 17.2K / 69K shares (2.5%).
+  Page: 485K followers, page id 61596... (new 2025-26 page), reels tab shows 210M, 8.2M, 817K, 506K plays. Slogan "Don't Take Life Seriously!".
+- Same night: Stick Man "He paid people to lie in the mud so his shoes stayed clean... nobody can climb it for you" 405K / 10K; The Stickman Way "Build your own ladder" 295K / 30K shares (10.2%);
+  Stick Karma Toons "He cut his price in half and laughed first" 61.2K (AI label).
+- Format: flat stickmen (white round heads, colour shirts), bright 2D background, 10-25 s, no voice, music + 1-line caption; two people, one mocks the other's odd habit, then the
+  situation proves the habit right. Hook = "He laughed at his ...".
+- SATURATION: TikTok "stickman karma" = copy wave since Oct (umbrella story re-made by 10+ accounts: STICKMAN X FLECT, PutraStick, stickman LOL, Viral Lab...), TikTok likes mostly 30-4K,
+  top 41.2K. The generic karma story is crowded; FB still pays it out.
+- Our twist: the "odd habit" is a REAL site practice (curing concrete, rebar cover, expansion joints, sunshade on block work), the karma is physics, the last line teaches it. Free: YES (PIL).
+- RPM: low-mid (FB Content Monetization; US share of a stickman page unknown). Fit: 9 (civil/QS in Dubai heat). Proof 9 x free 9 x RPM 4 x fit 9, minus saturation -> 7.
+- Prototype: tools/samples/karma_trick_sample_2026-12-27.png (karma_trick_sample.py).
+
+### D8 - SCORE 6/10 - "Next year 2027 you will be in X" manifestation template wave (seasonal, ends ~2 Jan)
+- Same audio (victorianpoetry) on many pages: tzengin.29 "Next year at Edinburgh" 320K / 12K; Jehanzeb Cheema "Edinburgh soon" 224K / 8.9K; MylittleEdinburgh 73.1K; Beautiful New Zealand 5.1K.
+  Plus Barb Schmidt "May your 2027 be filled with Growth" 3.3K / 636 shares (19%).
+- For us (29 Dec-1 Jan only): "Next year you will be working in Dubai" Pravasi text over a Dubai picture. Free: YES. One-off, not escalated (same idea as D3 25 Dec).
+
+### D9 - SCORE 6/10 - Stickman / sticker "life lesson parable" reels with high shares
+- The Octopus Theory "Life Has More Than One Broken Bridge" 113K / 12K shares (10.6%); The Stickman Way 295K / 30K shares (10.2%). Lesson reels = share bait.
+- Overlaps D7 and our 7 Dec "Payment Chain" lane. Free: YES. Not escalated on its own.
+
+### D10 - SCORE 5/10 - "In this town, ..." blocky 3D rule-world Shorts (Roblox look)
+- TikTok "in this town": posts every hour (Vexo 6 h, HUSSER 4 h, BigDani 16 min); tutorials and kits already sold (MaxVault "free Claude + Blender kit", VxrStudio Claude skill,
+  blockframeacademy.com, Fidel 26 Nov). New to our logs. Like counts did not load.
+- Kids/Roblox audience = low RPM, and the lane is already at the "sell the course" stage. Free: PARTLY (Blender). Fit 3. Not escalated. Watch only.
+
+### Checked, nothing new / lane notes
+- FB feed other big ones (off-fit): Ngô Duy Huấn AI eating-challenge 1.7M / 47K; Dreamy Grove Ghibli AI cooking 44.8K; Zach Choi ASMR 57.3K; travel pages.
+- TikTok "how it's built 3d animation": known lanes (Timmy architecturetimmy "How Atlantis The Royal was designed", The Building Box, Mildly Elsewhere, Spakkzz).
+  New small: howitsbuilt.3d (1 week); Arabic page "ليش لا" "How Madinah's Giant Umbrellas Were Built" (1 h old) = Gulf/Arabic 3D construction copies starting.
+- FB "malayalam ai video": Malayalam AI pages post celebrity deepfake dances (LunaLooms.ai 32.2K, Mallubox.ai) = avoid (likeness risk). Nostu Mallu AI series "Part 2" 6.8K.
+
+### GTA 6 hooks (separate list) - TikTok "gta 6", read 27 Dec (likes not shown on tiles)
+- The NPC Lab "I broke into every mansion in Capri, and these are the best ones" (5 d) = ranking-of-places hook.
+- gtavicenow "This hidden house in GTA 6 could be hiding $70,000 worth of loot!" (6 d); Hemin "I found a house full of money" (3 d); ToutSurGTA6 "50000$ spot" (1 d).
+- Jiyko "$900,000 in less than three minutes... save it so you can replicate it" (1 d) = save-bait glitch; nahv "best loot spot you don't know" (2 d) still top.
+- Munoo "How to rob banks" series (19 Dec) still in the top results.
+- For us: "This GTA 6 house hides $70,000 - the same loot in real life would cost you [real consequence]" (loss ending, per the 26 Dec rule).
