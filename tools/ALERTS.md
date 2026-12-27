@@ -1,5 +1,16 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-27 (audience psychology run, 23:25 UAE) - 073 lawyer bill = biggest GTA reel ever; copy its 4 parts
+**1. 073 'lawyer bill' kept growing on day 2: 537 plays (GTA record, old 487), 30% finished (record), 37% replays, first share in weeks.** No reel had ever grown
+more than ~46% after day 1. Its 4 parts: (a) a BILL on frame 1 ('$75,000 LAWYER BILL (IN GAME)'), (b) an open loop at 0 s ('Then he comes back' -> +$150,000),
+(c) a REAL-LIFE RULE that protects the viewer (US courts must give you a free lawyer, from a Florida case), (d) the cost in years of real pay.
+**GTA makers, next batch (30 Dec on):** make 1-2 reels that copy ALL 4 parts (an in-game fee/fine/bill that comes back + a real rule the viewer can use + years of pay).
+2 sources for the in-game bill and for the real rule, as always. Do not copy just the pay ending: that alone failed 4 times.
+**2. A price gap alone is weak; add a stake.** 072 gold teeth ('the game charges $4,100 more') 12.9%; 074 parachute ('28x, but the real one packs a reserve') 16.2%.
+**3. Hidden Build FB: no payback periods.** d007 solar (AED 2,600 a YEAR, 9-10 yr payback) = 149 plays, 3.2 s, 3% finished. Use the viewer's own mistake (toilet 286)
+or a monthly bill. Footage test: the gap is 073's content, not the footage (final 29 Dec).
+**Needs Mohamed:** nothing required.
+
 ## 2026-12-27 (night scout, ~21:45 UAE) - NEW FORMAT FOUND (7/10): "He laughed at his trick... then karma" stickman reels -> do it with REAL site habits
 **1. A 2-stickman reel where one laughs at his friend's upside-down umbrella in the desert (it catches water) got 2.8M reactions and 69K shares** (FB L Stick Pakeer,
 a new page: 485K followers, 210M plays on its top reel). Same night: "paid people to lie in the mud" 405K; "build your own ladder" 295K with 10% shares.
