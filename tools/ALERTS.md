@@ -1,5 +1,18 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-28 (audience psychology run, 23:25 UAE) - All 3 reels today were dropped in ~2 seconds: none had a NUMBER on frame 1
+**1. 078 Pay 'n' Spray, 079 busted vs Florida, HB b015 AC filter all got normal pools (151-239) but were watched only 2.0-2.3 s; 0.4-3.8% finished = our worst day ever.**
+None of them opened on a number: 078 'COPS REMEMBER YOUR CAR' + car icon, 079 'BUSTED IN GTA 6' + wallet, b015 'RINSE THIS. BILL DROPS?' over a grey square nobody reads as
+an AC filter. Reels with a price on frame 1 the day before held 3.8-7.1 s. Our 'frame 1 = what you lose' alert was read as WORDS; it means the loss as a NUMBER on a thing people
+recognise at a glance ('$1,925 REPAIR BILL', '$75,000 LAWYER BILL'). (A holiday-week dip is the other suspect; tomorrow's 080 vs 081 settles it.)
+**2. GTA makers, batch 084-089 (drafted, not published yet):** the FB frame 1 of 085 'GTA 6 FREE ON PC?', 086 'WHAT ARE THESE RED ICONS?', 087 and 089 (question headlines)
+has no number. Before they are published for 30 Dec - 1 Jan, and only if 081 beats 080 tomorrow (rule in PSYCHOLOGY run 23): put the stake as a number on the FB frame 1
+(e.g. 085 '$79.99 GAME vs a FREE download that steals your passwords', 089 'HOURS OF PROGRESS LOST'), keep the YouTube titles as they are (search wording, rule 14).
+084 ('365 NIGHTS') and 088 ('$67,200 IN JEWELS') are fine.
+**3. Hidden Build maker:** frame 1 = the everyday object drawn so it is unmistakable + its number; the cut-open view comes second. FB cut 16.5 s max (b015 was 19.4 s).
+**4. Footage test closed: stay all-drawn** (+1.5 points without 073, under the 5-point bar).
+**Needs Mohamed:** when you approve 084-089, say yes/no to letting the GTA maker add a number to the FB frame 1 of 085/086/087/089 (only if 081 wins tomorrow).
+
 ## 2026-12-28 (daily learning run) - NEW FORMAT FOUND (7/10): "How did ONE DITCH stop an army?" -> civil works that won wars (long-form)
 **1. A new illustrated history channel, Verdane (@verdaneyt, under 6 months, 14 videos, 18K subs), is getting ~402K views a DAY** (vidpickr list, 27 Dec;
 11x its earlier pace; its middle video ~399K, so not a one-hit). Each video asks ONE question and holds the answer: e.g. how Rome stopped 50,000 Persians with a ditch.
