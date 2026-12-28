@@ -77,43 +77,10 @@
 - O42 (6) "The ENTIRE History of X in N Minutes" (StickOrbit) = Gulf Mega-Doc title shape. O43 (4) Hindi vegetable-village AI cartoons.
 - Radar 20 Dec: Meta "mass-produced content at a high-volume level" may lose monetization -> every reel its own script + drawing, AI label ON.
 
-## Discovery 2026-12-21 (night scout, read-only, Browser 2: ~65 FB reels, 5 TikTok searches, 5 TikTok + 2 YouTube channels, ~9 TikTok For You, 4 FB searches)
-Terms. TikTok: yellow head psychology animation story, mr smirk animation, construction mistake animation explained, dark history cartoon, gta 6 secret.
-FB: with vs without foundation construction, mr smirk animation, ReCode Mind psychology animation, malayalam animation story AI. No CAPTCHA.
-Limits: TikTok search shows LIKES, profiles show PLAYS. FB feed shows no dates and reshuffles, so some reels were read as numbers + caption only ("not watched").
-### C15 - SCORE 9/10 (ESCALATED) - "With vs Without": 10 s two-halves civil-engineering test, one idea, labels only at the end
-- @civilstudyline (TikTok): first video 20 Aug 2026, 95.1K followers. Weak soil, footing vs piles 7.1M (4 Oct; 80.3K likes, 9.9K saves) / column with vs without ties 4.4M /
-  walls crack next to columns 2.9M in 9 days / precast 2.5M / tree roots 1.2M / vibration 672K. Newest uploads 9K-173K = hit or miss, floor is not zero.
-- Same clips on YouTube (4.82K subs): walls crack 1M, lintels 775K, retaining wall drainage 657K, 3 foundations 609K. Travels to both platforms.
-- Format (read from the 7.1M video, 10.2 s): two buildings side by side in a soil cutaway, same load, one cracks; red and green labels appear only near the end. No talking
-  captions; sound not checked. AI-generated images, AI label ON. Hook = the picture itself + "Same column. Same load."
-- Facebook (search): copies exist, best 33.5K reactions (Engineering School, 9 Oct) and 23.4K / 1.2K shares (Civil Engineering, 24 Nov). Open, but not empty.
-- Free YES: PIL now, Blender later. Prototypes with_vs_without_sample_2026-12-21.png + with_vs_without_motion_2026-12-21.mp4 (beach sand vs washed sand).
-- Proof 9, free 9, fit 10 (his own job; Gulf topics nobody shows: beach sand, summer curing, AC condensate, tanking below the water table), RPM 3-4 (Shorts low).
-  Our edge: engineer-checked. Cheapest format we have to make: no script, no voice, 10 s.
-### C16 - SCORE 8/10 (ESCALATED) - "The clock + the meter": villain wrongs YOU, a stopwatch and a 0-10 gauge climb, ending "Tomorrow: A or B?"
-- Mr. Smirk: YouTube @MeowTape 167K subs, 8 Shorts, ~26M views (8M / 4.1M / 3.6M / 3.2M / 2.6M / 2M / 1.7M / 788K). TikTok @mr_.smirk: first video 16 Dec, 86.8K followers,
-  newest 763.9K plays in ~4 h. YouTube start date not read.
-- Copy wave in under 5 days: ~15 accounts (Team Rick Prime 24.1K followers, 87K likes on one; interrogationstation 419.5K / 222.8K / 217.6K plays; German + Russian versions).
-- Format (85 s): "Your dog just..." -> you strap him in -> method shown step by step, HUD top left = clock (MINUTE 1 ... HOUR 9), top right = PAIN 0-10 with faces -> cutaway of how it
-  works -> comic halftone drawing, 1-3 word captions, key word yellow -> last 4 s two objects "A / B" for tomorrow (comments pick = daily return).
-- DO NOT copy: the subject is torture and the character is theirs. Take only the HUD + second person + A/B ending. Ours: "Mr Shortcut" the contractor. "He used beach sand in
-  YOUR villa": YEAR 1 ... YEAR 12, DAMAGE 0-10, then "Tomorrow: A) no waterproofing  B) no curing?". Prototype clock_meter_sample_2026-12-21.png (own character).
-- Proof 10, free 7 (needs ~15 drawings an episode), fit 8, RPM 3-4. Risk: copies may burn the look in 2-3 weeks; the HUD works in our own style anyway.
-### C17 - SCORE 6/10 - ReCode Mind (Facebook): solid yellow round head, coloured figure on BLACK white-line background, 22-38 s moral fable
-- Scorpion's venom 40.1K / 7.2K shares (18%) in 5 days; Overjustification effect 108.9K / 6.9K (18 Nov); Ten blind men 34.8K / 1.6K (2 Dec); others 1.4K-14.3K. Shown 7 times in ~65 reels.
-- Free YES (black background = cheap drawing). Same family as Pravasi feelings (3 Dec, 7/10): use this LOOK there, with Malayalam proverbs. Not a new channel.
-### C18 - SCORE 5/10 - AI quote / life-rule cards: Shift Your Limit "Hard Truth About Human Nature" 280K / 49K (17.5%), MindVault 195K / 20K, PsychSora "4 things NEVER do to
-  your parents" 49K / 10K (20%). Not watched. Huge shares, but generic and close to Meta's mass-produced rule. Lesson: "things you must never do to X" = share bait for site topics.
-### C19 - SCORE 4/10 - AI animal / object spectacle: Black vs White Ninja pole jump 2.6M / 46K, frying pan dance 2.6M / 63K, budgie on a leaf 743K / 62K, 50 parrots 695K, rainforest
-  bird 308K / 18K. Needs paid video AI for quality, zero fit.
-### C20 - SCORE 5/10 - "Oddly built" 3D how-to (@dannysdiaryvault, since 6 Nov): balcony that holds a tank 2.3M (196.5K likes), then mostly 1-64K. One hit, not repeatable yet.
-### Real footage, not for us: Doctor Haw red milk 716K (not watched), Kang Zack wood trick 837K / 28K, TWCDesign toothpick dispenser 970K / 29K, Edinburgh 1.2M, Dubai montage 430K,
-  Un millon de IDEAS (AI inventions) 597K / 47K (7.9%). Malayalam AI on FB still small (best 6K). Funnel seen: Scalio Xt "Comment YOUTUBE" = 771 comments on 1.4K likes.
-### GTA 6 hooks (TikTok likes): "Mysterious Meteorite Has a Dark Secret" 161.9K in 1 day; "Why buy cars when these 17 containers..." 122.5K in 2 days; secret island 48.2K;
-  "5 SECRET Under..." map 379.9K and $2,000,000 watch in an abandoned yacht 389.1K (both early Dec); return to the pig farm 265.5K. Next: one drawn "17 containers" map reel, one
-  meteorite mystery reel. Two sources each before scripting.
-
+## Discovery 2026-12-21 (condensed 28 Dec; full text in git history)
+- C15 9/10 ESCALATED "With vs Without" 10 s civil test (@civilstudyline). C16 8/10 ESCALATED "clock + meter" villain Shorts (Mr. Smirk).
+- C17 6 ReCode Mind yellow-head moral fables; C18 5 AI quote/life-rule cards (17% shares); C19 4 AI animal spectacle; C20 5 "Oddly built" 3D one-hit.
+- GTA hooks: "Mysterious Meteorite Has a Dark Secret" 161.9K/1 d; "17 containers" 122.5K.
 ## Outliers 2026-12-22 (condensed 24 Dec; full text in git history)
 - O44 (8, ESCALATED) "Why This [machine] Does [weird thing]": Kinetic Studios (format since 22 Oct, 44 Shorts, 190.1M, newest median 1.3M). Ours = buildings/site
   machines: "Why Dubai cranes are left free to spin", Capital Gate lean, Al Bahr facade. weirder_sample_2026-12-22.png. Burj Y-shape already copied by small pages (23 Dec).
@@ -131,98 +98,10 @@ Limits: TikTok search shows LIKES, profiles show PLAYS. FB feed shows no dates a
 - Notes: Dubai O44 topics (Burj Y-shape, Palm sand) already copied by small pages; "money explained animation" saturated; Malayalam AI must stay on FB/YouTube
   (TikTok banned in India). GTA: rumour hooks only as "real vs rumour"; GTA-themed audio used as a trend sound on non-GTA reels.
 
-## Outliers 2026-12-24 (daily learning run, free web only, ~20 searches/fetches; YouTube watch pages rate-limited twice, not read)
-Method: vuela.ai weekly list (week of 21 Dec) -> postigniter channel page; vidIQ youtube-stats title-shell searches ("What Happens If", "Genius", "What's Inside",
-"But It Gets", "Dubai explained"); OutlierKit channel pages; aituber case study.
-### O48 - SCORE 6/10 - Cozy "village life" Ghibli-look AI Shorts (Cozy Village Tales, @cozyvillagetales90)
-- Since Aug 2026 (4 months): 417K subs (+2.7% in 7 d), 217.8M views, 36 videos = ~6M per video. Titles: "90s Indian Village Life - Fresh Grape Harvest",
-  "Cozy Rainy Day & Homemade Chicken & Rice", "A Terrible Storm Hit Their Little Okra Farm". ~2.3 uploads/week, last upload 31 days ago, recent views falling.
-- Format: painted village family, cooking/farming/rain, ASMR sound, no voice, #ghiblistyle. Not in any of our logs before today (O43 = tiny Hindi copies only).
-- Ours?: "90s KERALA village life" nostalgia for Gulf Malayalis (monsoon, tharavadu, toddy shop, first Gulf letter) = strong emotional fit, no language barrier (no voice).
-- Free: NO for motion (needs AI image-to-video; Google Vids Omni 1.2 Flash = only 3 x 15 s free a month). "Ghibli style" = copied-style + mass-produced risk;
-  Shorts RPM very low ($0.05-0.25). Proof 10 x free 3 x RPM 3 x fit 7 -> 6. Not escalated. Watch: if FB Pravasi Pappan is chosen, this is its B-roll mood.
-### O49 - SCORE 6/10 - "What If You Had Every [group]'s Best [power]?" long-form what-ifs (IF Animations, @ifanimationverse, Turkey)
-- Old channel (2020), 7.35K subs, but the format started 24 Nov 2026: "Every Animal's Best Superpower" 1.16M, "Evolved 10,000 Years Every Time You Slept" 861K,
-  "Body Adapted to Everything" 344K, "Every Prehistoric Creature's Best Superpower" 341K, all inside 4 weeks = views 100x subs.
-- Same lane as zach-d-films 3D what-if (Mohamed 16 Dec) and Helix2 skeleton "What If You Were Raised By X?" (238K subs, 119M, 54 Shorts, vendor case study May 2026).
-- Ours: "What if you lived in Dubai with no AC for 30 days?" / "What if every Dubai tower lost power at once?" (engineering consequences, Mohamed checks).
-  Free: PARTLY (PIL/Blender stills + Kokoro, many scenes). Proof 7 x free 6 x RPM 6 x fit 6 -> 6.
-### O50 - SCORE 6/10 - "Decoder" Shorts: "[X] colours/types explained: what each one MEANS" (Inside Machines-TK, joined 27 Aug 2026)
-- 15.2K subs, 17.4M views in ~4 months; 3D cutaway car/bike Shorts. Pure "how X works" uploads get 1.5K-15K; the two DIAGNOSIS titles won:
-  "Exhaust Smoke Colors Explained: What Black, Blue, White & Gray Smoke Mean" 762.6K, "Best Chain Sprocket Size for Your Bike?" 744.9K (read 9 Dec).
-- Lesson: the viewer's OWN problem ("what does MY smoke mean?") beats curiosity, same as our only YouTube winner (GTA "mission stuck? FIX", 378 vs 1-56).
-- Ours (Hidden Build, YouTube search Shorts): "Wall cracks explained: what hairline, diagonal, stair-step and horizontal cracks mean" (crack-width bands per
-  BRE Digest 251: Mohamed checks), "AC water dripping: what clear/brown/rusty water means", "Hollow tile sound: what it means". Free YES (PIL 4-panel grid).
-  Overlaps C15 (civilstudyline wall cracks 2.9M) and O21 (Every Type of X) -> not a new lane, a new TITLE shell. Proof 6 x free 9 x RPM 5 x fit 9 -> 6.
-### Checked, no card
-- vuela 21 Dec list: BeHealthy New (7 mo, 120.8M peak, health AI), AI baby / AI cat / AI fruit ASMR / Desi skits = known AI-slop lanes, off-fit.
-- Explainer 103% "How Every [famous group] Died" (0.9 yr, avg 173.7K, one 1.6M hit) = real people + morbid, no. The Paint Explainer (3.3 yrs, avg 1.9M,
-  "Every Level of Hell Explained in 12 Minutes") = old; supports O21. Explains 101 money essays (2024, stopped Jan 2026) = supports O6.
-- Rohit Milan (Kerala) anime remakes of Malayalam film scenes (Instagram, Jul) = copyrighted films, no. Engineering Secrets (2023, inactive), 3D Maker Noob = old.
-### Radar 2026-12-24 (last 7 days)
-- YouTube: no new rule since 10 Dec (AIR timeline): accept new YPP terms by 31 Jan 2027; 1 Feb 2027 = 8K h or 20M Shorts/90 d to join, 10M/90 d to keep Shorts pay,
-  activity minimum. Facebook: nothing new after Creator Fast Track (Mar) / originality posts; mass-produced line (20 Dec) still the one to respect.
-- Free AI video: Google Vids on Omni 1.2 Flash (blog.google 5 Nov): 3 free 15 s clips a month for any Google account, reference images for consistent
-  characters = enough for ONE test clip, not a series. vidIQ generate_video now lists Gemini Omni Flash / Veo 3.1 / Kling 4.5 = paid credits, not for us (0-credit rule).
-- Claude video skills: HyperFrames (heygen) skill pages multiplying (claudemarketplaces, mcpmarket, skills.sh) - nothing new vs 3 Dec. Registry (video generation,
-  animation, analytics): Stewdio, Picsart Media Studio, Motion Creative Analytics = nothing new and free.
-- vidIQ free list (20-31 Dec): 19 completed, 9 scheduled, 6 dated drafts, 0 failed. Credits 170 (150 renewable + 20 add-on); this run used 0.
-
-## Discovery 2026-12-25 (night scout, ~20 min, READ-ONLY, Chrome device 2b9644b4; FB acting as the Hidden Build Page, Malayalam UI)
-Terms used (9): TikTok - "how it works animation", "business story animation", "crayon animation story", "gta 6" (4 TikTok searches, no CAPTCHA);
-Facebook video search - "construction explained animation", "stickman explained", "Dubai explained animation", "money explained", "history explained animation".
-Feeds: facebook.com/reel ~30 reels read (caption + reactions/comments/shares); TikTok For You ~18 videos (low-signal: luxury, cooking, ads, one of our own GTA posts).
-Channels opened: @accidental.engineer, @8bit_science (TikTok).
-
-### D1 - SCORE 7/10 (ESCALATED, re-confirms 7 Dec "Payment Chain" + 8 Dec "Same Budget, Two Choices") - money "who gets what" comparison reels, NEW sepia office-conveyor look
-- Proof (read 25 Dec): FB Redmagic Ln sepia AI-3D "Business / Job" tiered office with a cash conveyor belt: 1.7M reactions / 13.9K comments / 132K shares (7.8%), Reels feed.
-  FB stickman money comparisons, same night: Rise With Stickman "They Both Save Vs One Saves, One Spend" 175.8K / 9.9K shares in 5 days (20 Dec);
-  Money Tales "Poor vs rich after payday" 89.5K / 14K shares (15.6%, 13 Dec); Stick Man "He paid people to lie down in the mud so his shoes stayed clean" 377.7K (15 Dec);
-  Stickman X Flect "FLECT laughed at STICK for solar panels... karma" 682.6K (18 Nov). TikTok "business story animation": saturated, old winners only (DeepTold 584K Mar, Delta Finance 126K Nov).
-- Format: one money idea shown as a machine or two paths; 15-30 s; no voice or calm AI voice; one-word labels ("Business", "Job"); sad/emotional music.
-- Free: YES (PIL; sepia look = flat shapes + grain + vignette). RPM: mid (money/finance on FB). Fit: strong - the CONSTRUCTION payment chain
-  (Client -> Main contractor -> Subcontractor -> Site worker; where AED 100 goes; retention, margin, deductions) is Mohamed's QS job. Lane still exploding 3 weeks after our cards.
-- Prototype: tools/samples/sepia_conveyor_sample_2026-12-25.png (sepia_conveyor_sample.py). All figures are placeholders for Mohamed.
-- Score: proof 10 x free 8 x RPM 5 x fit 8 -> 7.
-
-### D2 - SCORE 6/10 - "How [ordinary thing] Becomes [crazy thing]" 3D AI builds (Accidental Engineer, TikTok @accidental.engineer) - NEW CHANNEL, known lane
-- 11.5K followers, 1.7M likes; posting since ~mid-Nov 2026, almost daily. "How Your Car Becomes a Tornado-Proof Truck" 2.8M plays (17 Nov, 231.5K likes), 27 Nov 483.5K,
-  "Treadmill makes your house zombie proof" 180.4K (4 Dec), "Border through your living room" 168.6K (6 Dec); latest (14-19 Dec) only 6.5K-40K = cooling. Bio: "Start dumb, break it, fix it".
-- Same lane as Hidden Home / Mildly Elsewhere / Hidden By Design (Hidden By Design "Where does the water go when your street floods?" 497.4K, 26 Oct). Our Hidden Build lane already covers it.
-- Free: PARTLY. Proof 7 x free 5 x RPM 5 x fit 7 -> 6. Not escalated.
-
-### D3 - SCORE 6/10 - Year-end nostalgia text reels (date-driven shares)
-- FB Anything goes On "This year is almost over" 65.1K / 18K shares (27.6%); Joey Kidney "christmas doesn't feel like christmas" 139K / 19K shares (13.7%).
-- Idea for 29-31 Dec only: "Your Nth New Year away from home" Pravasi text reel (PIL text over a calm Dubai/Kerala picture). Free: YES. One-off, seasonal. Not escalated.
-
-### D4 - SCORE 5/10 - 3D body "health hack" reels (Neuro Explainer)
-- FB Neuro Explainer "A tiny spot between your big toe and second toe... acupuncture" (ice cube, 27 s, 3 Dec): 1.3M / 9.6K comments / 108K shares (8.3%).
-- Realistic AI 3D anatomy; health claims = misinformation risk; off-fit. Free: NO. Skip.
-
-### D5 - SCORE 5/10 - 8-bit pixel-art "How X Works" explainers (@8bit_science, @8bitmechanic)
-- 8bitscience: 6.2K followers, 67.4K likes, "How Sun Screen Work" 46.6K likes (8 Dec), posting every 1-3 days. Small proof, but 100% PIL-drawable (pixel art is the cheapest style we can make).
-  Watch: if a pixel-art explainer passes 500K, test "8-bit How a Dubai tower is built". Not escalated.
-
-### D6 - SCORE 4/10 - flat 2D cartoon couple on a real-photo background (Burn Out Tape)
-- FB 255K / 25K shares (9.8%), "Absolute cleanliness doesn't really exist". Romance/relationship humour, off-fit.
-
-### Checked, nothing new / lane notes
-- DUBAI COPY WAVE GROWING: FB page "3D explainer" (AI) posted "Dubai built a giant island out of loose sand... why hasn't the ocean washed it away?" (24 Dec) and
-  "Why is the Burj Khalifa shaped like a Y?" (25 Dec) - both our O44 topics, 1-2 reactions so far. Hindi CrazyRaj "Why do Mumbai-Dubai ships make a U-turn?" (22 Dec).
-  Dubai Explained page: hand-drawn "7 Emirates and their rulers" 52.1K / 3.2K (Sep), newer posts 25-177. => If we do Dubai engineering, pick less obvious features than Palm/Burj.
-- "construction explained animation" (FB): old/known (Construction Explained bridge 27.8K, Building Explained glass facade 20.5K, Wonder engineers piles 33K).
-- "history explained animation" (FB): Geo Planet map 464.8K / 55K (Jul, known lane); Sticky Verse Nation cave-man cartoon 143.2K (15 Dec, Hindi); new stickman-history pages get 2-14 reactions.
-- "crayon animation story" (TikTok): French AI episodic "LE CRAYON MAGIQUE" (tenflix_ia, Ep 1-3 since 20 Nov) and tinyplanetlab "What your mom did the night before kindergarten" (Top liked, 22 Oct). Counts did not load; watch only.
-- TikTok For You: our own GTA6 Uncovered "Xbox suspended you for a GTA 6 achievement?" post appeared (3 likes at read time).
-
-### GTA 6 hooks (separate list) - TikTok "gta 6", read 25 Dec (likes, not plays)
-- Munoo "How To Rob Banks In GTA 6" 258.6K in 6 days; "How To Rob Stores" 71.6K in 1 day; "How To Rob Places" 18.9K in 15 h = a "How to rob X" SERIES is working right now.
-- nahv "THE BEST LOOT SPOT YOU DON'T KNOW ABOUT IN GTA 6!" 132.7K in 14 h (fastest of the night).
-- Lukster "HOW TO MAKE 700K EVERY 5 MINUTES IN GTA 6" 679.4K (29 Nov, money glitch/tip).
-- Jiyko "fastest new motorcycle, over 300 MPH (bookmark this for the location)" 76.4K in 2 days = location + "bookmark this" save-bait.
-- JayWayy "Stealth Gameplay is Underrated in GTA 6" 36.5K in 1 day; Hudak "Do NOT Go To This Warehouse In GTA 6!" 26.6K (9 Dec); Tommy GTA "Part 6: 16 Secret Cars" 10.9K (5 d).
-- For us: "How to rob [place] in GTA 6 - and what the same robbery gets you in real life" fits the 063/064 loss-ending rule (end on the consequence, not on pay).
-
+## Outliers 2026-12-24 + Discovery 2026-12-25 (condensed 28 Dec; full text in git history)
+- O48 6 Cozy Village Tales Ghibli village Shorts (217.8M); O49 6 IF Animations what-if long-form; O50 6 "decoder" Shorts (what each colour MEANS).
+- D1 7 ESCALATED money "who gets what" sepia office-conveyor reels (= Payment Chain lane); D2 6 Accidental Engineer "How ordinary becomes crazy" 3D;
+  D3 6 year-end nostalgia text; D4 5 3D body hacks; D5 5 8-bit pixel "How X Works"; D6 4 2D couple on photo background.
 ## Outliers 2026-12-26 (daily learning run, free web only, ~25 searches/fetches; vidIQ youtube-stats pages for new handles needed approval, not read)
 Method: vuela.ai list (week of 21 Dec), trendreport.com faceless (week of 26 Dec), gen.pro "trending faceless niches Dec 2026" (13 Dec), everygen.ai (19 Dec),
 branzly (1 Nov), taletok (11 Oct), outlierkit channel pages, vidIQ youtube-stats searches ("Dubai explained", "stickman", "engineering 3D", "explained money").
@@ -292,3 +171,30 @@ Not run (time): money explained, Dubai, satisfying build, AI story series; TikTo
 - Jiyko "$900,000 in less than three minutes... save it so you can replicate it" (1 d) = save-bait glitch; nahv "best loot spot you don't know" (2 d) still top.
 - Munoo "How to rob banks" series (19 Dec) still in the top results.
 - For us: "This GTA 6 house hides $70,000 - the same loot in real life would cost you [real consequence]" (loss ending, per the 26 Dec rule).
+
+## Outliers 2026-12-28 (daily learning run, free web only, ~15 searches/fetches)
+Method: NEW source vidpickr.com/blog/faceless-youtube-channels-growing-now (dated 27 Dec, 8 channels < 6 months old, views/day + speed-up multiple),
+vidIQ youtube-stats /videos page for @signalnonsense, tubefilter/vidIQ blog lists (old or off-fit), radar searches. None of the 8 vidpickr names was in any log.
+### O53 - SCORE 7/10 (ESCALATED) - "One question, answer withheld" illustrated siege/battle long-form (Verdane, @verdaneyt) -> "Civil Works That Won Wars"
+- Verdane: < 6 months, 14 videos, 18K subs, ~402K views/day (11x its earlier pace); middle video ~399K = not a one-hit. Example: how Rome stopped 50,000 Persians with a ditch (Dara, 530 AD).
+- Format: illustrated maps/armies, one question in the title, answer teased and held to the end. Numbers from vidpickr only (single source, 27 Dec): scout confirms in Chrome.
+- Ours: the hero is the ENGINEERING (a ditch, a wall, a dam, a moat, a causeway, Tyre, Masada ramp, Constantinople walls, Great Wall mortar). Mohamed's civil/QS angle =
+  "how much earth did they move, how many men, how many days" (quantity take-off of an ancient siege) = original, not interchangeable.
+- Free: YES (PIL/engine_long, map + blocks + Ken Burns). RPM: history long-form ~$4-8. Fit 8. Proof 8 x free 9 x RPM 6 x fit 8 -> 7.
+- Prototype: tools/samples/siege_engineering_sample_2026-12-28.png (siege_engineering_sample.py).
+### O54 - SCORE 6/10 - Sad "Countryballs" geography stories (Signal & Nonsense, @signalnonsense, joined 10 Oct 2026)
+- 75 videos / 12.4K subs / 2.7M views by 2 Dec; ~290K views/day by 27 Dec. Top: "Nobody Came to Countries Grandpa's Birthday... Except One Country" 296K;
+  "What If the Ocean Dropped 120 Meters? USA and Russia Become Neighbors" 256K. Emotional twist on a geography fact (Pangaea = grandpa).
+- For us: personified Dubai buildings/landmarks with feelings ("Nobody visited the old Dubai Creek tower... except one") = overlaps 20 Dec "Who lasts?". Free YES. Fit 6. Not escalated.
+### O55 - SCORE 5/10 - "Manufacturing Hobbies" how-it's-made (@manufacturinghobbies-n6w): 13 videos, 2.1K subs, 111K/day, but one hit (how a Quran is printed and bound)
+- Same lane as 1 Dec Malayalam "how it's made" card; wait for a second hit. Note: religious-book production got the hit = Gulf/Malayali audience interest.
+### O56 - SCORE 4/10 - Others on the vidpickr list (new to logs, off-fit or not code-friendly)
+- rocco (@rocco314) chat-bubble stories, 213K/day, "When They Reply Before You Hit Send" 1M+ (free, but no fit). Colony Rule (@colonyrule) insects as horror, 133K/day (AI pictures).
+  The What If Door (@thewhatif_door) "What if the Statue of Liberty came alive and chose you?" 137K/day (AI pictures; = what-if lane O49). Mike Daily Cooking egg tricks (real hands).
+  Scalion 3D film-character races (IP risk).
+### Radar 2026-12-28 (last 7 days)
+- Higgsfield (mrmiro blog, updated 26 Dec): 3 free Claude skills (Cartoon white-head ink characters / Blocky "In this town" / 3D Explainer) driving Muse Video 2 at ~105-115
+  credits per 36-51 s Short; free 3D greybox preview. = the karma-stickman and "In this town" lanes are now one-click kits -> expect more copies; our edge stays the real site angle.
+- YouTube/Facebook monetization: nothing new after the Jul "inauthentic content" clarification; YPP terms by 31 Jan, thresholds 1 Feb 2027.
+- Registry (video generation, animation, youtube analytics, motion graphics): Motion, Stewdio, Moda, Picsart = nothing new.
+- vidIQ free list (20 Dec-10 Jan): 33 completed, 3 scheduled (to 29 Dec), 9 drafts (30 Dec-1 Jan, need approval), 0 failed. Credits 170, used 0.

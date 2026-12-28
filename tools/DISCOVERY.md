@@ -29,6 +29,7 @@ C. OUTLIER CHANNEL HUNT (learning run, free): WebFetch public OutlierKit / Socia
    "Who they copied" beats "best niches" lists.
    Added 26 Dec: gen.pro/blog "top trending faceless niches <month>" (dated, small-channel 100K screens) and everygen.ai blog (named channels + 7-day views).
    Generic "fastest growing faceless" searches now return only known channels: skip them; open vuela top names in Chrome instead.
+   Added 28 Dec: vidpickr.com/blog/faceless-youtube-channels-growing-now (dated, < 6-month channels with views/DAY and speed-up multiple; gave 8 new names on 27 Dec).
 D. SCORE + ESCALATE. Each format card gets a score (views proof x can-make-free x RPM x fit). Score >= 7/10 -> ALERTS.md top
    + a free PROTOTYPE frame/clip made within 24 h (like tools/samples/crayon_sample.py) -> shown in the next 12:15 check-in.
 E. SCOREBOARD tools/MISSES.md: every link Mohamed sends is checked against our logs: "seen before him?" yes/no.

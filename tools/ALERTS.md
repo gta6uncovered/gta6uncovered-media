@@ -1,5 +1,15 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-28 (daily learning run) - NEW FORMAT FOUND (7/10): "How did ONE DITCH stop an army?" -> civil works that won wars (long-form)
+**1. A new illustrated history channel, Verdane (@verdaneyt, under 6 months, 14 videos, 18K subs), is getting ~402K views a DAY** (vidpickr list, 27 Dec;
+11x its earlier pace; its middle video ~399K, so not a one-hit). Each video asks ONE question and holds the answer: e.g. how Rome stopped 50,000 Persians with a ditch.
+**2. Ours (Hidden Build long-form or a second channel):** the hero is the engineering - the ditch, wall, ramp, dam or causeway - plus Mohamed's QS angle nobody else has:
+"how much earth, how many men, how many days" (a take-off of an ancient siege). Free with PIL/engine_long (map + blocks + slow zoom). History long-form RPM ~$4-8.
+Picture: tools/samples/siege_engineering_sample_2026-12-28.png. **Caution:** views come from one list; the night scout checks the channel in Chrome first.
+**Also new today:** Signal & Nonsense sad "Countryballs" geography stories (290K/day, 6/10); Higgsfield now gives away Claude skills for the karma-stickman and
+"In this town" looks (more copies coming - keep the real site angle on "Site Karma").
+**Needs Mohamed:** yes/no on one 8-10 min pilot (Dara 530 AD ditch), and 3 ancient works he would like to "measure" as a QS.
+
 ## 2026-12-27 (audience psychology run, 23:25 UAE) - 073 lawyer bill = biggest GTA reel ever; copy its 4 parts
 **1. 073 'lawyer bill' kept growing on day 2: 537 plays (GTA record, old 487), 30% finished (record), 37% replays, first share in weeks.** No reel had ever grown
 more than ~46% after day 1. Its 4 parts: (a) a BILL on frame 1 ('$75,000 LAWYER BILL (IN GAME)'), (b) an open loop at 0 s ('Then he comes back' -> +$150,000),
