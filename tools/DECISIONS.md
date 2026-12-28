@@ -75,3 +75,4 @@
 - 26 Dec: AI label ON for GTA 073 (reel 1193827069787910) + 075 (reel 2380383989467760), verified; HB b014 FB reel shows 'AI ഉള്ളടക്കം' (set at scheduling); d007 YT 2ALAvPNfVFQ altered content YES saved. FB back on Hidden Build. Chrome tab group changed: new tab 1059556407 (always call tabs_context_mcp first).
 - 27 Dec: b015 YT uploaded via Windsor (UsZaLkHUyKk, 30 Dec 05:00Z). RECORDS: GTA 073 lawyer bill 542 people; HB b014 toilet 284. New maker eps b017 geyser drip + d008 Salik pending approve.
 - 27 Dec: AI label ON for GTA 072 (reel 4883892375171960) + 074 (reel 2078839752785787), verified; HB d007 FB reel shows 'AI ഉള്ളടക്കം'. FB back on Hidden Build.
+- 28 Dec: h007 YT uploaded via Windsor (bNFGux3ni5I, 30 Dec 13:00Z) - all 4 approved HB eps now on YT. GTA batch 084-089 drafts shown for approve. HB pending approve now 6: b016 g007 b017 d008 b018 h008.
