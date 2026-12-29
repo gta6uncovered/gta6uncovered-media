@@ -77,3 +77,4 @@
 - 27 Dec: AI label ON for GTA 072 (reel 4883892375171960) + 074 (reel 2078839752785787), verified; HB d007 FB reel shows 'AI ഉള്ളടക്കം'. FB back on Hidden Build.
 - 28 Dec: h007 YT uploaded via Windsor (bNFGux3ni5I, 30 Dec 13:00Z) - all 4 approved HB eps now on YT. GTA batch 084-089 drafts shown for approve. HB pending approve now 6: b016 g007 b017 d008 b018 h008.
 - 28 Dec: AI label ON for GTA 078 (reel 1689229369600615) + 079 (reel 1450636010482336), verified; HB b015 FB shows label; h007 YT bNFGux3ni5I altered YES saved. FB back on Hidden Build.
+- 29 Dec: WINDSOR READS PAUSED: Free plan = 1 account; we have 3 (FB GTA, FB HB, YouTube HB). Stats + permalinks unavailable until Mohamed decides (upgrade or disconnect). Workaround: permalinks from the Page's Reels tab in Chrome (facebook.com/<page>/reels). Asked Mohamed.
