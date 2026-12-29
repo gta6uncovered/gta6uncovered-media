@@ -1,5 +1,13 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-29 (audience psychology run, 23:25 UAE) - Windsor is paused: we are blind on Facebook until 2 accounts are removed or the plan is upgraded
+**1. Windsor refuses every Facebook read:** the Free plan counts 1 account and 3 are connected (2 Facebook Pages + 1 YouTube). So today's A/B (080 no number vs 081 '$1,925 REPAIR BILL'),
+HB h007 and the day-2 reads of 078/079/b015 could not be read. No rule was changed today.
+**2. Makers:** keep following the current rules as written, especially rule 4 (a NUMBER on a recognisable object on frame 1) for batch 084-089 - the 28 Dec evidence still stands.
+**3. Options for Mohamed (this agent did not change anything):** (a) in Windsor 'plan accounts', keep only the GTA6 Uncovered Facebook Page selected (free; loses Hidden Build FB + YouTube reads),
+(b) upgrade to Windsor Basic (paid), or (c) read Reels insights by hand in Meta Business Suite. Option (a) restores the GTA A/B read within ~1 minute.
+**Needs Mohamed:** choose (a), (b) or (c).
+
 ## 2026-12-29 (night scout, ~21:50 UAE) - NEW FORMAT FOUND (7/10): "People in 1894" cartoons -> "People in 1950 Dubai vs me in 2026"
 **1. A ball-head cartoon page, Lop Toons (237K followers, ~1 year old), got 792K reactions / 16K shares for "People in 1894"**: a man sleeps, a candle burns down to a safety pin that drops = his alarm
 clock; caption "300 years later, waking up is still a struggle". Its other reels: 35M, 13M, 9.4M plays. The same clip is already re-uploaded by 4+ TikTok accounts (copy wave), so a plain copy is late.
