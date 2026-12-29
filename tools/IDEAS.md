@@ -198,3 +198,63 @@ vidIQ youtube-stats /videos page for @signalnonsense, tubefilter/vidIQ blog list
 - YouTube/Facebook monetization: nothing new after the Jul "inauthentic content" clarification; YPP terms by 31 Jan, thresholds 1 Feb 2027.
 - Registry (video generation, animation, youtube analytics, motion graphics): Motion, Stewdio, Moda, Picsart = nothing new.
 - vidIQ free list (20 Dec-10 Jan): 33 completed, 3 scheduled (to 29 Dec), 9 drafts (30 Dec-1 Jan, need approval), 0 failed. Credits 170, used 0.
+
+## Discovery 2026-12-29 (night scout, ~25 min, READ-ONLY, Chrome device 2b9644b4; FB acting as the Hidden Build Page, Malayalam UI)
+Read: 27 FB Reels (feed), 2 FB pages (Lop Toons, Silent Builder reels tabs), 8 FB video searches, ~10 TikTok For You videos, 4 TikTok searches (no CAPTCHA), 1 YouTube channel page (Verdane check).
+FB terms: "how it's built 3d animation", "crayon animation story", "business story animation", "money explained animation", "people in 1894 animation",
+"before air conditioning how people", "history explained animation", "GTA 6". TikTok terms: "people in 1894", "previously in the philippines" (+ user search), "dubai before air conditioning", "gta 6".
+Counts = FB reactions / comments / shares. TikTok shows a Terms-of-Service update banner (14 Jan 2027): NOT clicked. TikTok For You = local Gulf real-people clips, nothing >= 100K, no format.
+
+### D11 - SCORE 7/10 - "People in 1894" old-world ingenuity ball-head cartoons -> "People in 1950 Dubai" (ESCALATED, prototype made)
+- FB Lop Toons (page id 6158... = ~late 2025, 237K followers, "Short animations to make you smile"): "People in 1894" (ball-head sleeps; a candle burns down to a safety pin that drops = alarm clock;
+  caption "300 years later, and waking up is still a struggle") 792K / 2K / 16K. Its reels tab: 35M, 13M, 9.4M, 3.9M, 1.6M (relatable "Winter problems", "Childhood teleportation", "My leg 0.1 s after I sit down").
+- Copy wave already: TikTok "people in 1894" = 4+ re-uploads of the same candle clip (19 Dec - 28 Dec); FB re-uploads 16 h and 2 days old. A tiny TikTok page "Previously, in the Philippines"
+  (1.1K followers) does the same ball-head look as LOCAL history ("Filipinos were already hugging hotdog pillows in 1894 Manila", "Manila Bay, 1 May 1898") = the local twist exists but is unproven.
+- Ours: "People in 1950 Dubai / Kerala vs me in 2026": barjeel wind tower, coral-stone walls, roof sleeping with a wet sheet, clay water pot (Kerala kooja), falaj water channels, palm-frond arish houses.
+  Each one = an old trick that is REAL building engineering (Hidden Build lane) + the relatable "me today" punchline (AC 18°C, AED bill, still awake). 10-15 s, no voice needed, text only.
+- Competition check: FB "Before Modern Life" posted "How did people in Dubai sleep before air conditioning?" (3:32 long-form, 1 h old, no counts yet) = the topic is being picked up now; TikTok
+  "dubai before air conditioning" = real-footage nostalgia (Dubai in the 90s) + 1 cartoon (Dubai Logic "POV: your first Dubai winter"). Nobody does the cartoon ingenuity version for the Gulf.
+- Free: YES (PIL ball-head + flat painted scenes; our engine). RPM: low-mid (FB Content Monetization; relatable cartoons travel to US/UK). Fit 9 (Dubai, Kerala, civil).
+  Proof 8 x free 9 x RPM 4 x fit 9, minus the copy wave on the generic clip -> 7.
+- Prototype: tools/samples/people_in_1950_sample_2026-12-29.png (people_in_1950_sample.py).
+
+### D12 - SCORE 6/10 - AI "silent DIY build" timelapse page (Silent Builder) - huge proof, but not free
+- FB Silent Builder (AI-labelled page, id 6158851... = ~early 2026, 2.3M followers, "Visual timelapse of bunkers & creative builds, turning AI & DIY ideas into reality", sponsorship email in bio):
+  tonight "Wait Until the Dragon Wakes Up" 2.1M / 6.1K / 37K. Reels tab: 336M (!), 7.7M, 5.5M, 3.5M, 3.3M, 3.3M, 2.9M, 2.3M. Same AI man (grey tee, cap) builds a wall feature / fire pit / planter in silent timelapse.
+- Money: sponsorships listed in the bio. Free: NO (realistic AI video; Veo/Kling/vidIQ credits). Risk: realistic fake DIY = FB "AI content" label + possible inauthentic-content limits.
+- Fit 8 (builds). Proof 10 x free 2 x RPM 5 x fit 8 -> 6. Not escalated; worth a paid test only if Mohamed wants to spend video credits (one clip ~100+ credits; we have 170).
+
+### D13 - SCORE 6/10 - "2026 | 2027" split year-end AI reels (seasonal, ends ~1 Jan) - re-confirms D8 (27 Dec)
+- The Moral Lens (AI) "Put it down before 2027 begins" (stone man carrying a boulder, left half 2026 dark, right half 2027 light) 182K / 1.2K / 26K shares (14%).
+- Text-on-video share bait, same night: Positive Energy+ (AI) 8.8K / 1.4K (16%); BOSS Glenn "2027 will be full of blessings" 49.8K / 4.8K; Anything goes On "December is going to end" 11.6K / 2.3K (20%);
+  prayer/son letters Evi Fitria 36.7K / 5.7K, Tri Ayu Lestari 36.3K / 7.4K (20%), Paradita "My son, my hero" 2.5K / 248.
+- Money mechanic: Heritage Threads "Remember to stop before midnight on Dec 31st..." T-shirt reel 30.3K / 4.1K shares with a shop link (print-on-demand merch from a slogan reel).
+- For us (30 Dec-1 Jan only): Pravasi "2026 site | 2027 site" split. One-off. Free YES. Not escalated.
+
+### D14 - SCORE 6/10 - Stickman joke skits keep winning (re-confirms 4 Dec "Site Jokes")
+- stick ziko classroom "Sir, if my name is Me and your name is You, then who is stupid?" 595K / 2.6K / 15K. Stikbro couple "When I try to be productive" 200K / 1.9K / 4.5K.
+- DEMIC "The overthinker is still aiming. The doer already hit." (flat white stick archers on black) 269K / 1.3K / 8.7K = still posting the 8 Dec format.
+
+### D15 - SCORE 5/10 - Business-psychology one-liners
+- Business Thinking "People only pay for these 3 things" (old interview footage + yellow caption) 160K / 933 / 17K shares (10.6%) - archival footage = copyright risk.
+- ReCode Mind "A shoe company sent one of its salesmen to a village..." 21.1K / 125 / 1.2K (5.7%). For us: "Clients only pay a contractor for 3 things" (QS view). Free: YES (text + stickman). Not escalated.
+
+### D16 - SCORE 5/10 - 3D money / weapon explainers seen in search
+- Soul Mate 2 "WHY DO RICH PEOPLE BORROW MONEY THEY DON'T NEED?" #3DAnimation 20.3K / 308 / 1.7K (8.4%, 4 days). Unfold 911 "the graphite bomb explained in 3D" 6.2K / 649 (10.5%).
+- Money in 60 (verified) "Same street, same house. One has a job, the other starts a business. Who owns the building 10 years later?" 11.1K / 968 = the 8 Dec / 25 Dec lane, still copied.
+- How They Built It "This Pump Needs No Electricity... and Never Stops" (hydraulic ram) 17.1K / 862 (5%, 5 days) = Hidden Build topic idea (no-power pump).
+
+### Checked, off-fit / known lanes
+- AI animals: Instinct on Hold elephant mud slide 1.5M / 34K; Артём Токмачев AI cat "love story" 874K / 14K; Duffy & Harry AI cat 661K / 22K; DiDi AI baby POV 2.2M / 126K. (29 Nov lane; no fit.)
+- Real footage: Paletosos truck's drone (trucks parked as a number) 1.3M / 69K; Lelly e júnior prank 1.6M / 43K; Dan B Kim "Your checking account is $1,274,590,643,802" 142K / 5.2K (manifest text).
+- FB searches "crayon animation story" (Hindi Shinchan-character AI stories, tiny), "history explained animation" (old, small), "GTA 6" (small Spanish pages) = low-signal again.
+
+### Check of 28 Dec O53 (Verdane) in Chrome = CONFIRMED and stronger
+- youtube.com/@VerdaneYT: 22K subs, 15 videos. Dara ditch "How Did Rome Stop 50,000 Persians With a Ditch?" 2.4M in 10 days; Gerdkuh 1.6M (7 d); Carrhae 574K (5 d); Syracuse 465K (3 d);
+  Thermopylae 346K (1 d); Arsuf 1.8M (1 mo). Videos grew from 12-15 min to 32-36 min. Older ones 11-24K = the channel took off ~2 weeks ago. O53 "Civil Works That Won Wars" -> 8/10.
+
+### GTA 6 hooks (separate list) - TikTok "gta 6", read 29 Dec
+- Raygon "If Jason Repaired the House vs Didn't Repair for Lucia" (20 Dec) = the WITH vs WITHOUT format inside GTA -> ours: "Jason skipped this repair: in-game $0, real life AED X fine" (number on frame 1, 28 Dec rule).
+- GTA WORLD "You Can Now BECOME A COP in GTA 6 (New Police Mod)" (3 d); gaminginskyk "Did You Know Vicki Has a Secret Pill Habit in GTA 6?" (6 d); Vice Lore "You Can Actually Save Raul" (5 d);
+  TheSafehouse "Jason And Lucia are Dead?" (3 d); House of Highlights "Lucia drop kick of doom" fail (20 h); Lukster "HOW TO MAKE 700K EVERY 5 MINUTES" (29 Nov, still top liked); POLAR "President's SECRET BUNKER".
+- For us: "GTA 6 cop mod: the real Florida police academy takes X weeks and pays $Y" (real rule + number, 27 Dec 4-part recipe).

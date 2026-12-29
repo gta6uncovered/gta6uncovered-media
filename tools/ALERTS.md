@@ -1,5 +1,15 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-29 (night scout, ~21:50 UAE) - NEW FORMAT FOUND (7/10): "People in 1894" cartoons -> "People in 1950 Dubai vs me in 2026"
+**1. A ball-head cartoon page, Lop Toons (237K followers, ~1 year old), got 792K reactions / 16K shares for "People in 1894"**: a man sleeps, a candle burns down to a safety pin that drops = his alarm
+clock; caption "300 years later, waking up is still a struggle". Its other reels: 35M, 13M, 9.4M plays. The same clip is already re-uploaded by 4+ TikTok accounts (copy wave), so a plain copy is late.
+**2. Ours:** the old trick is REAL Gulf / Kerala building engineering: wind tower (barjeel), coral-stone walls, roof sleeping, clay water pot, falaj. Punchline = "me in 2026": AC on 18°C, AED bill,
+still awake. 10-15 s, text only, free with PIL. Fits Hidden Build. Note: an FB page "Before Modern Life" posted a 3.5-min "How did people in Dubai sleep before AC?" tonight, so move soon.
+Picture: tools/samples/people_in_1950_sample_2026-12-29.png.
+**3. Verdane check (yesterday's 7/10 "Civil Works That Won Wars") = CONFIRMED in Chrome, now 8/10:** the ditch video has 2.4M views in 10 days; the last 5 videos 346K-2.4M each, all under 10 days old.
+**Also seen:** an AI "silent DIY build" page (Silent Builder, 2.3M followers, top reel 336M) - huge, but needs paid AI video, 6/10.
+**Needs Mohamed:** yes/no on 3 "People in 1950" reels for Hidden Build (wind tower, clay pot, roof sleeping), and if he remembers any old Kerala/Gulf house trick from his family, that is the best episode.
+
 ## 2026-12-28 (audience psychology run, 23:25 UAE) - All 3 reels today were dropped in ~2 seconds: none had a NUMBER on frame 1
 **1. 078 Pay 'n' Spray, 079 busted vs Florida, HB b015 AC filter all got normal pools (151-239) but were watched only 2.0-2.3 s; 0.4-3.8% finished = our worst day ever.**
 None of them opened on a number: 078 'COPS REMEMBER YOUR CAR' + car icon, 079 'BUSTED IN GTA 6' + wallet, b015 'RINSE THIS. BILL DROPS?' over a grey square nobody reads as
