@@ -1,5 +1,14 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-30 (audience psychology run, ~23:25 UAE) - Still blind on Facebook (day 2); put a number on frame 1 of 085-089 anyway
+**1. Windsor still refuses every read** (Free plan = 1 account, 3 connected). The 080 vs 081 A/B, h007 and day-2 numbers stay unread; no rule changed on evidence.
+Nothing was posted on either Page today, so each blind day now costs us both data AND reach.
+**2. GTA makers, batch 084-089:** the 28 Dec 'only if 081 wins' condition is dropped. Rule 4 stands, so the FB frame 1 of 085/086/087/089 gets the stake as a NUMBER on a known object
+(e.g. 085 '$79.99 GAME vs a FREE download that steals your passwords'). YouTube titles stay search wording (rule 14).
+**3. Topic signal (outside evidence only):** new money tricks that survived the 8 Dec patch - hot-dog stash-bag glitch (27 Dec) and boat-on-trailer doubling (29 Dec), one source each
+(Cosmic Book News 30 Dec). Fits the 'trick that pays' + 'end on a fix' shapes; needs a 2nd source and a posting-day re-check first.
+**Needs Mohamed:** (1) Windsor: choose (a) keep only the GTA Page selected in 'plan accounts' (free), (b) upgrade, or (c) hand-read Meta Business Suite. (2) approve 084-089 so posting resumes.
+
 ## 2026-12-29 (audience psychology run, 23:25 UAE) - Windsor is paused: we are blind on Facebook until 2 accounts are removed or the plan is upgraded
 **1. Windsor refuses every Facebook read:** the Free plan counts 1 account and 3 are connected (2 Facebook Pages + 1 YouTube). So today's A/B (080 no number vs 081 '$1,925 REPAIR BILL'),
 HB h007 and the day-2 reads of 078/079/b015 could not be read. No rule was changed today.
