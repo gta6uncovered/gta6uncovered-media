@@ -1,45 +1,46 @@
 # GTA6 Uncovered + Hidden Build: lessons (rewritten daily by the learning task)
 
-Today (2026-12-28): vidIQ 20 Dec-10 Jan: 33 completed, 3 scheduled (last 29 Dec 15:00 UTC), 9 drafts 30 Dec-1 Jan (need approval), 0 failed |
-FB: 073 lawyer bill 537 plays / 30.2% finish (GTA records, grew x2.6 on day 2) | HB b014 toilet 287 = best HB pool | credits 170 (this run 0) |
-4 outlier cards (7, 6, 5, 4), 1 escalated (O53 siege engineering) | found before Mohamed: YES (Verdane lane).
+Today (2026-12-30): vidIQ 20 Dec-10 Jan: 36 completed, 0 scheduled, 9 drafts 30 Dec-1 Jan (need approval; the 30 Dec 09:00 UTC slot passed unposted), 0 failed |
+FB: no new reads since 28 Dec (Windsor paused: Free plan = 1 account, 3 connected) | 073 lawyer bill 540 plays / 30% = GTA record | credits 170 (this run 0) |
+4 outlier cards (6, 5, 5, 4), 0 escalated | found before Mohamed: no new >= 7 (17 new names logged, none strong enough).
 
 ## Doing more of
-- GTA: the 073 recipe = a BILL on frame 1 + an open loop ("then he comes back") + a real-life rule the viewer can use + cost in years of pay. Day-2 growers
-  (053, 063, 073) all end on something the viewer can USE or KNOW in real life.
-- LOSS/fee/fine framing; never end on a gain or a plain price gap (072 gold teeth 12.9%).
-- HB: "you're doing it wrong" with an object in the viewer's own home, saving said by ~4 s, FB cut at 16.5 s or less.
-- Hunt: dated lists with views/DAY (vidpickr 27 Dec) give brand-new channels; open their vidIQ /videos pages the same run.
+- GTA: the 073 recipe = a BILL as a NUMBER on frame 1 + an open loop ("then he comes back") + a real rule that PROTECTS the viewer + cost in years of pay.
+- Frame 1 = a number on an object recognised in one glance (rule 4). Words-only openings (078, 079, b015) were our worst holds ever (2.0-2.3 s).
+- HB: "you're doing it wrong" with an object in the viewer's own home, saving said by ~4 s, FB cut 16.5 s max.
+- Hunt: dated lists with per-channel recent views (vidpickr views/day, NEW digitalmaker.ai 30-day views) -> sort by recent views / subs, then open the channel page.
+- Our edge is EXPERTISE, not the shell: every card now asks "what does Mohamed know as a QS that this channel fakes?" (O57: "I priced 400 homes" beats "the Japanese swear by").
 
 ## Stop doing
-- HB yearly-benefit / payback-period endings (d007 solar 149 plays, 3.4% finish).
-- Generic "fastest growing faceless" and tubefilter/vidIQ-blog searches: old or famous channels only.
-- Treating a one-list number as proof: Verdane's 402K/day is from one source until the scout reads it.
+- HB yearly-benefit / payback-period endings (d007 solar 3.4% finish).
+- Generic "fastest growing faceless" / tubefilter / vidIQ-blog lists and AI-persona lanes (O60): old, famous or inauthentic-risk channels.
+- Fetching YouTube watch pages here: rate-limited every time today; use vidIQ /videos/index.md or OutlierKit, the scout reads YouTube in Chrome.
+- Escalating without a second source (Verdane was right, but only after Chrome confirmed it).
 
 ## Test next
-- Night scout: open @verdaneyt and @signalnonsense in Chrome (views per video, first upload date), plus the 5 unread vuela names from 21 Dec.
-- O53 pilot outline (no render until Mohamed says yes): Dara 530 AD - one question, the ditch shape withheld, QS take-off of the earthworks at the end.
-- New Year's Eve GTA ending: a cost/fee measured in "New Year fireworks shows" (loss, not gain).
-- Footage-vs-drawn final read 29 Dec (interim: the gap is 073's content, not footage).
+- Mohamed picks ONE pilot for the week from the escalated list (Verdane "Civil Works That Won Wars" 8/10 is the strongest: confirmed 2.4M in 10 days).
+- Windsor: once Mohamed picks (a)/(b)/(c) from the 29 Dec alert, read the 080 vs 081 A/B (number on frame 1) before batch 084-089 is changed.
+- O57 as one Hidden Build long-form title: "I've priced 400 homes - 9 things you never see in well-built ones" (US homeowners 50+, high RPM). Outline only, no render.
+- O58 title frame for Gulf Mega-Doc: "Europe won't believe how Dubai ..." (foreign-viewer wonder).
+- Night scout: open exe.plained, Jagan Toon, Roki Explains (digitalmaker 30 Dec) + the 5 unread vuela names from 21 Dec, in Chrome.
 
 ## Biggest risk / opportunity
-- RISK: still $0; 34 days to 1 Feb 2027. Queue ends 29 Dec; 9 drafts (30 Dec-1 Jan) post only after Mohamed approves them.
-- RISK: kits now sell the karma-stickman and "In this town" looks in one click (Higgsfield free skills, 26 Dec) -> those shells saturate fast; only the real site/QS
-  angle keeps us out of YouTube's "interchangeable" demonetization.
-- OPPORTUNITY: long-form history lanes (Verdane, Ink Explainer, GoDocs) pay higher RPM than Shorts and are code-drawable; "civil works that won wars" is a lane
-  where Mohamed's quantities are a real, uncopyable edge.
+- RISK: still $0; 33 days to 1 Feb 2027. Nothing is scheduled: the 9 drafts (30 Dec-1 Jan) post only after Mohamed approves, so every day without approval is a day with 0 posts.
+- RISK: we are blind on Facebook (Windsor paused) and the frame-1 A/B is unread; makers keep writing to an untested rule.
+- OPPORTUNITY: Higgsfield "Arena Zero" film contest (any account incl. free, 18+, $50,000 grand prize, submissions 30 Dec-6 Jan). A 1-3 min engineering film can be made free
+  with our engine; entering needs Mohamed's own login. Low odds, but the only cash prize on the radar this week.
+- OPPORTUNITY: older-US "expert listicle" long-form (O57) pays the highest RPM we have seen in a code-drawable lane.
 
-## Owner's critique (28 Dec)
-- Did we find anything before Mohamed today? YES: Verdane's lane (O53) and Signal & Nonsense were in none of our logs and none of his links. But the proof is one
-  list, and we have not read a single Verdane video ourselves - it must be confirmed before anyone builds.
-- We are again adding alerts faster than Mohamed can approve them (9+ escalated pilots still pictures only). The next check-in should ask him to pick ONE pilot
-  for the week, not add another.
+## Owner's critique (30 Dec)
+- Did we find anything before Mohamed today? NOTHING NEW >= 7. 17 new names (digitalmaker) were in no log, but the strongest is a 6. Honest day: better than inventing a 7.
+- Good: no new alert added while 9+ pilots wait for approval (the 28 Dec critique asked for exactly this).
+- Weak: 3 handles (exe.plained, Jagan Toon, Roki Explains) could not be resolved from here; the hunt still depends on the night scout's Chrome for proof.
 - Nothing published, edited or deleted. No one messaged. No logins. 0 credits.
 
 ## Daily log
 - 2026-11-23..12-08: YT 2,754 -> ~12,550 (GTA Shorts stalled 1 Dec); Hidden Build launched 2 Dec; one outlier found first most days.
-- 2026-12-14..12-20: HB crane 1.3K; FB pool tests; "Your Fixes vs the Storm", "Built wrong ON PURPOSE", "Who lasts?" found first; FB AI-label rule found 14 days late.
-- 2026-12-22: Kinetic "Why This X Does a Weird Thing" (190M) found first, 8/10 escalated.
-- 2026-12-24: O48-O50 (6 each), none escalated. 2026-12-26: O51-O52 (4 each), none escalated; 27 completed / 0 failed.
-- 2026-12-28 (learning run): 33 completed / 3 scheduled / 9 drafts / 0 failed (20 Dec-10 Jan). O53 Verdane siege engineering 7 ESCALATED, O54 Countryballs 6,
-  O55 Manufacturing Hobbies 5, O56 others 4. New source vidpickr. Credits 170, used 0.
+- 2026-12-14..12-22: HB crane 1.3K; "Your Fixes vs the Storm", "Built wrong ON PURPOSE", "Who lasts?", Kinetic "Why This X" (190M) found first.
+- 2026-12-24..12-26: O48-O52 (4-6), none escalated; 27 completed / 0 failed.
+- 2026-12-28: 33 completed / 3 scheduled / 9 drafts / 0 failed. O53 Verdane 7 ESCALATED (confirmed 8 on 29 Dec), O54-O56 (6, 5, 4). Credits 170, used 0.
+- 2026-12-30 (learning run): 36 completed / 0 scheduled / 9 drafts / 0 failed (20 Dec-10 Jan). O57 6, O58 5, O59 5, O60 4; none escalated. New source digitalmaker.ai.
+  Radar: Higgsfield MCP 3.0 (paid), Arena Zero contest, Meta invite-only monetization. Credits 170, used 0.

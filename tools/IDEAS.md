@@ -102,76 +102,11 @@
 - O48 6 Cozy Village Tales Ghibli village Shorts (217.8M); O49 6 IF Animations what-if long-form; O50 6 "decoder" Shorts (what each colour MEANS).
 - D1 7 ESCALATED money "who gets what" sepia office-conveyor reels (= Payment Chain lane); D2 6 Accidental Engineer "How ordinary becomes crazy" 3D;
   D3 6 year-end nostalgia text; D4 5 3D body hacks; D5 5 8-bit pixel "How X Works"; D6 4 2D couple on photo background.
-## Outliers 2026-12-26 (daily learning run, free web only, ~25 searches/fetches; vidIQ youtube-stats pages for new handles needed approval, not read)
-Method: vuela.ai list (week of 21 Dec), trendreport.com faceless (week of 26 Dec), gen.pro "trending faceless niches Dec 2026" (13 Dec), everygen.ai (19 Dec),
-branzly (1 Nov), taletok (11 Oct), outlierkit channel pages, vidIQ youtube-stats searches ("Dubai explained", "stickman", "engineering 3D", "explained money").
-### O51 - SCORE 4/10 - "True-news footage" Shorts method (everygen.ai, 19 Dec): pick a viral TikTok news story < 30 days old, no Shorts channel has it, 25-40 s
-- Named: GJShortz 4.14M subs / 209M views in 7 d; Mindova 3.57M / 386M in 7 d; Sassy 2.64M / 174M; DougLass (first Short May 2026, 5 Shorts > 20M). Not in any log before today.
-- Uses OTHER people's footage = reused-content / inauthentic risk (YPP Jul guidance), not code-drawable, off-fit. Lesson only: "story < 30 days old + nobody covered it yet"
-  is the same rule as our copy-wave check. Proof 9 x free 1 x RPM 4 x fit 2 -> 4.
-### O52 - SCORE 4/10 - Hindi AI "animated ghost story" one-hits (gen.pro, data 11 Dec): Secret Kahaniya 3.0M on 4.3K subs, but runner-up 16K, median ~1.1K
-- One-hit lane, AI-slop risk, horror off-fit. Vegetable-village cartoons (Aloo Ki Toons 1.82M on 5K subs; 7 channels < 10K subs cleared 100K) = already logged, off-fit.
-### Not opened (scout: open in Chrome, 2 min each) - vuela 21 Dec list, new names never in our logs:
-- InkAndVibe (2 months, 9.8M peak), Rnow Ranking (4 mo, 2M, ranking Shorts?), AI katha (12 mo, 9.8M, "AI story videos"), Ravi Tech Hub (8 mo, 8.5M),
-  Sonali90sStories (6 mo, 492K, 90s nostalgia = Kerala-90s fit?). Search did not return their vidIQ pages; direct fetch needs approval.
-### Checked, no card
-- Worker Vision (2.31M subs, 6.0B views, joined Jan 2024 = too old; reposted real site/farm footage). Zoova 3D, 3D all, Life Doodles, Tell It Animated, PsychToons,
-  The Paint Explainer = old or known. Branzly/taletok: all 2026 channels (Ryoga, Explainer Chris, Mack, Axen) already logged.
-- trendreport rising topics (26 Dec): Last Elevator Roblox, Zelda trailer, king tides, Vajpayee 25 Dec special = news/gaming spikes, off-fit.
-### Radar 2026-12-26 (last 7 days)
-- YouTube: nothing new after 10 Dec (accept YPP terms by 31 Jan 2027; 1 Feb 2027 thresholds). Jul guidance still the line: no generic/repetitive, no "interchangeable"
-  copied formats, AI fine with real creative input. Facebook: nothing new after Creator Fast Track / originality posts.
-- Claude video skills: video-talkcraft (github Vincentwei1021/video-talkcraft, Sep): script + audio -> word timings -> storyboard -> Remotion render, 78 motion recipes.
-  License PolyForm NONCOMMERCIAL = not for a monetized channel; read its recipes for ideas only. HyperFrames/Remotion: nothing new.
-- Free AI video: no new free tier found (Google Vids Omni 1.2 Flash 3 x 15 s/month still the only free route). Registry (video generation, animation, analytics,
-  remotion, motion graphics): Motion, Stewdio, Moda, Picsart = nothing new and free.
-- vidIQ free list (20 Dec-5 Jan): 27 completed, 9 scheduled (to 29 Dec), 0 failed. Credits 170 (150 renewable + 20 add-on); this run used 0.
-
-## Discovery 2026-12-27 (night scout, ~20 min, READ-ONLY, Chrome device 2b9644b4; FB acting as the Hidden Build Page, Malayalam UI)
-Read: ~27 FB Reels (feed), 1 FB page (L Stick Pakeer reels tab), 5 TikTok video searches (no CAPTCHA; 1 over the max of 4, noted), 1 FB video search.
-Terms used tonight: "stickman karma" (TT), "how it's built 3d animation" (TT), "in this town 3d" + "in this town" (TT, follow-up), "gta 6" (TT), "malayalam ai video" (FB).
-Not run (time): money explained, Dubai, satisfying build, AI story series; TikTok For You not read. Counts are FB reactions / comments / shares; reel ages not readable in the feed.
-
-### D7 - SCORE 7/10 - "He laughed at his trick... then karma" 2-stickman reels -> "Site Karma" (ESCALATED, prototype made)
-- FB L Stick Pakeer "He laughed at his friend's upside-down umbrella - but karma hits differently" (desert, the umbrella collects water from a tap): 2.8M / 17.2K / 69K shares (2.5%).
-  Page: 485K followers, page id 61596... (new 2025-26 page), reels tab shows 210M, 8.2M, 817K, 506K plays. Slogan "Don't Take Life Seriously!".
-- Same night: Stick Man "He paid people to lie in the mud so his shoes stayed clean... nobody can climb it for you" 405K / 10K; The Stickman Way "Build your own ladder" 295K / 30K shares (10.2%);
-  Stick Karma Toons "He cut his price in half and laughed first" 61.2K (AI label).
-- Format: flat stickmen (white round heads, colour shirts), bright 2D background, 10-25 s, no voice, music + 1-line caption; two people, one mocks the other's odd habit, then the
-  situation proves the habit right. Hook = "He laughed at his ...".
-- SATURATION: TikTok "stickman karma" = copy wave since Oct (umbrella story re-made by 10+ accounts: STICKMAN X FLECT, PutraStick, stickman LOL, Viral Lab...), TikTok likes mostly 30-4K,
-  top 41.2K. The generic karma story is crowded; FB still pays it out.
-- Our twist: the "odd habit" is a REAL site practice (curing concrete, rebar cover, expansion joints, sunshade on block work), the karma is physics, the last line teaches it. Free: YES (PIL).
-- RPM: low-mid (FB Content Monetization; US share of a stickman page unknown). Fit: 9 (civil/QS in Dubai heat). Proof 9 x free 9 x RPM 4 x fit 9, minus saturation -> 7.
-- Prototype: tools/samples/karma_trick_sample_2026-12-27.png (karma_trick_sample.py).
-
-### D8 - SCORE 6/10 - "Next year 2027 you will be in X" manifestation template wave (seasonal, ends ~2 Jan)
-- Same audio (victorianpoetry) on many pages: tzengin.29 "Next year at Edinburgh" 320K / 12K; Jehanzeb Cheema "Edinburgh soon" 224K / 8.9K; MylittleEdinburgh 73.1K; Beautiful New Zealand 5.1K.
-  Plus Barb Schmidt "May your 2027 be filled with Growth" 3.3K / 636 shares (19%).
-- For us (29 Dec-1 Jan only): "Next year you will be working in Dubai" Pravasi text over a Dubai picture. Free: YES. One-off, not escalated (same idea as D3 25 Dec).
-
-### D9 - SCORE 6/10 - Stickman / sticker "life lesson parable" reels with high shares
-- The Octopus Theory "Life Has More Than One Broken Bridge" 113K / 12K shares (10.6%); The Stickman Way 295K / 30K shares (10.2%). Lesson reels = share bait.
-- Overlaps D7 and our 7 Dec "Payment Chain" lane. Free: YES. Not escalated on its own.
-
-### D10 - SCORE 5/10 - "In this town, ..." blocky 3D rule-world Shorts (Roblox look)
-- TikTok "in this town": posts every hour (Vexo 6 h, HUSSER 4 h, BigDani 16 min); tutorials and kits already sold (MaxVault "free Claude + Blender kit", VxrStudio Claude skill,
-  blockframeacademy.com, Fidel 26 Nov). New to our logs. Like counts did not load.
-- Kids/Roblox audience = low RPM, and the lane is already at the "sell the course" stage. Free: PARTLY (Blender). Fit 3. Not escalated. Watch only.
-
-### Checked, nothing new / lane notes
-- FB feed other big ones (off-fit): Ngô Duy Huấn AI eating-challenge 1.7M / 47K; Dreamy Grove Ghibli AI cooking 44.8K; Zach Choi ASMR 57.3K; travel pages.
-- TikTok "how it's built 3d animation": known lanes (Timmy architecturetimmy "How Atlantis The Royal was designed", The Building Box, Mildly Elsewhere, Spakkzz).
-  New small: howitsbuilt.3d (1 week); Arabic page "ليش لا" "How Madinah's Giant Umbrellas Were Built" (1 h old) = Gulf/Arabic 3D construction copies starting.
-- FB "malayalam ai video": Malayalam AI pages post celebrity deepfake dances (LunaLooms.ai 32.2K, Mallubox.ai) = avoid (likeness risk). Nostu Mallu AI series "Part 2" 6.8K.
-
-### GTA 6 hooks (separate list) - TikTok "gta 6", read 27 Dec (likes not shown on tiles)
-- The NPC Lab "I broke into every mansion in Capri, and these are the best ones" (5 d) = ranking-of-places hook.
-- gtavicenow "This hidden house in GTA 6 could be hiding $70,000 worth of loot!" (6 d); Hemin "I found a house full of money" (3 d); ToutSurGTA6 "50000$ spot" (1 d).
-- Jiyko "$900,000 in less than three minutes... save it so you can replicate it" (1 d) = save-bait glitch; nahv "best loot spot you don't know" (2 d) still top.
-- Munoo "How to rob banks" series (19 Dec) still in the top results.
-- For us: "This GTA 6 house hides $70,000 - the same loot in real life would cost you [real consequence]" (loss ending, per the 26 Dec rule).
-
+## Outliers 2026-12-26 + Discovery 2026-12-27 (condensed 30 Dec; full text in git history)
+- O51 4 true-news footage Shorts (GJShortz/Mindova/DougLass, reused-content risk); O52 4 Hindi AI ghost one-hits. Unopened vuela 21 Dec names: InkAndVibe, Rnow Ranking,
+  AI katha, Ravi Tech Hub, Sonali90sStories (scout, Chrome).
+- D7 7 ESCALATED "He laughed at his trick... karma" stickman -> "Site Karma" (prototype karma_trick_sample_2026-12-27.png); D8 6 "Next year 2027 you will be in X" (seasonal);
+  D9 6 stickman life-lesson parables (10% shares); D10 5 "In this town" blocky 3D (kits already sold). GTA hook: "this house hides $70,000" -> loss ending.
 ## Outliers 2026-12-28 (daily learning run, free web only, ~15 searches/fetches)
 Method: NEW source vidpickr.com/blog/faceless-youtube-channels-growing-now (dated 27 Dec, 8 channels < 6 months old, views/day + speed-up multiple),
 vidIQ youtube-stats /videos page for @signalnonsense, tubefilter/vidIQ blog lists (old or off-fit), radar searches. None of the 8 vidpickr names was in any log.
@@ -258,3 +193,40 @@ Counts = FB reactions / comments / shares. TikTok shows a Terms-of-Service updat
 - GTA WORLD "You Can Now BECOME A COP in GTA 6 (New Police Mod)" (3 d); gaminginskyk "Did You Know Vicki Has a Secret Pill Habit in GTA 6?" (6 d); Vice Lore "You Can Actually Save Raul" (5 d);
   TheSafehouse "Jason And Lucia are Dead?" (3 d); House of Highlights "Lucia drop kick of doom" fail (20 h); Lukster "HOW TO MAKE 700K EVERY 5 MINUTES" (29 Nov, still top liked); POLAR "President's SECRET BUNKER".
 - For us: "GTA 6 cop mod: the real Florida police academy takes X weeks and pays $Y" (real rule + number, 27 Dec 4-part recipe).
+
+
+## Outliers 2026-12-30 (daily learning run, free web only, ~22 searches/fetches; YouTube watch pages rate-limited, not read)
+Method: NEW source digitalmaker.ai/fastest-growing-faceless-channels (updated 30 Dec: 50 channels, subs + 30-day views + style tag; no ages), vidpickr (27 Dec, all known),
+vidIQ youtube-stats + OutlierKit channel pages, radar searches. 17 of the 50 digitalmaker names were in no log (checked with git log -S).
+### O57 - SCORE 6/10 - "The Japanese swear by..." over-50 home/frugal listicle long-form -> "I priced 400 villas: 9 things good homes never have" (QS listicle)
+- Frugal Japan (@FrugalJapan, OutlierKit: ~0.4-1 yr, 42.8K subs, 68 videos, avg 67.7K, ~28 min): "The Japanese Only Need 23 Groceries Every Week" 844K; "11 Essential
+  Groceries After 50" 699K. Audience US 80%, 55+ = 45%, 65% female = high RPM (est. $8-15). Same lane: The Japanese Method (161K, "I Decluttered 4,000 Houses. These 9 Things
+  Never Turned Up in the Clean Homes"); digitalmaker 30 Dec: Japan Living Secrets 27.2K subs / 1.6M in 30 d, Yutori Japan 32.2K / 3.1M, Japan Living Inside 14.6K / 1M (2D animated).
+- Shell = "an expert/culture who knows + a number + 'after 50' + a money saving". Copying "the Japanese" is not ours (inauthentic risk). OURS: Mohamed's real QS expertise for
+  older homeowners: "I've priced 400 homes - 9 things you never see in well-built ones", "11 home repairs that cost 10x if you wait (after 50)". Code-drawn icons + text, long-form.
+- Free YES (PIL/engine_long). Fit 7 (expert voice, but US-homeowner topics, not Dubai). Proof 6 (lane real, each channel mid-size) x free 8 x RPM 9 x fit 7 -> 6. Not escalated:
+  test it as ONE Hidden Build long-form title when a long-form slot opens.
+### O58 - SCORE 5/10 - "America won't believe China's..." mega-engineering Shorts (Machine Eye, @machineeye, joined 2016)
+- 342K subs, 216 videos, ~157K views/day in the last 28 d (14 Shorts + 1 long), est. $4.97K ad revenue 2-29 Dec (vidIQ model). "America Won't Believe These 20 Things in
+  China's INSANE 8D City!" ~1.59M; "How Did China Build a Massive Bridge on Nearly Vertical Cliffs" (27 Dec).
+- Old channel + real footage = not ours. Lesson only: the "<country> won't believe" foreign-viewer frame on megaprojects = a title test for our Gulf Mega-Doc lane
+  ("Europe won't believe how Dubai cools a street"). Free PARTLY. Fit 7. 5.
+### O59 - SCORE 5/10 - Long-form "spot the difference / are you a genius" puzzle videos
+- Quizonaut Turtle (OutlierKit: ~2 yrs, 44K subs, 685 videos, ~22 min, avg 19.9K, top 484K, ads ~$2-3K/month); Quizzie Cafe 48.1K subs / 3.3M in 30 d (digitalmaker).
+- Fully code-made (PIL: draw a scene, change 3 things, countdown). Ours: "Spot the 5 site-safety hazards" / "find the 3 construction mistakes" = real civil teaching. Proof weak
+  (avg 20K), RPM low-mid. Free YES. Fit 6. 5. Cheap to prototype later.
+### O60 - SCORE 4/10 - AI-avatar "country singer" / persona channels (digitalmaker 30 Dec)
+- Country Kelana 58.6K subs / 12.4M in 30 d, Revival Country 39.8K / 5.7M, Burl Sizemore 14.9K / 1.5M, Just Toast 77.2K / 27M (AI avatar). AI persona = inauthentic/
+  likeness risk, off-fit. Watch only.
+### Checked, no card
+- digitalmaker other new names: Machine Eye (O58), exe.plained 22.4K / 3.4M (could not resolve the handle; "explain dot exe" is a 2018 channel), Torec stickman 501K / 12.5M
+  (= stickman lane, covered), Genuine Data, Unreal Aired, Roki Explains, Matty Invests, Lucas Grant, Jagan Toon 63.6K / 3.5M (handle not found) -> scout opens 3 in Chrome.
+- YourEngineeringShorts (2.03M/day) = already O39 (reused clips). Aliens Uncovered (runtimeguru, 3.2M in 28 d) = known.
+### Radar 2026-12-30 (last 7 days)
+- Higgsfield MCP 3.0 (27 Dec): Claude connector (mcp.higgsfield.ai/mcp) with /anime, /3d, /music, /sfx, video edit; PAID plan or trial, credits per generation -> not free, no action.
+  Higgsfield Genkai video-to-anime (26 Dec, price not stated). Higgsfield "Arena Zero" film contest: $50,000 grand prize, 16 awards, any account incl. free, 18+,
+  submissions 30 Dec - 6 Jan 2027 -> only Mohamed can enter (his login); a 1-3 min Hidden Build-style film could be made free with our engine. Ask in the check-in.
+- Meta (11 Dec article): Content Monetization is invitation-based; 10K followers / 600K minutes no longer guarantee entry; mass-produced AI content penalised. Nothing after.
+- YouTube: nothing new after 1 Oct (re-uploaded Shorts with nothing added get less reach). YPP terms by 31 Jan, thresholds 1 Feb 2027.
+- Registry (video generation, animation, youtube analytics, motion graphics, higgsfield): Motion, Stewdio, Moda, Picsart = nothing new.
+- vidIQ free list (20 Dec-10 Jan): 36 completed, 0 scheduled, 9 drafts (30 Dec 09:00 UTC - 1 Jan, need approval), 0 failed. Credits 170, used 0.
