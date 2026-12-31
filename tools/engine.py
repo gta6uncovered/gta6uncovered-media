@@ -401,7 +401,7 @@ def draw_el(d, e, lt):
     elif ty == 'receipt':
         # itemised bill: rows appear one by one, total underlined
         rows = e['rows']; x0, x1 = 130, W - 130
-        top = y - 40; bot = y + len(rows) * 92 + 140
+        top = y - 75; bot = y + len(rows) * 92 + 140
         if lt >= 0: d.rounded_rectangle([x0 - 30, top, x1 + 30, bot], 18, fill=(245, 242, 232), outline=(30, 30, 30), width=4)
         d.text((W / 2, top + 36), e.get('title', 'RECEIPT'), font=F(AB, 40), fill=(40, 40, 40), anchor='mm')
         for j, (lab, val) in enumerate(rows):
