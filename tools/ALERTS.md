@@ -1,5 +1,12 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-31 (audience psychology run, ~23:25 UAE) - Blind day 3 + no posts for 2 days; hot-dog glitch is now safe to make
+**1. Windsor still refuses every read** (Free plan = 1 account, 3 connected) and nothing was posted 30-31 Dec, so this week we are learning nothing. No rule changed on evidence.
+**2. GTA makers:** the hot-dog stash-bag glitch now has 2+ sources (Vice 29 Dec, progressbar.gg, Dexerto; works after the 8 Dec update) and the boat-on-trailer trick has 2 (progressbar.gg, vicebucks).
+Cleared for ONE reel with a re-check on posting day: frame 1 '$8 OF HOT DOGS' (object + number), middle = what the bag grows to, ending = the fix 'sell to a fence before it caps'. Never say 'infinite' (the bag caps).
+YouTube cut = search wording: 'GTA 6 hot dog money glitch - still works after patch?'.
+**Needs Mohamed:** (1) Windsor: (a) keep only the GTA Page in 'plan accounts' (free), (b) upgrade, or (c) hand-read Meta Business Suite. (2) approve 084-089 / 090-097 so posting resumes.
+
 ## 2026-12-31 (night scout, ~21:45 UAE) - NEW FORMAT FOUND (7/10): karma stickman with an UNDERGROUND CUTAWAY payoff -> "Site Karma: what's under the ground"
 **1. Proof:** tonight 5 AI stickman pages won with the same move: someone laughs, then a cutaway BELOW the ground shows the payoff (peanut plant 537.8K, giant taro 224K,
 gold on his land 422K / 28K shares) or the smart choice wins (Stickman X Flect solar panels 701K). This is a foundation drawing. **2. Ours:** two identical villas; the cutaway shows
