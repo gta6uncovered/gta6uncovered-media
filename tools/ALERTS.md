@@ -1,5 +1,13 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2026-12-31 (night scout, ~21:45 UAE) - NEW FORMAT FOUND (7/10): karma stickman with an UNDERGROUND CUTAWAY payoff -> "Site Karma: what's under the ground"
+**1. Proof:** tonight 5 AI stickman pages won with the same move: someone laughs, then a cutaway BELOW the ground shows the payoff (peanut plant 537.8K, giant taro 224K,
+gold on his land 422K / 28K shares) or the smart choice wins (Stickman X Flect solar panels 701K). This is a foundation drawing. **2. Ours:** two identical villas; the cutaway shows
+a thin pad on wet fill vs piles to rock: "He laughed at his friend for burying AED 60,000 under the ground... then the rain came." Series: piles, waterproofing, rebar cover, drainage.
+FREE with PIL. Picture: tools/samples/karma_underground_sample_2026-12-31.png. **3. Also seen:** "Last Line Visuals" one-line true-history 3D stickman (86.6K in 1 day, 6/10);
+Mountain Dwellings building copied by 4+ pages (6/10); GTA hook "Hot dogs can make you rich in GTA 6" 163.8K.
+**Needs Mohamed:** yes/no on one "what's under the ground" test reel for Hidden Build, and check the AED 60,000 pile figure for a G+1 villa (or give a real number).
+
 ## 2026-12-30 (audience psychology run, ~23:25 UAE) - Still blind on Facebook (day 2); put a number on frame 1 of 085-089 anyway
 **1. Windsor still refuses every read** (Free plan = 1 account, 3 connected). The 080 vs 081 A/B, h007 and day-2 numbers stay unread; no rule changed on evidence.
 Nothing was posted on either Page today, so each blind day now costs us both data AND reach.

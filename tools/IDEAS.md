@@ -230,3 +230,52 @@ vidIQ youtube-stats + OutlierKit channel pages, radar searches. 17 of the 50 dig
 - YouTube: nothing new after 1 Oct (re-uploaded Shorts with nothing added get less reach). YPP terms by 31 Jan, thresholds 1 Feb 2027.
 - Registry (video generation, animation, youtube analytics, motion graphics, higgsfield): Motion, Stewdio, Moda, Picsart = nothing new.
 - vidIQ free list (20 Dec-10 Jan): 36 completed, 0 scheduled, 9 drafts (30 Dec 09:00 UTC - 1 Jan, need approval), 0 failed. Credits 170, used 0.
+
+## Discovery 2026-12-31 (night scout, ~22 min, READ-ONLY, Chrome device 2b9644b4; FB acting as the Hidden Build Page, Malayalam UI)
+Read: 24 FB Reels (feed, captions expanded), 16 TikTok For You videos, 9 FB video searches, 2 TikTok searches (no CAPTCHA; ToS banner for 14 Jan 2027 NOT clicked).
+FB terms: "construction explained", "stickman explained", "cartoon true story", "AI animation channel", "Claude video", "Malayalam AI video", "satisfying build", "GTA 6" (+ 2 follow-up lookups: Last Line Visuals, Mountain Dwellings copies).
+TikTok terms: "gta 6", "how it's built animation". Counts = FB reactions / comments / shares. Feed tonight = ~60% New Year (fireworks, "send this to someone", 2026|2027).
+
+### D17 - SCORE 7/10 - Karma stickman with an UNDERGROUND CUTAWAY payoff -> "Site Karma: what's under the ground" (ESCALATED, prototype made)
+- Feed + searches, all AI-labelled 2D stickman pages: Stickman X Flect "FLECT laughed at STICK for using solar panels. But when darkness fell, karma had a different plan" 701K / 1.4K / 7.4K;
+  Animation Story World "He laughed at his friend's tiny peanut plant - until harvest time revealed the massive treasure growing silently underground" (12 Dec) 537.8K / 1.6K / 5.2K;
+  Dania Suna "He Laughed at the Tiny Plant... Until Harvest Day" (giant taro, soil cross-section) 224K / 761 / 1.5K; Laugh Stickman "found gold on his land" 422K / 28K shares;
+  Oops Stickman 1.8M / 33K; L Stick Pakeer umbrella still 2.9M / 70K.
+- NEW vs 27 Dec D7: the reveal is a CUTAWAY below ground (roots, gold, taro) and the karma is a smart choice (solar). That is exactly a foundation drawing.
+- Ours: two identical villas above ground; the cutaway shows a thin pad on wet fill vs piles to rock; "He laughed at his friend for burying AED 60,000 under the ground... then the rain came."
+  Series: piles vs pad, waterproofing membrane vs none, rebar cover vs none, deep vs shallow drainage. 10-15 s, text only, loop on the last line.
+- Free YES (PIL; engine.py). RPM low-mid (FB). Fit 9 (civil/QS, Dubai, Hidden Build). Proof 9 x free 9 x RPM 4 x fit 9, minus copy wave on generic karma -> 7.
+- Prototype: tools/samples/karma_underground_sample_2026-12-31.png (karma_underground_sample.py).
+
+### D18 - SCORE 6/10 - One-line true-history 3D stickman micro-stories (Last Line Visuals, page started ~29 Dec)
+- "100,000 men ran from a song. The two who played it were scared the whole time." (Empty Fort story; white 3D stickmen, night wall, small italic caption) 86.6K / 369 / 1.2K in 1 day.
+  Same page: "He yelled 3 words at his son. They were his father's." 1.4K; "He let go of his friend for $1,000,000" 466. One hit, new page.
+- Shell = a shocking true number + a twist line. Ours: "Civil Works That Won Wars" (O53) as 20 s Shorts ("50,000 Persians stopped by a ditch."). Free YES (Blender stickmen / PIL). Fit 7. -> 6.
+
+### D19 - SCORE 6/10 - One famous building copied by 4+ pages in 5 weeks (Mountain Dwellings, Copenhagen: "80 houses on top of a parking garage")
+- Engineering Explained (page id 615968... = brand-new, Dec 2026) 3D isometric + captioned voice, 1:17: 52.8K / 175 / 1.6K (5 days). Copies: Human Science (AI) 23.9K (24 Dec),
+  City Architecture Gang 2.4K (8 Nov), shubh (27 Dec), luxury home design 1.5K. Also Civil Engineering "3 steps of isolated footing (3D)" 23.4K / 1.2K; Engineer's View G+1 RCC 45.8K / 2.8K.
+- = Hidden Build lane confirmed (29 Nov). Rule: when one building shows up on 3+ pages, make OUR version within a week with the QS cost number. Free PARTLY (Blender). Fit 9. Proof 5 -> 6.
+
+### D20 - SCORE 5/10 - AI 3D life-lesson stories (huge, not ours)
+- Studio Toon "True wealth isn't measured by money..." 1.4M / 8.9K / 62K; Meli Animation "New House, New Car, New Baby... Tell Nobody" 808K / 4.9K / 31K; Cartoon Family By Disha 1.2M;
+  scene11.ai jungle treehouse 410K. Paid AI video (Veo/Kling). Free NO. Fit 4. Money idea only: "Tell nobody" money-silence line -> a QS line "Tell nobody your budget before the tender".
+
+### D21 - SCORE 5/10 - Seasonal New Year (ends ~2 Jan): AI drone shows + share-bait text
+- Drone Aura (AI) "2027 Heart Drone Light Show" 838K / 8.6K / 102K (12%); Global Drone Shows "Burj Khalifa New Year Fireworks 2027" 647K / 73K; Sky Beast (AI) KL 424K / 58K;
+  "send this to someone who made your year better" fireworks text (Fizaaanaa 49.7K, Jetson 3.5K shares); Drone ShotPuno "Manifesting a year of blessings" 55.1K / 39K shares (71%!).
+  Lesson: a "send this to someone" line on a pretty clip gets shares above reactions. Seasonal; not escalated.
+
+### Checked, low-signal
+- FB "Malayalam AI video": Kusurthi Stories / Frame Vibe Midea Kerala home-chat skits 500-2.7K, AI Kathalokam Sheru Bhai 26.9K = Malayalam AI lane still small (no proof).
+- FB "Claude video": tool tutorials with comment funnels (Sergey.ai "Comment CLAUDE" 5.1K / 2K comments; duekneel "2D animated videos with Claude on your phone" 2.4K / 520 shares; Techwkevin "explained like a caveman" 21.8K).
+  Spark Grow "cinematic 3D explainer videos with Gemini AI" 1.3K reactions / 1.1K comments in 10 h (comment-keyword funnel).
+- FB "satisfying build": old (Jan-Mar 2026) winners: Sano Creator mini bridge 1.4M, Smart Graphics container house 403.7K, Primeval Architecture river home 403.4K; new: Nax Creative footbridge 44.8K (2 d).
+- TikTok For You: Shanghai NYE countdown 430K / 87K shares; golf 100.9K / 40K; nothing format-worthy. "how it's built animation": Timmy 3D (Burj Khalifa, Atlantis The Royal), Build3D Lalibela (1 d) - known lane, no counts shown.
+- FB "GTA 6": small Spanish pages again (Miletto). FB GTA search stays low-signal: drop it from rotation, keep TikTok "gta 6".
+
+### GTA 6 hooks (separate list) - TikTok "gta 6", read 31 Dec
+- Nixstah "Hot dogs can make you rich in GTA 6" 163.8K (2 d) -> ours: "GTA 6 hot dog cart vs a real Miami hot dog cart: permit $X, daily take $Y" (real number on frame 1).
+- SLY GTA "open a bank vault without calling Yasmani" 156.4K (1 d) -> "How much a real bank vault door costs to build (and why drilling takes days)".
+- luko "best scoop containers in GTA 6" 574.2K (10 Dec) -> "A real 40 ft shipping container: price, and what's inside one".
+- The NPC Lab "The only 4 vehicles you'll ever need" 35.1K (3 d); House of Highlights Lucia drop kick 945.4K; Lukster "700K every 5 minutes" 711.5K (still top).
