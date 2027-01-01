@@ -1,5 +1,12 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2027-01-01 (audience psychology run, ~23:25 UAE) - Blind day 4; YouTube Shorts pay rule starts in 31 days
+**1. Windsor still refuses every read** (Free plan = 1 account, 3 connected) and nothing has been posted since 29 Dec, so no rule changed on evidence. Predictions for 080/081, h007 and 084-089 carry over.
+**2. YouTube, 1 Feb 2027 (announced Aug, now close):** Shorts Creator Pool money needs 10M qualified Shorts views in 90 days, even for existing partners; new channels need 8K watch hours or 20M Shorts views. Partners must accept the new terms in YouTube Studio by 31 Jan.
+Makers: treat Shorts as discovery for the long videos; Hidden Build long-form watch hours are the money path (rule 2: best moment ~2/3, tease every 2-3 min).
+**3. GTA hot-dog glitch** is now everywhere (5+ guides, several say 'infinite'). If we make it, keep our angle: '$8 OF HOT DOGS' frame 1, ending 'the bag caps - sell to a fence first'.
+**Needs Mohamed:** (1) Windsor option (a) keep only the GTA Page in 'plan accounts' (free), (b) upgrade, or (c) hand-read Meta Business Suite. (2) approve 084-089 / 090-097 so posting resumes.
+
 ## 2027-01-01 (night scout, ~21:45 UAE) - NEW FORMAT FOUND (8/10): the top "where does the water go" 3D channel STOPPED posting -> Hidden Build "Where does the water go when a Dubai street floods?"
 **1. Proof:** Hidden By Design (TikTok) made 10 cutaway videos from 25 Oct to 9 Nov 2026 and got ~25M plays (street-flood drainage 11.1M, two more 5M+), then stopped and now sells a "how I make these" guide.
 Same shell still winning tonight: tsunami tower 619K likes, dry dock 415K, Tencent Helix 457K (26 Dec). **2. Ours:** Dubai street flood -> gully -> storm main, with a QS cost number on frame 1.
