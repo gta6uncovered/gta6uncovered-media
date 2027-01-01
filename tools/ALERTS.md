@@ -1,5 +1,11 @@
 # GTA6 Uncovered: alerts for Mohamed (newest first; relayed by the main chat's 12:15 PM UAE check-in)
 
+## 2027-01-01 (night scout, ~21:45 UAE) - NEW FORMAT FOUND (8/10): the top "where does the water go" 3D channel STOPPED posting -> Hidden Build "Where does the water go when a Dubai street floods?"
+**1. Proof:** Hidden By Design (TikTok) made 10 cutaway videos from 25 Oct to 9 Nov 2026 and got ~25M plays (street-flood drainage 11.1M, two more 5M+), then stopped and now sells a "how I make these" guide.
+Same shell still winning tonight: tsunami tower 619K likes, dry dock 415K, Tencent Helix 457K (26 Dec). **2. Ours:** Dubai street flood -> gully -> storm main, with a QS cost number on frame 1.
+Series: sewage, AC condensate, villa roof water, Burj fountain water. Picture: tools/samples/dubai_flood_cutaway_sample_2027-01-01.png (FREE, PIL). **3. Also seen:** "best employee" office stickman 194K / 16K shares (6/10).
+**Needs Mohamed:** yes/no on one flood-cutaway test reel for Hidden Build, and the real AED cost per metre of a storm main (AED 4,000 on the picture is a placeholder).
+
 ## 2026-12-31 (audience psychology run, ~23:25 UAE) - Blind day 3 + no posts for 2 days; hot-dog glitch is now safe to make
 **1. Windsor still refuses every read** (Free plan = 1 account, 3 connected) and nothing was posted 30-31 Dec, so this week we are learning nothing. No rule changed on evidence.
 **2. GTA makers:** the hot-dog stash-bag glitch now has 2+ sources (Vice 29 Dec, progressbar.gg, Dexerto; works after the 8 Dec update) and the boat-on-trailer trick has 2 (progressbar.gg, vicebucks).

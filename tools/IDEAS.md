@@ -279,3 +279,43 @@ TikTok terms: "gta 6", "how it's built animation". Counts = FB reactions / comme
 - SLY GTA "open a bank vault without calling Yasmani" 156.4K (1 d) -> "How much a real bank vault door costs to build (and why drilling takes days)".
 - luko "best scoop containers in GTA 6" 574.2K (10 Dec) -> "A real 40 ft shipping container: price, and what's inside one".
 - The NPC Lab "The only 4 vehicles you'll ever need" 35.1K (3 d); House of Highlights Lucia drop kick 945.4K; Lukster "700K every 5 minutes" 711.5K (still top).
+
+## Discovery 2027-01-01 (night scout, ~20 min, READ-ONLY, Chrome device 2b9644b4; FB acting as the Hidden Build Page, Malayalam UI)
+Read: 25 FB Reels (feed, captions expanded), 20 TikTok For You videos, 5 FB video searches, 3 TikTok searches (no CAPTCHA; ToS banner for 14 Jan 2027 NOT clicked).
+FB terms: "business story animation", "history explained", "Google Flow AI video", "how it works animation", "best employee in the office stickman" (+1 follow-up: Animelab).
+TikTok terms: "3d animation engineering", "money explained animation", "gta 6". Counts = FB reactions / comments / shares; TikTok = plays on profile, likes on search tiles.
+Feed tonight = ~40% New Year (2027 blessings, "plans for 2027", fireworks). TikTok For You = Gulf ads (ADNOC, DAMAC, DSF) + local clips: low-signal. Our own GTA6 Uncovered Greensboro crime post showed in For You with 0 likes.
+
+### D22 - SCORE 8/10 - "Where does the water go?" 3D civil cutaways: the lane's top channel has STOPPED posting (ESCALATED, prototype made)
+- Hidden By Design (@1hidden_by_design, TikTok): first video 25 Oct 2026, only 10 videos, ~25M plays, 68.1K followers, 1.1M likes. "Where Does the Water Go When Your Street Floods?" 11.1M plays
+  (we logged it at 489K on 29 Nov as a video, never opened the channel); two more at 5.6M and 5.2M (8 Nov). LAST POST 9 Nov; bio now sells "how I create these animations" guide (payhip) = money mechanic + open seat.
+- Same search, same shell "How a hole ... becomes ...": buildfromzero3d tsunami tower 619.3K likes; Mildly Elsewhere dry dock 414.7K / hill house 326.9K (Nov); Unnecessary Engineering raincoat 1.3M;
+  lingluckyy263 double-decker under low bridge 215.6K; architecturetimmy Tencent Helix 457.3K (26 Dec); KariMiller curved bridge 94.4K (28 Dec).
+- Ours: Hidden Build "Where does the water go when a Dubai street floods?" (April 2024 floods = local memory), then sewage, AC condensate, villa roof water, Burj fountain water. QS number on frame 1.
+- Free PARTLY (PIL flat cutaway now; Blender bpy for 3D look). RPM low-mid (FB/Shorts). Fit 10 (civil/QS, Dubai, Malayalam cut possible). Proof 10 x free 7 x RPM 5 x fit 10 -> 8.
+- Prototype: tools/samples/dubai_flood_cutaway_sample_2027-01-01.png (dubai_flood_cutaway_sample.py). AED 4,000/m pipe figure is a PLACEHOLDER for Mohamed to replace.
+
+### D23 - SCORE 6/10 - "What Happens When You're the Best Employee?" office stickman (Animelab, 20 Dec)
+- Flat 2D stickmen in a cartoon office, 19 s, no voice: 194.1K / 4.7K / 16K (8.2% shares). Same page: healthiest life 9.8K, "What 10 Years of Loyalty Gets You" 3.2K = one hit.
+- Ours: "What happens when you're the best QS on the project" (every variation lands on your desk; the lazy one gets promoted). Extends 6 Dec "How to Look Busy on Site" (busy_on_site_sample.py). Free YES (PIL). Fit 8. Proof 5 -> 6.
+
+### D24 - SCORE 5/10 - AI "clever old-world skill" clips (not ours)
+- Un millon de IDEAS (AI-translated) woman makes a wood stove from an old metal drum 1.02M / 7.4K / 92K (9% shares); Corn-beans-squash "perfect alliance" farming 602K / 33K;
+  Alex Demuner (AI) "looks like stacked bricks, but what he puts in the middle changes everything" 99.7K / 5K; Anime ASMR Kitchen Ghibli-look cottage 1.7M / 10K; Birsen Dinc recipe 2.7M / 162K.
+- Real-footage or paid AI video. Free NO. Only usable piece: the "looks like X, but what he puts in the middle" hook -> a block-wall / hollow-core slab reveal for Hidden Build.
+
+### D25 - SCORE 4/10 - Relatable cartoon POV + seasonal text (big, low fit)
+- Jevon animations "POV: every girl on earth" (cockroach in kitchen) 1.2M / 24.7K / 60K; NHS Animation upside-down umbrella karma stickman 378K (known lane, D17);
+  Sami's sketch's "1 Year = 8760 Hours = 31,536,000 Seconds" drawing-a-day progress 411K / 24K (real artist, not makeable); Stolen Shots "Plans for 2027" 201K / 32K (16% shares, seasonal).
+
+### Checked, low-signal
+- FB "business story animation": Stickman Hustle sandwich resale 71.5K (Nov); Money in 60 "same street, job vs business, 10 years later" 13K / 1.1K (re-confirms 8 Dec Two Choices).
+- FB "history explained": Zenn surname long-form now 142.3K / 11K (was 101.7K on 23 Dec = still growing); Stickify 12:54 WW2 10K; History Unfold "Accidents that changed the world" 39.1K.
+- FB "how it works animation": "how it works" page engine internals 13.2K; Engineering Explained Mountain Dwellings 52.8K (D19, unchanged).
+- FB "Google Flow AI video": only Google's own 2025-26 promos. Comment-keyword funnels in feed: Emric "Comment FREE" Higgsfield 1.6K / 3.8K comments; AI Scalio "Comment Facebook" Claude prompt 6.1K / 2K.
+- TikTok "money explained animation": Null Monolith, Jack Explains Money (suited wolf), Fallen Coin, Two Minds - known lanes, no counts on tiles.
+
+### GTA 6 hooks (separate list) - TikTok "gta 6", read 1 Jan (no counts on tiles)
+- Glumura "GTA 6 Parking Meter is Hol..." "$3.1 MILLION METER" (30 Dec) -> ours: "What a real Miami parking meter earns in a year".
+- Foulzy "How to open closed bank vault - $80,000 inside" (31 Dec) + HAYDZ "easiest secret loot spot $100K" (29 Dec) -> "What a real vault door costs" (31 Dec hook, still hot).
+- GTA 6 "Four settings in GTA 6 make your aim..." (31 Dec) -> settings/list reels keep appearing; Nixstah hot-dog money (29 Dec) still top (ALERTS 31 Dec cleared one reel).
