@@ -82,3 +82,4 @@
 - 30 Dec: no answer from Mohamed (approve + Windsor A/B/C). Nothing posted today on either channel. No AI label task needed.
 - 30 Dec: b020 sprinkler + d009 petrol fb cuts sent to Mohamed for approve.
 - 31 Dec: still no answer; nothing new posted. Paused waiting.
+- 1 Jan: no answer; paused. QS guide plan (draft) sent. Next check-in 3 Jan only (credit saving).
